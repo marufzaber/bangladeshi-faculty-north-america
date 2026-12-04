@@ -1,0 +1,65 @@
+name,variants,kind,division,ambiguous
+Dhaka,Dacca|Dhaka City|Old Dhaka,division+district,Dhaka,0
+Chattogram,Chittagong|Chottogram|Chatgaon|Chittagong Hill Tracts|Chattogram Hill Tracts,division+district,Chattogram,0
+Rajshahi,Rajshahee|Rajshai,division+district,Rajshahi,0
+Khulna,,division+district,Khulna,0
+Barishal,Barisal|Bakerganj|Backergunge,division+district,Barishal,0
+Sylhet,Silhet|Srihatta,division+district,Sylhet,0
+Rangpur,,division+district,Rangpur,1
+Mymensingh,Maimansingh|Mymensing|Momenshahi,division+district,Mymensingh,0
+Faridpur,,district,Dhaka,1
+Gazipur,,district,Dhaka,1
+Gopalganj,,district,Dhaka,1
+Kishoreganj,Kishorganj,district,Dhaka,0
+Madaripur,,district,Dhaka,0
+Manikganj,Manikgonj,district,Dhaka,0
+Munshiganj,Munshigonj|Bikrampur|Vikrampur,district,Dhaka,0
+Narayanganj,Narayangonj|Narayangang,district,Dhaka,0
+Narsingdi,Narshingdi|Narsinghdi,district,Dhaka,0
+Rajbari,,district,Dhaka,0
+Shariatpur,,district,Dhaka,0
+Tangail,,district,Dhaka,0
+Jamalpur,,district,Mymensingh,1
+Netrokona,Netrakona,district,Mymensingh,0
+Sherpur,,district,Mymensingh,1
+Bandarban,Bandarbans,district,Chattogram,0
+Brahmanbaria,B. Baria|Brahmmanbaria,district,Chattogram,0
+Chandpur,,district,Chattogram,1
+Cumilla,Comilla|Kumilla,district,Chattogram,0
+Cox's Bazar,Coxs Bazar|Cox Bazar|Cox's Bazaar|Coxsbazar|Cox’s Bazar,district,Chattogram,0
+Feni,,district,Chattogram,1
+Khagrachhari,Khagrachari|Khagrachori,district,Chattogram,0
+Lakshmipur,Laxmipur|Lakhsmipur|Lakhipur,district,Chattogram,1
+Noakhali,,district,Chattogram,0
+Rangamati,Rangamati Hill District,district,Chattogram,0
+Bogura,Bogra,district,Rajshahi,0
+Joypurhat,Jaipurhat,district,Rajshahi,0
+Naogaon,Noagaon|Nowgaon,district,Rajshahi,1
+Natore,Nator,district,Rajshahi,0
+Chapai Nawabganj,Chapainawabganj|Chapai Nababganj|Chapainababganj|?Nawabganj,district,Rajshahi,0
+Pabna,,district,Rajshahi,0
+Sirajganj,Sirajgonj|Serajganj,district,Rajshahi,0
+Bagerhat,,district,Khulna,0
+Chuadanga,,district,Khulna,0
+Jashore,Jessore|Jashohor,district,Khulna,0
+Jhenaidah,Jhenidah|Jhenaidaha,district,Khulna,0
+Kushtia,,district,Khulna,0
+Magura,,district,Khulna,1
+Meherpur,,district,Khulna,0
+Narail,,district,Khulna,0
+Satkhira,,district,Khulna,0
+Barguna,,district,Barishal,0
+Bhola,,district,Barishal,1
+Jhalokati,Jhalakathi|Jhalokathi|Jhalakati,district,Barishal,0
+Patuakhali,,district,Barishal,0
+Pirojpur,Perojpur,district,Barishal,0
+Habiganj,Hobiganj,district,Sylhet,0
+Moulvibazar,Maulvibazar|Moulvi Bazar|Moulvibazaar,district,Sylhet,0
+Sunamganj,Sunamgonj,district,Sylhet,0
+Dinajpur,,district,Rangpur,1
+Gaibandha,,district,Rangpur,0
+Kurigram,,district,Rangpur,0
+Lalmonirhat,,district,Rangpur,0
+Nilphamari,,district,Rangpur,0
+Panchagarh,Panchagar,district,Rangpur,0
+Thakurgaon,,district,Rangpur,0

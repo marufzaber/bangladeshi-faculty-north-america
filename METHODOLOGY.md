@@ -21,7 +21,7 @@ No LinkedIn, Facebook, X or Google Scholar data was used.
 Each candidate was checked against the text of public pages:
 
 - **Origin:** the page had to state a Bangladeshi undergraduate or master's degree, or that the person was born or raised in Bangladesh. An AI model read the page and proposed a verdict with a supporting quote. The quote was then checked word for word against the saved page text, and a row whose quote could not be found was not published.
-- **Role:** the title had to contain "Professor". Emeriti, adjuncts, instructors, lecturers, visiting faculty, postdocs and students were excluded.
+- **Role:** the title had to contain "Professor", or be a full-time Lecturer or Research/Teaching Faculty title. Emeriti, adjuncts, part-time instructors, visiting faculty, postdocs and students were excluded.
 - **Identity:** records for the same person from different sources were merged. Different people with the same name were kept apart (different ORCIDs, different given names). A Bangladeshi affiliation that belonged to a namesake at another institution was rejected.
 
 Rows are published at two confidence levels:

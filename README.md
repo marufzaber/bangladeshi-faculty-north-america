@@ -65,7 +65,7 @@ Notes: public universities dominate, so the public top 10 matches the overall to
 
 A person is listed when **both** hold:
 
-1. **They are a professor** at a US or Canadian university or college: any title containing "Professor" (Assistant, Associate, Full, Distinguished, endowed chairs, and Research, Clinical or Teaching Professor). Emeriti, adjuncts, instructors, lecturers, visiting faculty and postdocs are not included.
+1. **They hold a faculty position** at a US or Canadian university or college: any title containing "Professor" (Assistant, Associate, Full, Distinguished, endowed chairs, and Research, Clinical or Teaching Professor), plus full-time Lecturer and Research or Teaching Faculty titles (49 people). Emeriti, adjuncts, part-time instructors, visiting faculty and postdocs are not included.
 2. **A public page shows Bangladeshi origin**: an undergraduate degree (or a master's degree) from a Bangladeshi institution, or a statement that they were born or raised in Bangladesh.
 
 Each row has a **confidence** level:
@@ -101,6 +101,26 @@ Inferences from names alone are never used.
 
 If you are listed and want your entry corrected or removed, or you see an error, please see [CORRECTIONS.md](CORRECTIONS.md). Removal requests from the person listed are honoured without question.
 
+## The code
+
+The pipeline that built the list is included, so the method can be inspected and re-run:
+
+| Path | What it does |
+|---|---|
+| [`docs/SPEC.md`](docs/SPEC.md) | The project specification: scope, definitions, acceptance criteria and crawl rules, plus the internal build plan as written |
+| [`bdfc/institutions/`](bdfc/institutions/) | Builds the list of ~2,480 US and Canadian institutions (IPEDS, Carnegie classification, ROR, Universities Canada) |
+| [`bdfc/crawler/`](bdfc/crawler/) | Polite crawler core: robots.txt, per-host rate limits, page cache, TLS intermediate fetching |
+| [`bdfc/directories/`](bdfc/directories/) | Finds faculty directories, extracts names, titles and profile links, fetches profiles |
+| [`bdfc/keywords/`](bdfc/keywords/) | Scans pages for Bangladeshi institutions, places and degrees |
+| [`bdfc/scholarly/`](bdfc/scholarly/) | OpenAlex, ORCID, Wikidata and DBLP sources |
+| [`bdfc/verify/`](bdfc/verify/) | Origin and role verification with a supporting quote, checked word for word against the page |
+| [`bdfc/merge/`](bdfc/merge/) | Deduplication, enrichment and export |
+| [`bdfc/eval/`](bdfc/eval/), [`bdfc/qa/`](bdfc/qa/) | Recall/precision evaluation and data checks |
+| [`data/ref/`](data/ref/) | Reference tables: institutions, Bangladeshi universities and colleges (with old names), places, field taxonomy |
+| [`scripts/`](scripts/) | Build this public release and its charts |
+
+Requirements: Python 3.12+ (`pip install -e .`, then `bdfc --help`). The verification step calls the [Claude Code](https://claude.com/claude-code) CLI (`claude -p`) and needs a Claude account. The crawl takes days and uses its own database (`schema.sql`); raw crawl data is not part of this repository.
+
 ## License
 
-The data is released under [CC BY 4.0](LICENSE). Please credit this repository if you use it.
+The data (`data/`, `charts/`) is released under [CC BY 4.0](DATA-LICENSE). Please credit this repository if you use it. The code is released under the [MIT License](LICENSE).

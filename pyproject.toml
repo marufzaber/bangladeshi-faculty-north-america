@@ -1,0 +1,28 @@
+[project]
+name = "bdfc"
+version = "0.1.0"
+description = "Bangladeshi-origin faculty census (US + Canada), one-time snapshot"
+requires-python = ">=3.12"
+dependencies = [
+  "httpx[http2]>=0.27",
+  "selectolax>=0.3",
+  "beautifulsoup4>=4.12",
+  "lxml>=5",
+  "pypdf>=4",
+  "rapidfuzz>=3",
+  "pyahocorasick>=2",
+  "tenacity>=8",
+]
+
+[dependency-groups]
+dev = ["pytest>=8"]
+
+[project.scripts]
+bdfc = "bdfc.cli:main"
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

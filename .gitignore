@@ -1,0 +1,7 @@
+__pycache__/
+.venv/
+cache/
+data/census.db*
+data/work/
+data/out/
+*.log
