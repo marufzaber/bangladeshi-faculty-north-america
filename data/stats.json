@@ -1,0 +1,123 @@
+{
+ "total": 1150,
+ "institutions": 496,
+ "country": {
+  "CA": 98,
+  "US": 1052
+ },
+ "confidence": {
+  "High": 1150
+ },
+ "role_type": {
+  "tenure-track/tenured": 994,
+  "research/clinical/teaching": 156
+ },
+ "origin_basis": {
+  "bd_undergrad": 1040,
+  "bd_masters": 62,
+  "born_raised_bd": 35,
+  "both": 13
+ },
+ "field": [
+  [
+   "Engineering",
+   333
+  ],
+  [
+   "Computer Science",
+   245
+  ],
+  [
+   "Medicine & Health",
+   151
+  ],
+  [
+   "Natural Sciences",
+   146
+  ],
+  [
+   "Business",
+   104
+  ],
+  [
+   "Other",
+   71
+  ],
+  [
+   "Social Sciences",
+   70
+  ],
+  [
+   "Humanities",
+   24
+  ],
+  [
+   "Education",
+   5
+  ],
+  [
+   "Law",
+   1
+  ]
+ ],
+ "undergrad_top": [
+  [
+   "Bangladesh University of Engineering and Technology",
+   331
+  ],
+  [
+   "University of Dhaka",
+   271
+  ],
+  [
+   "Khulna University of Engineering and Technology",
+   58
+  ],
+  [
+   "Jahangirnagar University",
+   36
+  ],
+  [
+   "Shahjalal University of Science and Technology",
+   35
+  ],
+  [
+   "Bangladesh Agricultural University",
+   28
+  ],
+  [
+   "University of Rajshahi",
+   25
+  ],
+  [
+   "Khulna University",
+   23
+  ],
+  [
+   "Chittagong University of Engineering and Technology",
+   23
+  ],
+  [
+   "Rajshahi University of Engineering and Technology",
+   22
+  ]
+ ],
+ "retrieved": [
+  "2026-11-30",
+  "2026-12-04"
+ ],
+ "browse": [
+  [
+   "faculty_part01.csv",
+   899,
+   "CA Acadia University",
+   "US University of Massachusetts-Lowell"
+  ],
+  [
+   "faculty_part02.csv",
+   251,
+   "US University of Massachusetts-Lowell",
+   "US Youngstown State University"
+  ]
+ ]
+}
