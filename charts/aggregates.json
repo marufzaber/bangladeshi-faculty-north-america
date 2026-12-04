@@ -2,15 +2,15 @@
  "undergrad-top10": [
   [
    "Bangladesh University of Engineering and Technology",
-   334
+   327
   ],
   [
    "University of Dhaka",
-   271
+   260
   ],
   [
    "Khulna University of Engineering and Technology",
-   59
+   56
   ],
   [
    "Jahangirnagar University",
@@ -18,157 +18,157 @@
   ],
   [
    "Shahjalal University of Science and Technology",
-   35
+   34
   ],
   [
    "Bangladesh Agricultural University",
    28
   ],
   [
-   "University of Rajshahi",
-   25
-  ],
-  [
    "Khulna University",
    23
   ],
   [
-   "Chittagong University of Engineering and Technology",
+   "University of Rajshahi",
    23
   ],
   [
-   "Rajshahi University of Engineering and Technology",
+   "Chittagong University of Engineering and Technology",
    22
+  ],
+  [
+   "Rajshahi University of Engineering and Technology",
+   21
   ]
  ],
  "university-type": [
   [
    "US R1 (very high research)",
-   507
+   427
   ],
   [
    "US R2 (high research)",
-   233
+   196
   ],
   [
    "Other US universities",
-   401
+   340
   ],
   [
    "Canada U15 (research-intensive)",
-   41
+   33
   ],
   [
    "Other Canadian universities",
-   64
+   50
   ]
  ],
  "rank": [
   [
    "Assistant Professor",
-   632
+   520
   ],
   [
    "Associate Professor",
-   205
+   182
   ],
   [
    "Full Professor (incl. chairs, distinguished)",
-   240
+   203
   ],
   [
    "Research / clinical / teaching professor",
-   169
+   141
   ]
  ],
  "field": [
   [
    "Engineering",
-   354
+   327
   ],
   [
    "Computer Science",
-   278
+   245
   ],
   [
    "Medicine & Health",
-   163
+   139
   ],
   [
    "Natural Sciences",
-   152
+   133
   ],
   [
    "Business",
-   111
+   92
   ],
   [
    "Social Sciences",
-   74
+   56
   ],
   [
    "Humanities",
-   25
+   22
   ],
   [
    "Other (incl. education, law)",
-   89
+   32
   ]
  ],
  "states-top10": [
   [
    "Texas",
-   155
+   130
   ],
   [
    "New York",
-   58
-  ],
-  [
-   "Florida",
-   55
-  ],
-  [
-   "Illinois",
-   50
-  ],
-  [
-   "Alabama",
    49
   ],
   [
+   "Florida",
+   49
+  ],
+  [
+   "Alabama",
+   42
+  ],
+  [
+   "Illinois",
+   42
+  ],
+  [
    "California",
-   44
+   36
   ],
   [
    "Georgia",
-   43
+   33
   ],
   [
-   "North Carolina",
-   41
-  ],
-  [
-   "Pennsylvania",
-   39
+   "Ontario",
+   32
   ],
   [
    "Tennessee",
-   39
+   32
+  ],
+  [
+   "Ohio",
+   32
   ]
  ],
  "undergrad-public-top10": [
   [
    "Bangladesh University of Engineering and Technology",
-   334
+   327
   ],
   [
    "University of Dhaka",
-   271
+   260
   ],
   [
    "Khulna University of Engineering and Technology",
-   59
+   56
   ],
   [
    "Jahangirnagar University",
@@ -176,45 +176,45 @@
   ],
   [
    "Shahjalal University of Science and Technology",
-   35
+   34
   ],
   [
    "Bangladesh Agricultural University",
    28
   ],
   [
-   "University of Rajshahi",
-   25
-  ],
-  [
    "Khulna University",
    23
   ],
   [
-   "Chittagong University of Engineering and Technology",
+   "University of Rajshahi",
    23
   ],
   [
-   "Rajshahi University of Engineering and Technology",
+   "Chittagong University of Engineering and Technology",
    22
+  ],
+  [
+   "Rajshahi University of Engineering and Technology",
+   21
   ]
  ],
  "undergrad-private-top10": [
   [
    "Ahsanullah University of Science and Technology",
-   14
-  ],
-  [
-   "North South University",
-   12
+   13
   ],
   [
    "BRAC University",
    12
   ],
   [
+   "North South University",
+   11
+  ],
+  [
    "American International University-Bangladesh",
-   10
+   9
   ],
   [
    "International Islamic University Chittagong",
@@ -244,19 +244,15 @@
  "undergrad-medical-top10": [
   [
    "Dhaka Medical College",
-   18
+   17
   ],
   [
    "Sir Salimullah Medical College",
-   6
+   5
   ],
   [
    "Mymensingh Medical College",
    5
-  ],
-  [
-   "Rajshahi Medical College",
-   3
   ],
   [
    "Sher-e-Bangla Medical College",
@@ -268,6 +264,10 @@
   ],
   [
    "Shaheed Suhrawardy Medical College",
+   2
+  ],
+  [
+   "Rajshahi Medical College",
    2
   ],
   [

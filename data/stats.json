@@ -1,125 +1,25 @@
 {
- "total": 1246,
- "institutions": 514,
+ "total": 1046,
+ "institutions": 470,
  "country": {
-  "CA": 104,
-  "US": 1142
- },
- "confidence": {
-  "High": 1150,
-  "Medium": 96
+  "CA": 82,
+  "US": 964
  },
  "role_type": {
-  "tenure-track/tenured": 1077,
-  "research/clinical/teaching": 169
+  "tenure-track/tenured": 905,
+  "research/clinical/teaching": 141
  },
- "origin_basis": {
-  "bd_undergrad": 1040,
-  "bd_masters": 62,
-  "indirect": 96,
-  "born_raised_bd": 35,
-  "both": 13
- },
- "field": [
+ "with_profile_url": 824,
+ "browse": [
   [
-   "Engineering",
-   354
-  ],
-  [
-   "Computer Science",
-   278
-  ],
-  [
-   "Medicine & Health",
-   163
-  ],
-  [
-   "Natural Sciences",
-   152
-  ],
-  [
-   "Business",
-   111
-  ],
-  [
-   "Other",
-   83
-  ],
-  [
-   "Social Sciences",
-   74
-  ],
-  [
-   "Humanities",
-   25
-  ],
-  [
-   "Education",
-   5
-  ],
-  [
-   "Law",
-   1
-  ]
- ],
- "undergrad_top": [
-  [
-   "Bangladesh University of Engineering and Technology",
-   334
-  ],
-  [
-   "University of Dhaka",
-   271
-  ],
-  [
-   "Khulna University of Engineering and Technology",
-   59
-  ],
-  [
-   "Jahangirnagar University",
-   36
-  ],
-  [
-   "Shahjalal University of Science and Technology",
-   35
-  ],
-  [
-   "Bangladesh Agricultural University",
-   28
-  ],
-  [
-   "University of Rajshahi",
-   25
-  ],
-  [
-   "Khulna University",
-   23
-  ],
-  [
-   "Chittagong University of Engineering and Technology",
-   23
-  ],
-  [
-   "Rajshahi University of Engineering and Technology",
-   22
+   "faculty_part01.csv",
+   1046,
+   "CA Acadia University",
+   "US Youngstown State University"
   ]
  ],
  "retrieved": [
   "2026-11-30",
   "2026-12-04"
- ],
- "browse": [
-  [
-   "faculty_part01.csv",
-   914,
-   "CA Acadia University",
-   "US University of Guam"
-  ],
-  [
-   "faculty_part02.csv",
-   332,
-   "US University of Hartford",
-   "US Youngstown State University"
-  ]
  ]
 }
