@@ -24,11 +24,14 @@ Each candidate was checked against the text of public pages:
 - **Role:** the title had to contain "Professor". Emeriti, adjuncts, instructors, lecturers, visiting faculty, postdocs and students were excluded.
 - **Identity:** records for the same person from different sources were merged. Different people with the same name were kept apart (different ORCIDs, different given names). A Bangladeshi affiliation that belonged to a namesake at another institution was rejected.
 
-Only **High-confidence** rows are published. These have explicit origin evidence. Rows resting on weaker signals (for example, a short affiliation with a Bangladeshi institution found only in a publication database) are not in the public list.
+Rows are published at two confidence levels:
+
+- **High:** explicit origin evidence (a Bangladeshi degree, or born or raised in Bangladesh) stated on a public page.
+- **Medium:** indirect evidence only, for example an earlier affiliation or position at a Bangladeshi institution (often from a publication database), or a listing by a Bangladeshi community organization such as a student association. A few Medium rows were added from names suggested by the compiler and backed by the best public page available. Medium rows are likely but not proven; the quoted evidence in each row shows what they rest on.
 
 ## 4. Quality checks
 
-- **Precision:** a random sample of High-confidence rows was re-checked against the cited pages by a separate review step several times during the build. No sampled row was found to be wrong.
+- **Precision:** a random sample of High-confidence rows was re-checked against the cited pages by a separate review step several times during the build. No sampled High row was found to be wrong. In Medium samples, no row was shown to be wrong either, but most could not be confirmed or ruled out from public pages, which is why they are labelled Medium.
 - **Recall:** two lists of known Bangladeshi-origin professors were held out as checks. The pipeline found about 94% of one and about 75% of the other. Most misses are at universities that block automated access.
 
 ## Known gaps

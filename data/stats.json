@@ -1,55 +1,57 @@
 {
- "total": 1150,
- "institutions": 496,
+ "total": 1246,
+ "institutions": 514,
  "country": {
-  "CA": 98,
-  "US": 1052
+  "CA": 104,
+  "US": 1142
  },
  "confidence": {
-  "High": 1150
+  "High": 1150,
+  "Medium": 96
  },
  "role_type": {
-  "tenure-track/tenured": 994,
-  "research/clinical/teaching": 156
+  "tenure-track/tenured": 1077,
+  "research/clinical/teaching": 169
  },
  "origin_basis": {
   "bd_undergrad": 1040,
   "bd_masters": 62,
+  "indirect": 96,
   "born_raised_bd": 35,
   "both": 13
  },
  "field": [
   [
    "Engineering",
-   333
+   354
   ],
   [
    "Computer Science",
-   245
+   278
   ],
   [
    "Medicine & Health",
-   151
+   163
   ],
   [
    "Natural Sciences",
-   146
+   152
   ],
   [
    "Business",
-   104
+   111
   ],
   [
    "Other",
-   71
+   83
   ],
   [
    "Social Sciences",
-   70
+   74
   ],
   [
    "Humanities",
-   24
+   25
   ],
   [
    "Education",
@@ -71,7 +73,7 @@
   ],
   [
    "Khulna University of Engineering and Technology",
-   58
+   59
   ],
   [
    "Jahangirnagar University",
@@ -109,14 +111,14 @@
  "browse": [
   [
    "faculty_part01.csv",
-   899,
+   914,
    "CA Acadia University",
-   "US University of Massachusetts-Lowell"
+   "US University of Guam"
   ],
   [
    "faculty_part02.csv",
-   251,
-   "US University of Massachusetts-Lowell",
+   332,
+   "US University of Hartford",
    "US Youngstown State University"
   ]
  ]
