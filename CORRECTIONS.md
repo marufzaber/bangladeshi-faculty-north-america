@@ -4,10 +4,10 @@ This list names real people. If something about your entry is wrong, or you woul
 
 ## If you are listed
 
-- **To be removed:** open an issue using the **Removal request** template. You don't need to give a reason. Removals are honoured without question, and your entry will not be re-added in later versions.
+- **To be removed:** email **marufhzaber@gmail.com**, or open an issue using the **Removal request** template. You don't need to give a reason. Removals are honoured without question, and your entry will not be re-added in later versions.
 - **To correct your entry** (title, department, university, education): open an issue using the **Correction** template.
 
-If you'd rather not post publicly, say so in a short issue and a private way to reach us will be arranged.
+If you'd rather not post publicly, email **marufhzaber@gmail.com** instead of opening an issue.
 
 ## If you spot an error
 

@@ -9,3 +9,5 @@ Name as listed:
 University:
 
 (No reason is needed. Your entry will be removed and not re-added.)
+
+(Prefer not to post publicly? Email marufhzaber@gmail.com instead.)

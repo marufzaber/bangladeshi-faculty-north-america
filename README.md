@@ -116,7 +116,7 @@ A person is listed when **both** hold:
 
 ## Corrections and removal
 
-If you are listed and want your entry corrected or removed, or you see an error, please see [CORRECTIONS.md](CORRECTIONS.md). Removal requests from the person listed are honoured without question.
+If you are listed and want your entry corrected or removed, or you see an error, please see [CORRECTIONS.md](CORRECTIONS.md). Removal requests from the person listed are honoured without question. You can also email **marufhzaber@gmail.com** to be removed.
 
 ## The code
 
