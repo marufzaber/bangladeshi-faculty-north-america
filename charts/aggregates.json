@@ -2,23 +2,23 @@
  "undergrad-top10": [
   [
    "Bangladesh University of Engineering and Technology",
-   340
+   345
   ],
   [
    "University of Dhaka",
-   271
+   277
   ],
   [
    "Khulna University of Engineering and Technology",
-   59
+   60
   ],
   [
    "Jahangirnagar University",
-   36
+   37
   ],
   [
    "Shahjalal University of Science and Technology",
-   35
+   37
   ],
   [
    "Bangladesh Agricultural University",
@@ -30,11 +30,11 @@
   ],
   [
    "Khulna University",
-   23
+   24
   ],
   [
    "Chittagong University of Engineering and Technology",
-   23
+   24
   ],
   [
    "Rajshahi University of Engineering and Technology",
@@ -84,27 +84,27 @@
  "field": [
   [
    "Engineering",
-   354
+   361
   ],
   [
    "Computer Science",
-   278
+   286
   ],
   [
    "Medicine & Health",
-   163
+   166
   ],
   [
    "Natural Sciences",
-   152
+   155
   ],
   [
    "Business",
-   111
+   114
   ],
   [
    "Social Sciences",
-   74
+   78
   ],
   [
    "Humanities",
@@ -112,7 +112,7 @@
   ],
   [
    "Other (incl. education, law)",
-   89
+   61
   ]
  ],
  "states-top10": [
@@ -160,23 +160,23 @@
  "undergrad-public-top10": [
   [
    "Bangladesh University of Engineering and Technology",
-   340
+   345
   ],
   [
    "University of Dhaka",
-   271
+   277
   ],
   [
    "Khulna University of Engineering and Technology",
-   59
+   60
   ],
   [
    "Jahangirnagar University",
-   36
+   37
   ],
   [
    "Shahjalal University of Science and Technology",
-   35
+   37
   ],
   [
    "Bangladesh Agricultural University",
@@ -188,11 +188,11 @@
   ],
   [
    "Khulna University",
-   23
+   24
   ],
   [
    "Chittagong University of Engineering and Technology",
-   23
+   24
   ],
   [
    "Rajshahi University of Engineering and Technology",
@@ -205,11 +205,11 @@
    14
   ],
   [
-   "North South University",
-   12
+   "BRAC University",
+   13
   ],
   [
-   "BRAC University",
+   "North South University",
    12
   ],
   [

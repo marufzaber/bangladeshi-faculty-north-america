@@ -19,7 +19,7 @@ Every row links to the public page (`evidence_url`) that supports it, so anyone 
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="charts/undergrad-top10-dark.svg">
-  <img src="charts/undergrad-top10-light.svg" alt="Top 10 Bangladeshi universities for the undergraduate degree, led by Bangladesh University of Engineering and Technology (340), University of Dhaka (271), Khulna University of Engineering and Technology (59)" width="760">
+  <img src="charts/undergrad-top10-light.svg" alt="Top 10 Bangladeshi universities for the undergraduate degree, led by Bangladesh University of Engineering and Technology (345), University of Dhaka (277), Khulna University of Engineering and Technology (60)" width="760">
 </picture>
 
 <picture>
@@ -34,7 +34,7 @@ Every row links to the public page (`evidence_url`) that supports it, so anyone 
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="charts/field-dark.svg">
-  <img src="charts/field-light.svg" alt="Faculty by field, led by Engineering (354), Computer Science (278)" width="760">
+  <img src="charts/field-light.svg" alt="Faculty by field, led by Engineering (361), Computer Science (286)" width="760">
 </picture>
 
 <picture>
@@ -44,12 +44,12 @@ Every row links to the public page (`evidence_url`) that supports it, so anyone 
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="charts/undergrad-public-top10-dark.svg">
-  <img src="charts/undergrad-public-top10-light.svg" alt="Top 10 Bangladeshi public universities for the undergraduate degree, led by Bangladesh University of Engineering and Technology (340), University of Dhaka (271)" width="760">
+  <img src="charts/undergrad-public-top10-light.svg" alt="Top 10 Bangladeshi public universities for the undergraduate degree, led by Bangladesh University of Engineering and Technology (345), University of Dhaka (277)" width="760">
 </picture>
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="charts/undergrad-private-top10-dark.svg">
-  <img src="charts/undergrad-private-top10-light.svg" alt="Top 10 Bangladeshi private universities for the undergraduate degree, led by Ahsanullah University of Science and Technology (14), North South University (12), BRAC University (12)" width="760">
+  <img src="charts/undergrad-private-top10-light.svg" alt="Top 10 Bangladeshi private universities for the undergraduate degree, led by Ahsanullah University of Science and Technology (14), BRAC University (13), North South University (12)" width="760">
 </picture>
 
 <picture>
