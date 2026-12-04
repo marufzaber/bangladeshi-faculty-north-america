@@ -1,38 +1,55 @@
 #!/usr/bin/env python3
-"""Build the public release folder from data/out/faculty.csv.
+"""Build the public release from data/out/faculty.csv.
 
-Public list = High-confidence rows with a professor title (role_type != excluded).
-Drops internal/sensitive columns (linkedin_url, note). Writes faculty.csv, browse parts, stats.json.
-Usage: python3 scripts/build_public.py <out_dir> [--include-medium]
+Rows (Owner, 2026-12-04): High and Medium, professor/lecturer roles (role_type != excluded), and only rows
+where name, country, institution, department and undergrad_institution are all filled.
+Columns (Owner): name, country, institution, department, title, profile_url (first of profile_url,
+homepage_url, linkedin_url), undergrad_institution, undergrad_degree, evidence_url.
+
+Writes <out>/data/faculty.csv, <out>/data/browse/ parts, <out>/data/stats.json, and the full-column copy of
+the same rows to data/work/public_full.csv (private; read by scripts/public_charts.py).
+Usage: python3 scripts/build_public.py <out_dir>
 """
-import csv, io, json, sys
+import csv, io, json, re, sys
 from collections import Counter
 from pathlib import Path
 
 HOME = Path(__file__).resolve().parent.parent
-DROP = {"linkedin_url", "note"}
+REQUIRED = ("name", "country", "institution", "department", "undergrad_institution")
+COLS = ["name", "country", "institution", "department", "title", "profile_url",
+        "undergrad_institution", "undergrad_degree", "evidence_url"]
 MAX_BYTES = 450_000
+BUET_SHORT = re.compile(r"Bangladesh\s+Univ(?:ersity|\.)?\s+(?:of\s+)?Eng")
 
 
-def main(out: Path, include_medium: bool) -> int:
+def main(out: Path) -> int:
     with (HOME / "data/out/faculty.csv").open(newline="", encoding="utf-8") as f:
-        rows = list(csv.DictReader(f))
-    keep = {"High", "Medium"} if include_medium else {"High"}
-    rows = [r for r in rows if r["confidence"] in keep and r["role_type"] != "excluded"]
-    # BUET written as "Bangladesh Univ. (of) Eng..." was normalized to "Bangladesh University" upstream
-    import re
-    for r in rows:
-        if r["undergrad_institution"] == "Bangladesh University" and re.search(
-                r"Bangladesh\s+Univ(?:ersity|\.)?\s+(?:of\s+)?Eng", " ".join(r["evidence_quote"].split())):
+        src = list(csv.DictReader(f))
+    rows = []
+    for r in src:
+        if r["confidence"] not in ("High", "Medium") or r["role_type"] == "excluded":
+            continue
+        # BUET written "Bangladesh Univ. (of) Eng..." was once normalized to "Bangladesh University" upstream
+        if r["undergrad_institution"] == "Bangladesh University" and BUET_SHORT.search(" ".join(r["evidence_quote"].split())):
             r["undergrad_institution"] = "Bangladesh University of Engineering and Technology"
+        if all(r[k].strip() for k in REQUIRED):
+            rows.append(r)
     rows.sort(key=lambda r: (r["country"], r["institution"].casefold(), r["name"].casefold()))
-    cols = [c for c in rows[0].keys() if c not in DROP]
-    (out / "data").mkdir(parents=True, exist_ok=True)
+
+    full = HOME / "data/work/public_full.csv"
+    with full.open("w", newline="", encoding="utf-8") as f:
+        w = csv.DictWriter(f, fieldnames=list(src[0].keys())); w.writeheader(); w.writerows(rows)
+
+    def pub(r):
+        prof = r["profile_url"] or r["homepage_url"] or r["linkedin_url"]
+        return [r["name"], r["country"], r["institution"], r["department"], r["title"], prof,
+                r["undergrad_institution"], r["undergrad_degree"], r["evidence_url"]]
 
     def enc(rs):
-        b = io.StringIO(); w = csv.writer(b, lineterminator="\n"); w.writerows(rs); return b.getvalue().encode()
+        b = io.StringIO(); csv.writer(b, lineterminator="\n").writerows(rs); return b.getvalue().encode()
 
-    head = enc([cols]); body = [[r[c] for c in cols] for r in rows]
+    (out / "data").mkdir(parents=True, exist_ok=True)
+    head = enc([COLS]); body = [pub(r) for r in rows]
     (out / "data/faculty.csv").write_bytes(head + enc(body))
     parts, cur, size = [], [], len(head)
     for r in body:
@@ -43,25 +60,18 @@ def main(out: Path, include_medium: bool) -> int:
     if cur: parts.append(cur)
     bd = out / "data/browse"; bd.mkdir(exist_ok=True)
     for old in bd.glob("faculty_part*.csv"): old.unlink()
-    ci, ii = cols.index("country"), cols.index("institution")
     idx = []
     for i, p in enumerate(parts, 1):
         n = f"faculty_part{i:02d}.csv"; (bd / n).write_bytes(head + enc(p))
-        idx.append((n, len(p), f"{p[0][ci]} {p[0][ii]}", f"{p[-1][ci]} {p[-1][ii]}"))
-    C = Counter
-    stats = {
-        "total": len(rows), "institutions": len({r["institution"] for r in rows}),
-        "country": C(r["country"] for r in rows), "confidence": C(r["confidence"] for r in rows),
-        "role_type": C(r["role_type"] for r in rows), "origin_basis": C(r["origin_basis"] for r in rows),
-        "field": C(r["field"] for r in rows).most_common(),
-        "undergrad_top": [x for x in C(r["undergrad_institution"] for r in rows).most_common(11) if x[0]][:10],
-        "retrieved": [min(r["retrieved_date"] for r in rows if r["retrieved_date"]), max(r["retrieved_date"] for r in rows)],
-        "browse": idx,
-    }
+        idx.append((n, len(p), f"{p[0][1]} {p[0][2]}", f"{p[-1][1]} {p[-1][2]}"))
+    stats = {"total": len(rows), "institutions": len({r["institution"] for r in rows}),
+             "country": Counter(r["country"] for r in rows), "role_type": Counter(r["role_type"] for r in rows),
+             "with_profile_url": sum(1 for r in body if r[5]), "browse": idx,
+             "retrieved": [min(r["retrieved_date"] for r in rows if r["retrieved_date"]), max(r["retrieved_date"] for r in rows)]}
     (out / "data/stats.json").write_text(json.dumps(stats, indent=1))
-    print(json.dumps({k: stats[k] for k in ("total", "institutions", "country", "confidence")}))
+    print(json.dumps({k: stats[k] for k in ("total", "institutions", "country", "role_type", "with_profile_url")}))
     return 0
 
 
 if __name__ == "__main__":
-    sys.exit(main(Path(sys.argv[1]), "--include-medium" in sys.argv))
+    sys.exit(main(Path(sys.argv[1])))

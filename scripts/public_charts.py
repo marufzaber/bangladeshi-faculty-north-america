@@ -2,7 +2,7 @@
 """Aggregate charts for the public README (stdlib only, hand-built SVG, light + dark).
 
 Usage: python3 scripts/public_charts.py <public_repo_dir>
-Reads <dir>/data/faculty.csv (the public list) + data/ref/{institutions,bd_institutions}.csv,
+Reads data/work/public_full.csv (the published rows, all columns) + data/ref/{institutions,bd_institutions}.csv,
 writes <dir>/charts/<name>-{light,dark}.svg and <dir>/charts/aggregates.json (table view).
 Palette: dataviz reference palette (validated: 5 adjacent slots pass in light and dark; light
 contrast WARN relieved by legends that carry every name + figure).
@@ -101,12 +101,13 @@ def rank_of(title, role_type):
 
 
 def main(pub: Path) -> int:
-    rows = list(csv.DictReader(open(pub / "data/faculty.csv", newline="", encoding="utf-8")))
+    # full-column copy of exactly the published rows, written by build_public.py
+    rows = list(csv.DictReader(open(HOME / "data/work/public_full.csv", newline="", encoding="utf-8")))
     inst = {r["name"]: r for r in csv.DictReader(open(HOME / "data/ref/institutions.csv", encoding="utf-8"))}
     bdtype = {r["canonical_name"]: r["type"] for r in csv.DictReader(open(HOME / "data/ref/bd_institutions.csv", encoding="utf-8"))}
     bdtype["Bangladesh Institute of Technology"] = "public_university"  # pre-2003 name of KUET/CUET/RUET/DUET
     n = len(rows)
-    sub = f"{n:,} Bangladeshi-origin professors in the US and Canada"
+    sub = f"{n:,} Bangladeshi-origin faculty in the US and Canada"
 
     ug = [r["undergrad_institution"] for r in rows if r["undergrad_institution"] in bdtype]
     ug_all = Counter(ug).most_common(10)
