@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Regenerate the top of the public README (numbers, charts, inclusion rules, columns) from
 data/stats.json + charts/aggregates.json; keeps everything from '## Limits' on. Usage: public_readme.py <dir>"""
-import json, sys
+import csv, json, sys
 from pathlib import Path
 
 pub = Path(sys.argv[1])
@@ -13,6 +13,11 @@ lead = lambda items, k=3: ", ".join(f"{a} ({b})" for a, b in items[:k])
 pic = lambda name, alt: (f'<picture>\n  <source media="(prefers-color-scheme: dark)" srcset="charts/{name}-dark.svg">\n'
                          f'  <img src="charts/{name}-light.svg" alt="{alt}" width="760">\n</picture>\n')
 s = (pub / "README.md").read_text()
+us_rank = list(csv.DictReader(open(pub / "data/us_universities.csv", encoding="utf-8")))
+top = [r for r in us_rank if int(r["rank"]) <= 20]
+top_us = "| Rank | University | State | Faculty |\n|---:|---|---|---:|\n" + "\n".join(
+    f"| {r['rank']} | {r['institution']} | {r['state']} | {r['faculty']} |" for r in top)
+n_us_inst = len(us_rank)
 head = f"""# Bangladeshi-Origin Professors in the US and Canada
 
 A public, evidence-backed list of **{n:,} faculty of Bangladeshi origin** at **{ni} universities** in the United States and Canada, compiled from public university web pages in November–December 2026.
@@ -29,6 +34,12 @@ Every row links to the public page (`evidence_url`) that supports it, so anyone 
 | Universities | {ni} |
 | Tenure-track / tenured professors | {tt:,} |
 | Research, clinical or teaching professors and full-time lecturers | {rct:,} |
+
+## US universities with the most Bangladeshi-origin faculty
+
+{top_us}
+
+The full ranking of all {n_us_inst} US universities is in [`data/us_universities.csv`](data/us_universities.csv). Universities with equal counts share a rank. Counts are what public pages show: universities that block automated access are under-counted (see [Limits](#limits)).
 
 ## Charts
 

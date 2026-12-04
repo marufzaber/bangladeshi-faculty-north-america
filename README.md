@@ -15,6 +15,33 @@ Every row links to the public page (`evidence_url`) that supports it, so anyone 
 | Tenure-track / tenured professors | 1,095 |
 | Research, clinical or teaching professors and full-time lecturers | 168 |
 
+## US universities with the most Bangladeshi-origin faculty
+
+| Rank | University | State | Faculty |
+|---:|---|---|---:|
+| 1 | University of New Mexico-Main Campus | New Mexico | 13 |
+| 2 | Pennsylvania State University-Main Campus | Pennsylvania | 12 |
+| 2 | University of South Carolina-Columbia | South Carolina | 12 |
+| 4 | Kennesaw State University | Georgia | 11 |
+| 4 | The University of Texas at El Paso | Texas | 11 |
+| 6 | Florida International University | Florida | 10 |
+| 6 | University of North Carolina at Charlotte | North Carolina | 10 |
+| 8 | Auburn University | Alabama | 9 |
+| 8 | Lamar University | Texas | 9 |
+| 8 | The University of Texas at Arlington | Texas | 9 |
+| 8 | University of Houston | Texas | 9 |
+| 8 | University of Missouri-Columbia | Missouri | 9 |
+| 13 | Louisiana State University and Agricultural & Mechanical College | Louisiana | 8 |
+| 13 | North Carolina A & T State University | North Carolina | 8 |
+| 13 | Tennessee State University | Tennessee | 8 |
+| 13 | The University of Alabama | Alabama | 8 |
+| 13 | The University of Texas at Tyler | Texas | 8 |
+| 13 | University of Alabama at Birmingham | Alabama | 8 |
+| 13 | University of South Florida | Florida | 8 |
+| 13 | University of Wisconsin-Green Bay | Wisconsin | 8 |
+
+The full ranking of all 484 US universities is in [`data/us_universities.csv`](data/us_universities.csv). Universities with equal counts share a rank. Counts are what public pages show: universities that block automated access are under-counted (see [Limits](#limits)).
+
 ## Charts
 
 <picture>
@@ -39,7 +66,7 @@ Every row links to the public page (`evidence_url`) that supports it, so anyone 
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="charts/states-top10-dark.svg">
-  <img src="charts/states-top10-light.svg" alt="Top 10 states and provinces, led by Texas (155), New York (57), Florida (55)" width="760">
+  <img src="charts/states-top10-light.svg" alt="Top 10 states and provinces, led by Texas (156), New York (57), Florida (55)" width="760">
 </picture>
 
 <picture>

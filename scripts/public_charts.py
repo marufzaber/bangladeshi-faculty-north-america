@@ -100,10 +100,21 @@ def rank_of(title, role_type):
     return "Full Professor (incl. chairs, distinguished)"
 
 
+def inst_by_display_name() -> dict:
+    """institutions.csv rows by the name the export shows. Same-name schools are shown with their state or province,
+    e.g. 'Lincoln University (MO)', 'York University (ON)': those keys point at the row with that state_prov."""
+    refs = list(csv.DictReader(open(HOME / "data/ref/institutions.csv", encoding="utf-8")))
+    out = {r["name"]: r for r in refs}
+    for r in refs:
+        out.setdefault(f'{r["name"]} ({r["state_prov"]})', r)
+        out[f'{r["name"]} ({r["state_prov"]})'] = r
+    return out
+
+
 def main(pub: Path) -> int:
     # full-column copy of exactly the published rows, written by build_public.py
     rows = list(csv.DictReader(open(HOME / "data/work/public_full.csv", newline="", encoding="utf-8")))
-    inst = {r["name"]: r for r in csv.DictReader(open(HOME / "data/ref/institutions.csv", encoding="utf-8"))}
+    inst = inst_by_display_name()
     bdtype = {r["canonical_name"]: r["type"] for r in csv.DictReader(open(HOME / "data/ref/bd_institutions.csv", encoding="utf-8"))}
     bdtype["Bangladesh Institute of Technology"] = "public_university"  # pre-2003 name of KUET/CUET/RUET/DUET
     n = len(rows)

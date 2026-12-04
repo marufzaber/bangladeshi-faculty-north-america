@@ -3,34 +3,34 @@
 <text x="24" y="34" font-size="17" font-weight="600" fill="#0b0b0b">Top 10 states and provinces</text>
 <text x="24" y="54" font-size="12.5" fill="#52514e">1,263 Bangladeshi-origin faculty in the US and Canada</text>
 <line x1="366" y1="72" x2="366" y2="372" stroke="#d6d5d0" stroke-width="1"/>
-<path d="M366,78 h320.0 a4,4 0 0 1 4,4 v10 a4,4 0 0 1 -4,4 h-320.0 z" fill="#2a78d6"><title>Texas: 155</title></path>
+<path d="M366,78 h320.0 a4,4 0 0 1 4,4 v10 a4,4 0 0 1 -4,4 h-320.0 z" fill="#2a78d6"><title>Texas: 156</title></path>
 <text x="356" y="91.5" font-size="13" text-anchor="end" fill="#0b0b0b">Texas</text>
-<text x="698.0" y="91.5" font-size="13" fill="#52514e">155</text>
-<path d="M366,108 h115.1 a4,4 0 0 1 4,4 v10 a4,4 0 0 1 -4,4 h-115.1 z" fill="#2a78d6"><title>New York: 57</title></path>
+<text x="698.0" y="91.5" font-size="13" fill="#52514e">156</text>
+<path d="M366,108 h114.4 a4,4 0 0 1 4,4 v10 a4,4 0 0 1 -4,4 h-114.4 z" fill="#2a78d6"><title>New York: 57</title></path>
 <text x="356" y="121.5" font-size="13" text-anchor="end" fill="#0b0b0b">New York</text>
-<text x="493.1" y="121.5" font-size="13" fill="#52514e">57</text>
-<path d="M366,138 h111.0 a4,4 0 0 1 4,4 v10 a4,4 0 0 1 -4,4 h-111.0 z" fill="#2a78d6"><title>Florida: 55</title></path>
+<text x="492.4" y="121.5" font-size="13" fill="#52514e">57</text>
+<path d="M366,138 h110.2 a4,4 0 0 1 4,4 v10 a4,4 0 0 1 -4,4 h-110.2 z" fill="#2a78d6"><title>Florida: 55</title></path>
 <text x="356" y="151.5" font-size="13" text-anchor="end" fill="#0b0b0b">Florida</text>
-<text x="489.0" y="151.5" font-size="13" fill="#52514e">55</text>
-<path d="M366,168 h100.5 a4,4 0 0 1 4,4 v10 a4,4 0 0 1 -4,4 h-100.5 z" fill="#2a78d6"><title>Illinois: 50</title></path>
+<text x="488.2" y="151.5" font-size="13" fill="#52514e">55</text>
+<path d="M366,168 h99.8 a4,4 0 0 1 4,4 v10 a4,4 0 0 1 -4,4 h-99.8 z" fill="#2a78d6"><title>Illinois: 50</title></path>
 <text x="356" y="181.5" font-size="13" text-anchor="end" fill="#0b0b0b">Illinois</text>
-<text x="478.5" y="181.5" font-size="13" fill="#52514e">50</text>
-<path d="M366,198 h98.4 a4,4 0 0 1 4,4 v10 a4,4 0 0 1 -4,4 h-98.4 z" fill="#2a78d6"><title>Alabama: 49</title></path>
+<text x="477.8" y="181.5" font-size="13" fill="#52514e">50</text>
+<path d="M366,198 h97.8 a4,4 0 0 1 4,4 v10 a4,4 0 0 1 -4,4 h-97.8 z" fill="#2a78d6"><title>Alabama: 49</title></path>
 <text x="356" y="211.5" font-size="13" text-anchor="end" fill="#0b0b0b">Alabama</text>
-<text x="476.4" y="211.5" font-size="13" fill="#52514e">49</text>
-<path d="M366,228 h98.4 a4,4 0 0 1 4,4 v10 a4,4 0 0 1 -4,4 h-98.4 z" fill="#2a78d6"><title>California: 49</title></path>
+<text x="475.8" y="211.5" font-size="13" fill="#52514e">49</text>
+<path d="M366,228 h97.8 a4,4 0 0 1 4,4 v10 a4,4 0 0 1 -4,4 h-97.8 z" fill="#2a78d6"><title>California: 49</title></path>
 <text x="356" y="241.5" font-size="13" text-anchor="end" fill="#0b0b0b">California</text>
-<text x="476.4" y="241.5" font-size="13" fill="#52514e">49</text>
-<path d="M366,258 h88.0 a4,4 0 0 1 4,4 v10 a4,4 0 0 1 -4,4 h-88.0 z" fill="#2a78d6"><title>Georgia: 44</title></path>
+<text x="475.8" y="241.5" font-size="13" fill="#52514e">49</text>
+<path d="M366,258 h87.4 a4,4 0 0 1 4,4 v10 a4,4 0 0 1 -4,4 h-87.4 z" fill="#2a78d6"><title>Georgia: 44</title></path>
 <text x="356" y="271.5" font-size="13" text-anchor="end" fill="#0b0b0b">Georgia</text>
-<text x="466.0" y="271.5" font-size="13" fill="#52514e">44</text>
-<path d="M366,288 h81.7 a4,4 0 0 1 4,4 v10 a4,4 0 0 1 -4,4 h-81.7 z" fill="#2a78d6"><title>Tennessee: 41</title></path>
+<text x="465.4" y="271.5" font-size="13" fill="#52514e">44</text>
+<path d="M366,288 h81.2 a4,4 0 0 1 4,4 v10 a4,4 0 0 1 -4,4 h-81.2 z" fill="#2a78d6"><title>Tennessee: 41</title></path>
 <text x="356" y="301.5" font-size="13" text-anchor="end" fill="#0b0b0b">Tennessee</text>
-<text x="459.7" y="301.5" font-size="13" fill="#52514e">41</text>
-<path d="M366,318 h75.4 a4,4 0 0 1 4,4 v10 a4,4 0 0 1 -4,4 h-75.4 z" fill="#2a78d6"><title>North Carolina: 38</title></path>
-<text x="356" y="331.5" font-size="13" text-anchor="end" fill="#0b0b0b">North Carolina</text>
-<text x="453.4" y="331.5" font-size="13" fill="#52514e">38</text>
-<path d="M366,348 h71.3 a4,4 0 0 1 4,4 v10 a4,4 0 0 1 -4,4 h-71.3 z" fill="#2a78d6"><title>Pennsylvania: 36</title></path>
-<text x="356" y="361.5" font-size="13" text-anchor="end" fill="#0b0b0b">Pennsylvania</text>
-<text x="449.3" y="361.5" font-size="13" fill="#52514e">36</text>
+<text x="459.2" y="301.5" font-size="13" fill="#52514e">41</text>
+<path d="M366,318 h74.9 a4,4 0 0 1 4,4 v10 a4,4 0 0 1 -4,4 h-74.9 z" fill="#2a78d6"><title>Ontario: 38</title></path>
+<text x="356" y="331.5" font-size="13" text-anchor="end" fill="#0b0b0b">Ontario</text>
+<text x="452.9" y="331.5" font-size="13" fill="#52514e">38</text>
+<path d="M366,348 h74.9 a4,4 0 0 1 4,4 v10 a4,4 0 0 1 -4,4 h-74.9 z" fill="#2a78d6"><title>North Carolina: 38</title></path>
+<text x="356" y="361.5" font-size="13" text-anchor="end" fill="#0b0b0b">North Carolina</text>
+<text x="452.9" y="361.5" font-size="13" fill="#52514e">38</text>
 </svg>
