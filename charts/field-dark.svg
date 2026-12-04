@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="336" viewBox="0 0 760 336" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" role="img" aria-label="Field">
+<rect width="760" height="336" rx="8" fill="#1a1a19"/>
+<text x="24" y="34" font-size="17" font-weight="600" fill="#f0efec">Field</text>
+<text x="24" y="54" font-size="12.5" fill="#c3c2b7">1,246 Bangladeshi-origin professors in the US and Canada</text>
+<line x1="366" y1="72" x2="366" y2="312" stroke="#3a3a38" stroke-width="1"/>
+<path d="M366,78 h320.0 a4,4 0 0 1 4,4 v10 a4,4 0 0 1 -4,4 h-320.0 z" fill="#3987e5"><title>Engineering: 354</title></path>
+<text x="356" y="91.5" font-size="13" text-anchor="end" fill="#f0efec">Engineering</text>
+<text x="698.0" y="91.5" font-size="13" fill="#c3c2b7">354</text>
+<path d="M366,108 h250.4 a4,4 0 0 1 4,4 v10 a4,4 0 0 1 -4,4 h-250.4 z" fill="#3987e5"><title>Computer Science: 278</title></path>
+<text x="356" y="121.5" font-size="13" text-anchor="end" fill="#f0efec">Computer Science</text>
+<text x="628.4" y="121.5" font-size="13" fill="#c3c2b7">278</text>
+<path d="M366,138 h145.2 a4,4 0 0 1 4,4 v10 a4,4 0 0 1 -4,4 h-145.2 z" fill="#3987e5"><title>Medicine &amp; Health: 163</title></path>
+<text x="356" y="151.5" font-size="13" text-anchor="end" fill="#f0efec">Medicine &amp; Health</text>
+<text x="523.2" y="151.5" font-size="13" fill="#c3c2b7">163</text>
+<path d="M366,168 h135.1 a4,4 0 0 1 4,4 v10 a4,4 0 0 1 -4,4 h-135.1 z" fill="#3987e5"><title>Natural Sciences: 152</title></path>
+<text x="356" y="181.5" font-size="13" text-anchor="end" fill="#f0efec">Natural Sciences</text>
+<text x="513.1" y="181.5" font-size="13" fill="#c3c2b7">152</text>
+<path d="M366,198 h97.6 a4,4 0 0 1 4,4 v10 a4,4 0 0 1 -4,4 h-97.6 z" fill="#3987e5"><title>Business: 111</title></path>
+<text x="356" y="211.5" font-size="13" text-anchor="end" fill="#f0efec">Business</text>
+<text x="475.6" y="211.5" font-size="13" fill="#c3c2b7">111</text>
+<path d="M366,228 h63.7 a4,4 0 0 1 4,4 v10 a4,4 0 0 1 -4,4 h-63.7 z" fill="#3987e5"><title>Social Sciences: 74</title></path>
+<text x="356" y="241.5" font-size="13" text-anchor="end" fill="#f0efec">Social Sciences</text>
+<text x="441.7" y="241.5" font-size="13" fill="#c3c2b7">74</text>
+<path d="M366,258 h18.9 a4,4 0 0 1 4,4 v10 a4,4 0 0 1 -4,4 h-18.9 z" fill="#3987e5"><title>Humanities: 25</title></path>
+<text x="356" y="271.5" font-size="13" text-anchor="end" fill="#f0efec">Humanities</text>
+<text x="396.9" y="271.5" font-size="13" fill="#c3c2b7">25</text>
+<path d="M366,288 h77.5 a4,4 0 0 1 4,4 v10 a4,4 0 0 1 -4,4 h-77.5 z" fill="#3987e5"><title>Other (incl. education, law): 89</title></path>
+<text x="356" y="301.5" font-size="13" text-anchor="end" fill="#f0efec">Other (incl. education, law)</text>
+<text x="455.5" y="301.5" font-size="13" fill="#c3c2b7">89</text>
+</svg>

@@ -17,33 +17,49 @@ Every row links to the public page that supports it and quotes the line that doe
 | Tenure-track / tenured | 1,077 |
 | Research, clinical or teaching professors | 169 |
 
-**By field**
+## Charts
 
-| Field | Professors |
-|---|---|
-| Engineering | 354 |
-| Computer Science | 278 |
-| Medicine & Health | 163 |
-| Natural Sciences | 152 |
-| Business | 111 |
-| Social Sciences | 74 |
-| Humanities | 25 |
-| Other / Education / Law | 89 |
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="charts/undergrad-top10-dark.svg">
+  <img src="charts/undergrad-top10-light.svg" alt="Top 10 Bangladeshi universities for their undergraduate degree, led by BUET (334) and the University of Dhaka (271)" width="760">
+</picture>
 
-**Most common undergraduate universities** (High-confidence rows)
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="charts/university-type-dark.svg">
+  <img src="charts/university-type-light.svg" alt="Pie chart: US R1 41%, US R2 19%, other US 32%, Canada U15 3%, other Canada 5%" width="760">
+</picture>
 
-| Bangladeshi university | Professors |
-|---|---|
-| Bangladesh University of Engineering and Technology (BUET) | 331 |
-| University of Dhaka | 271 |
-| Khulna University of Engineering and Technology (KUET) | 59 |
-| Jahangirnagar University | 36 |
-| Shahjalal University of Science and Technology | 35 |
-| Bangladesh Agricultural University | 28 |
-| University of Rajshahi | 25 |
-| Khulna University | 23 |
-| Chittagong University of Engineering and Technology (CUET) | 23 |
-| Rajshahi University of Engineering and Technology (RUET) | 22 |
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="charts/rank-dark.svg">
+  <img src="charts/rank-light.svg" alt="Pie chart: Assistant Professor 51%, Associate 16%, Full 19%, research/clinical/teaching 14%" width="760">
+</picture>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="charts/field-dark.svg">
+  <img src="charts/field-light.svg" alt="Professors by field, led by Engineering (354) and Computer Science (278)" width="760">
+</picture>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="charts/states-top10-dark.svg">
+  <img src="charts/states-top10-light.svg" alt="Top 10 states and provinces, led by Texas (155), New York (58) and Florida (55)" width="760">
+</picture>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="charts/undergrad-public-top10-dark.svg">
+  <img src="charts/undergrad-public-top10-light.svg" alt="Top 10 Bangladeshi public universities for the undergraduate degree" width="760">
+</picture>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="charts/undergrad-private-top10-dark.svg">
+  <img src="charts/undergrad-private-top10-light.svg" alt="Top 10 Bangladeshi private universities for the undergraduate degree, led by Ahsanullah University (14), North South University (12) and BRAC University (12)" width="760">
+</picture>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="charts/undergrad-medical-top10-dark.svg">
+  <img src="charts/undergrad-medical-top10-light.svg" alt="Top 10 Bangladeshi medical and dental colleges, led by Dhaka Medical College (18)" width="760">
+</picture>
+
+Notes: public universities dominate, so the public top 10 matches the overall top 10. University types follow the US Carnegie 2025 research designations and Canada's U15 group. "Bangladesh University" is left out of the private chart, because in catalog text it is often a truncated "Bangladesh University of Engineering and Technology". The figures behind every chart are in [`charts/aggregates.json`](charts/aggregates.json).
 
 ## Who is included
 

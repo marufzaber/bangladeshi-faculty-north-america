@@ -1,0 +1,286 @@
+{
+ "undergrad-top10": [
+  [
+   "Bangladesh University of Engineering and Technology",
+   334
+  ],
+  [
+   "University of Dhaka",
+   271
+  ],
+  [
+   "Khulna University of Engineering and Technology",
+   59
+  ],
+  [
+   "Jahangirnagar University",
+   36
+  ],
+  [
+   "Shahjalal University of Science and Technology",
+   35
+  ],
+  [
+   "Bangladesh Agricultural University",
+   28
+  ],
+  [
+   "University of Rajshahi",
+   25
+  ],
+  [
+   "Khulna University",
+   23
+  ],
+  [
+   "Chittagong University of Engineering and Technology",
+   23
+  ],
+  [
+   "Rajshahi University of Engineering and Technology",
+   22
+  ]
+ ],
+ "university-type": [
+  [
+   "US R1 (very high research)",
+   507
+  ],
+  [
+   "US R2 (high research)",
+   233
+  ],
+  [
+   "Other US universities",
+   401
+  ],
+  [
+   "Canada U15 (research-intensive)",
+   41
+  ],
+  [
+   "Other Canadian universities",
+   64
+  ]
+ ],
+ "rank": [
+  [
+   "Assistant Professor",
+   632
+  ],
+  [
+   "Associate Professor",
+   205
+  ],
+  [
+   "Full Professor (incl. chairs, distinguished)",
+   240
+  ],
+  [
+   "Research / clinical / teaching professor",
+   169
+  ]
+ ],
+ "field": [
+  [
+   "Engineering",
+   354
+  ],
+  [
+   "Computer Science",
+   278
+  ],
+  [
+   "Medicine & Health",
+   163
+  ],
+  [
+   "Natural Sciences",
+   152
+  ],
+  [
+   "Business",
+   111
+  ],
+  [
+   "Social Sciences",
+   74
+  ],
+  [
+   "Humanities",
+   25
+  ],
+  [
+   "Other (incl. education, law)",
+   89
+  ]
+ ],
+ "states-top10": [
+  [
+   "Texas",
+   155
+  ],
+  [
+   "New York",
+   58
+  ],
+  [
+   "Florida",
+   55
+  ],
+  [
+   "Illinois",
+   50
+  ],
+  [
+   "Alabama",
+   49
+  ],
+  [
+   "California",
+   44
+  ],
+  [
+   "Georgia",
+   43
+  ],
+  [
+   "North Carolina",
+   41
+  ],
+  [
+   "Pennsylvania",
+   39
+  ],
+  [
+   "Tennessee",
+   39
+  ]
+ ],
+ "undergrad-public-top10": [
+  [
+   "Bangladesh University of Engineering and Technology",
+   334
+  ],
+  [
+   "University of Dhaka",
+   271
+  ],
+  [
+   "Khulna University of Engineering and Technology",
+   59
+  ],
+  [
+   "Jahangirnagar University",
+   36
+  ],
+  [
+   "Shahjalal University of Science and Technology",
+   35
+  ],
+  [
+   "Bangladesh Agricultural University",
+   28
+  ],
+  [
+   "University of Rajshahi",
+   25
+  ],
+  [
+   "Khulna University",
+   23
+  ],
+  [
+   "Chittagong University of Engineering and Technology",
+   23
+  ],
+  [
+   "Rajshahi University of Engineering and Technology",
+   22
+  ]
+ ],
+ "undergrad-private-top10": [
+  [
+   "Ahsanullah University of Science and Technology",
+   14
+  ],
+  [
+   "North South University",
+   12
+  ],
+  [
+   "BRAC University",
+   12
+  ],
+  [
+   "American International University-Bangladesh",
+   10
+  ],
+  [
+   "International Islamic University Chittagong",
+   3
+  ],
+  [
+   "United International University",
+   3
+  ],
+  [
+   "Daffodil International University",
+   2
+  ],
+  [
+   "Independent University, Bangladesh",
+   2
+  ],
+  [
+   "University of Development Alternative",
+   2
+  ],
+  [
+   "Premier University, Chittagong",
+   2
+  ]
+ ],
+ "undergrad-medical-top10": [
+  [
+   "Dhaka Medical College",
+   18
+  ],
+  [
+   "Sir Salimullah Medical College",
+   6
+  ],
+  [
+   "Mymensingh Medical College",
+   5
+  ],
+  [
+   "Rajshahi Medical College",
+   3
+  ],
+  [
+   "Sher-e-Bangla Medical College",
+   2
+  ],
+  [
+   "Sylhet MAG Osmani Medical College",
+   2
+  ],
+  [
+   "Shaheed Suhrawardy Medical College",
+   2
+  ],
+  [
+   "Chittagong Medical College",
+   2
+  ],
+  [
+   "Rangpur Medical College",
+   1
+  ],
+  [
+   "Jahurul Islam Medical College",
+   1
+  ]
+ ]
+}
