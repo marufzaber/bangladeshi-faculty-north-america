@@ -24,7 +24,7 @@ Each candidate was checked against the text of public pages:
 - **Role:** the title had to contain "Professor", or be a full-time Lecturer or Research/Teaching Faculty title. Emeriti, adjuncts, part-time instructors, visiting faculty, postdocs and students were excluded.
 - **Identity:** records for the same person from different sources were merged. Different people with the same name were kept apart (different ORCIDs, different given names). A Bangladeshi affiliation that belonged to a namesake at another institution was rejected.
 
-Each verified person gets a confidence level. **High** means explicit origin evidence (a Bangladeshi degree, or born or raised in Bangladesh) on a public page. **Medium** means indirect evidence only. The public list includes both, but keeps only complete entries: name, country, university, department and undergraduate institution must all be known. In practice almost every published row rests on a stated undergraduate degree.
+Each verified person gets a confidence level. **High** means explicit origin evidence (a Bangladeshi degree, or born or raised in Bangladesh) on a public page. **Medium** means indirect evidence only. The public list includes both. Fields that no public page states (department, undergraduate institution) are left blank.
 
 ## 4. Quality checks
 

@@ -1,8 +1,8 @@
 #!/usr/bin/env python3
 """Build the public release from data/out/faculty.csv.
 
-Rows (Owner, 2026-12-04): High and Medium, professor/lecturer roles (role_type != excluded), and only rows
-where name, country, institution, department and undergrad_institution are all filled.
+Rows (Owner, 2026-12-04): High and Medium, professor/lecturer roles (role_type != excluded). Department and
+undergrad fields stay blank when unknown (they are not a filter).
 Columns (Owner): name, country, institution, department, title, profile_url (first of profile_url,
 homepage_url, linkedin_url), undergrad_institution, undergrad_degree, evidence_url.
 
@@ -15,7 +15,7 @@ from collections import Counter
 from pathlib import Path
 
 HOME = Path(__file__).resolve().parent.parent
-REQUIRED = ("name", "country", "institution", "department", "undergrad_institution")
+REQUIRED = ("name", "country", "institution")   # Owner 2026-12-04: keep rows with blank department/undergrad
 COLS = ["name", "country", "institution", "department", "title", "profile_url",
         "undergrad_institution", "undergrad_degree", "evidence_url"]
 MAX_BYTES = 450_000

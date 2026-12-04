@@ -1,6 +1,6 @@
 # Bangladeshi-Origin Professors in the US and Canada
 
-A public, evidence-backed list of **1,046 faculty of Bangladeshi origin** at **470 universities** in the United States and Canada, compiled from public university web pages in November–December 2026.
+A public, evidence-backed list of **1,246 faculty of Bangladeshi origin** at **514 universities** in the United States and Canada, compiled from public university web pages in November–December 2026.
 
 **→ [Browse the list](data/browse/) · [Download faculty.csv](data/faculty.csv) · [How it was built](METHODOLOGY.md) · [Request a correction or removal](CORRECTIONS.md)**
 
@@ -10,66 +10,65 @@ Every row links to the public page (`evidence_url`) that supports it, so anyone 
 
 | | |
 |---|---|
-| Faculty | **1,046** (964 in the US, 82 in Canada) |
-| Universities | 470 |
-| Tenure-track / tenured professors | 905 |
-| Research, clinical or teaching professors and full-time lecturers | 141 |
+| Faculty | **1,246** (1,142 in the US, 104 in Canada) |
+| Universities | 514 |
+| Tenure-track / tenured professors | 1,077 |
+| Research, clinical or teaching professors and full-time lecturers | 169 |
 
 ## Charts
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="charts/undergrad-top10-dark.svg">
-  <img src="charts/undergrad-top10-light.svg" alt="Top 10 Bangladeshi universities for the undergraduate degree, led by Bangladesh University of Engineering and Technology (327), University of Dhaka (260), Khulna University of Engineering and Technology (56)" width="760">
+  <img src="charts/undergrad-top10-light.svg" alt="Top 10 Bangladeshi universities for the undergraduate degree, led by Bangladesh University of Engineering and Technology (340), University of Dhaka (271), Khulna University of Engineering and Technology (59)" width="760">
 </picture>
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="charts/university-type-dark.svg">
-  <img src="charts/university-type-light.svg" alt="Pie chart: US R1 (very high research) 41%, US R2 (high research) 19%, Other US universities 33%, Canada U15 (research-intensive) 3%, Other Canadian universities 5%" width="760">
+  <img src="charts/university-type-light.svg" alt="Pie chart: US R1 (very high research) 41%, US R2 (high research) 19%, Other US universities 32%, Canada U15 (research-intensive) 3%, Other Canadian universities 5%" width="760">
 </picture>
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="charts/rank-dark.svg">
-  <img src="charts/rank-light.svg" alt="Pie chart: Assistant Professor 50%, Associate Professor 17%, Full Professor (incl. chairs, distinguished) 19%, Research / clinical / teaching professor 13%" width="760">
+  <img src="charts/rank-light.svg" alt="Pie chart: Assistant Professor 51%, Associate Professor 16%, Full Professor (incl. chairs, distinguished) 19%, Research / clinical / teaching professor 14%" width="760">
 </picture>
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="charts/field-dark.svg">
-  <img src="charts/field-light.svg" alt="Faculty by field, led by Engineering (327), Computer Science (245)" width="760">
+  <img src="charts/field-light.svg" alt="Faculty by field, led by Engineering (354), Computer Science (278)" width="760">
 </picture>
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="charts/states-top10-dark.svg">
-  <img src="charts/states-top10-light.svg" alt="Top 10 states and provinces, led by Texas (130), New York (49), Florida (49)" width="760">
+  <img src="charts/states-top10-light.svg" alt="Top 10 states and provinces, led by Texas (155), New York (58), Florida (55)" width="760">
 </picture>
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="charts/undergrad-public-top10-dark.svg">
-  <img src="charts/undergrad-public-top10-light.svg" alt="Top 10 Bangladeshi public universities for the undergraduate degree, led by Bangladesh University of Engineering and Technology (327), University of Dhaka (260)" width="760">
+  <img src="charts/undergrad-public-top10-light.svg" alt="Top 10 Bangladeshi public universities for the undergraduate degree, led by Bangladesh University of Engineering and Technology (340), University of Dhaka (271)" width="760">
 </picture>
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="charts/undergrad-private-top10-dark.svg">
-  <img src="charts/undergrad-private-top10-light.svg" alt="Top 10 Bangladeshi private universities for the undergraduate degree, led by Ahsanullah University of Science and Technology (13), BRAC University (12), North South University (11)" width="760">
+  <img src="charts/undergrad-private-top10-light.svg" alt="Top 10 Bangladeshi private universities for the undergraduate degree, led by Ahsanullah University of Science and Technology (14), North South University (12), BRAC University (12)" width="760">
 </picture>
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="charts/undergrad-medical-top10-dark.svg">
-  <img src="charts/undergrad-medical-top10-light.svg" alt="Top 10 Bangladeshi medical and dental colleges, led by Dhaka Medical College (17)" width="760">
+  <img src="charts/undergrad-medical-top10-light.svg" alt="Top 10 Bangladeshi medical and dental colleges, led by Dhaka Medical College (18)" width="760">
 </picture>
 
-Notes: public universities dominate, so the public top 10 matches the overall top 10. University types follow the US Carnegie 2025 research designations and Canada's U15 group. "Bangladesh University" is left out of the private chart, because in catalog text it is often a truncated "Bangladesh University of Engineering and Technology". The figures behind every chart are in [`charts/aggregates.json`](charts/aggregates.json).
+Notes: the undergraduate charts count people whose Bangladeshi undergraduate institution is known. Public universities dominate, so the public top 10 matches the overall top 10. University types follow the US Carnegie 2025 research designations and Canada's U15 group. "Bangladesh University" is left out of the private chart, because in catalog text it is often a truncated "Bangladesh University of Engineering and Technology". The figures behind every chart are in [`charts/aggregates.json`](charts/aggregates.json).
 
 ## Who is included
 
-A person is listed when **all** of these hold:
+A person is listed when **both** hold:
 
 1. **They hold a faculty position** at a US or Canadian university or college: any title containing "Professor" (Assistant, Associate, Full, Distinguished, endowed chairs, and Research, Clinical or Teaching Professor), plus full-time Lecturer and Research or Teaching Faculty titles. Emeriti, adjuncts, part-time instructors, visiting faculty and postdocs are not included.
-2. **A public page shows Bangladeshi origin**: almost always an undergraduate (or master's) degree from a Bangladeshi institution; for a few people, a statement that they were born or raised in Bangladesh. Inferences from names alone are never used.
-3. **The entry is complete**: name, country, university, department and undergraduate institution are all known.
+2. **A public page shows Bangladeshi origin**: usually an undergraduate (or master's) degree from a Bangladeshi institution; otherwise a statement that they were born or raised in Bangladesh, or, for a small number marked by weaker evidence, an earlier position at a Bangladeshi institution or a listing by a Bangladeshi community organization. Inferences from names alone are never used.
 
 ## The data
 
-[`data/faculty.csv`](data/faculty.csv) has one row per person. GitHub can't display a CSV this large as a table, so the same rows are split into parts in [`data/browse/`](data/browse/) that GitHub shows as tables. They are sorted by country, university and name.
+[`data/faculty.csv`](data/faculty.csv) has one row per person. GitHub can't display a CSV this large as a table, so the same rows are split into parts in [`data/browse/`](data/browse/) that GitHub shows as tables. They are sorted by country, university and name. A blank cell means the information wasn't found on a public page.
 
 | Column | Meaning |
 |---|---|
@@ -78,7 +77,7 @@ A person is listed when **all** of these hold:
 | `institution` | University or college |
 | `department` | Department or school |
 | `title` | Position, as shown on the university's page |
-| `profile_url` | Official profile page; otherwise a personal homepage or LinkedIn page (empty if none was found) |
+| `profile_url` | Official profile page; otherwise a personal homepage or LinkedIn page |
 | `undergrad_institution`, `undergrad_degree` | Undergraduate institution and degree |
 | `evidence_url` | The public page that shows the Bangladeshi degree or origin |
 
