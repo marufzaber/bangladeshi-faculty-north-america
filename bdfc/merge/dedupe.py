@@ -422,8 +422,10 @@ def group(rows: list, common: set[str] | None = None, person_pages: set[str] | N
         if not owner_include(r) or name_key(names[i]) in common:
             continue
         for j in range(n):
+            # strict names only: the fuzzy matcher joins transliteration variants of DIFFERENT people across
+            # institutions ('Nafisa Tasneem' StFX absorbed 'Nafisa Tanjeem' US-168430, 2026-12-04)
             if j != i and rows[j]["inst_id"] != r["inst_id"] and tok[i] & tok[j] and uf.find(i) != uf.find(j) \
-                    and same_name(names[i], names[j]):
+                    and name_key(names[j]) not in common and owner_absorb_name_match(names[i], names[j]):
                 uf.union(i, j)
     groups: dict[int, list] = {}
     for i in range(n):
@@ -431,6 +433,14 @@ def group(rows: list, common: set[str] | None = None, person_pages: set[str] | N
     people = [Person(sorted(m, key=rank, reverse=True)) for m in groups.values()]
     people.sort(key=lambda p: p.primary["cand_id"])
     return people
+
+
+def owner_absorb_name_match(a: str | None, b: str | None) -> bool:
+    """Strict name test for Owner-named absorption: the same non-empty name key, or the same full given names and
+    surname up to middle initials. name_key drops Md/Mohammad and common tokens, so 'Mohammad Yousuf' and
+    'Mohammad Siddiquee' both key to '': an empty key never matches (2026-12-04, 18 people absorbed into one)."""
+    ka, kb = name_key(a), name_key(b)
+    return bool(ka) and ka == kb or same_name_missing_initial(a, b)
 
 
 def other_appointments(con: sqlite3.Connection, p: Person) -> list[dict]:

@@ -24,7 +24,7 @@ from pathlib import Path
 
 from .. import paths
 from ..verify.verify import EXCLUDED_TITLE, find_verbatim, role_from_title
-from . import dedupe, enrich
+from . import dedupe, enrich, fills
 from .fields import field_of
 from .quality import NONFACULTY_TITLE, clean_department, clean_title, dept_from_title, is_sentence_title
 
@@ -434,6 +434,18 @@ def phase(msg: str) -> None:
     print(f"[export +{time.time() - _T0[0]:.0f}s] {msg}", file=sys.stderr, flush=True)
 
 
+def buet_continues(url: str | None, quote: str | None) -> bool:
+    """The evidence quote ends at 'Bangladesh University' because the page wraps the name onto the next line; the
+    page itself continues 'of Engineering ...' (BUET, not the private Bangladesh University)."""
+    if not url or not quote or not re.search(r"(?i)Bangladesh\s+Univ(?:ersity|\.)?[\s,;.]*\d{0,4}[\s,;.]*$", quote.strip()):
+        return False
+    text = _read_text(url)
+    if not text:
+        return False
+    i = text.find(quote.strip())
+    return i >= 0 and bool(re.match(r"(?is)^[\s,;.]*(?:of\s+)?Eng", text[i + len(quote.strip()):i + len(quote.strip()) + 40]))
+
+
 def person_name(p: dedupe.Person) -> str:
     """The primary's verified/candidate name; when it has none (an ORCID record with a private name), the
     first non-empty name among the other members, then the name line of an ORCID record text."""
@@ -508,6 +520,29 @@ def enrich_row(con: sqlite3.Connection, p: dedupe.Person, r: dict, inst_id: str 
     return profile, jy, ("stated" if jy else None)
 
 
+_INST_LABELS: dict[str, str] = {}   # inst_id -> "Name (ST)" for institutions whose name another institution shares
+
+
+def inst_labels(con: sqlite3.Connection) -> dict[str, str]:
+    """Institutions that share a name (Lincoln University MO/PA, York University NE/ON) get the state/province in
+    parentheses, so two people at different institutions never read as one in faculty.csv. Unique names stay as is."""
+    if not _INST_LABELS:
+        rows = con.execute("SELECT inst_id, name, state_prov, city FROM institutions").fetchall()
+        count: dict[str, int] = {}
+        for r in rows:
+            count[r["name"]] = count.get(r["name"], 0) + 1
+        seen: dict[str, set] = {}
+        for r in rows:
+            if count[r["name"]] > 1:
+                lab = f"{r['name']} ({r['state_prov']})" if r["state_prov"] else f"{r['name']} ({r['inst_id']})"
+                if lab in seen.setdefault(r["name"], set()):   # same state too: the city tells them apart
+                    lab = f"{r['name']} ({r['state_prov']}, {r['city'] or r['inst_id']})"
+                seen[r["name"]].add(lab)
+                _INST_LABELS[r["inst_id"]] = lab
+        _INST_LABELS[""] = ""   # marks the map as built even when no name collides
+    return _INST_LABELS
+
+
 def person_row(con: sqlite3.Connection, p: dedupe.Person, appts: list[dict]) -> dict:
     prim = p.primary
     inst = con.execute("SELECT name, country FROM institutions WHERE inst_id=?", (prim["inst_id"],)).fetchone()
@@ -571,6 +606,8 @@ def person_row(con: sqlite3.Connection, p: dedupe.Person, appts: list[dict]) -> 
     ev_url, ev_quote = prim["evidence_url"], prim["evidence_quote"]
     if prim["verdict"] == "bd_origin" and (fixed := directory_evidence(p, ev_url, ev_quote)):
         ev_url, ev_quote = fixed
+    if r["undergrad_institution"] == "Bangladesh University" and buet_continues(ev_url, ev_quote):
+        r["undergrad_institution"] = "Bangladesh University of Engineering and Technology"
     # a listing of a member at this institution only (a member kept for another institution has its own page)
     profile = next((m["profile_url"] for m in p.members if m["profile_url"] and m["inst_id"] == inst_id), None) \
         or lst.get("profile_url")
@@ -585,7 +622,7 @@ def person_row(con: sqlite3.Connection, p: dedupe.Person, appts: list[dict]) -> 
         role_type=(role_from_title(rh["title"]) if rh else role_from_title(r["title"]) if listing_wins
                    else _role(prim, lst, ous.get("title") or orcid_title(p))
                    or role_from_title(real_title(r["title"]))),  # title filled from another member (QA 2026-12-02)
-        institution=inst["name"] if inst else (inst_id or ""),
+        institution=inst_labels(con).get(inst_id) or inst["name"] if inst else (inst_id or ""),
         profile_url=profile,
         joining_year=jy, joining_year_source=js,
         origin_basis=_basis(p),
@@ -599,6 +636,7 @@ def person_row(con: sqlite3.Connection, p: dedupe.Person, appts: list[dict]) -> 
     if enrich.is_roster_url(r.get("homepage_url")):   # a catalog/calendar/directory page is evidence, not a homepage
         r["homepage_url"] = None
     out = {k: ("" if r.get(k) is None else r[k]) for k in FACULTY_COLS}
+    fills.apply(out)   # researched values for blank department / undergrad fields (data/seed/field_fills.csv)
     out["_inst_id"] = inst_id  # internal (summary by tier); not written
     if profile_before:
         pre.add("profile_url")
@@ -619,6 +657,33 @@ def blank_shared_homepages(rows: list[dict]) -> None:
     for r in rows:
         if r.get("homepage_url") in shared:
             r["homepage_url"] = ""
+
+
+SAME_PERSON_COLS = ["keep_name", "keep_institution", "drop_name", "drop_institution", "reason", "evidence_url"]
+
+
+def apply_same_person(faculty: list[dict], seed: Path, out: Path) -> tuple[list[dict], int]:
+    """Reviewed duplicates (data/seed/same_person.csv: one person listed twice, e.g. a mover still listed at the old
+    university, or two spellings at one university). The `drop` row leaves faculty.csv, and its title and
+    institution go into the kept row's other_appointments. Pairs are by exact name + institution; a pair whose rows
+    are not both present is skipped. Every applied merge is listed in `out`."""
+    if not seed.exists():
+        return faculty, 0
+    pairs = list(csv.DictReader(seed.open(newline="", encoding="utf-8")))
+    idx = {(r["name"], r["institution"]): r for r in faculty}
+    gone, log = set(), []
+    for pr in pairs:
+        k, d = (pr["keep_name"], pr["keep_institution"]), (pr["drop_name"], pr["drop_institution"])
+        if k == d or k not in idx or d not in idx or id(idx[k]) in gone or id(idx[d]) in gone:
+            continue
+        kr, dr = idx[k], idx[d]
+        extra = ", ".join(x for x in (dr.get("title"), dr.get("department"), dr.get("institution")) if x)
+        if d[1] != k[1] and extra and extra not in (kr.get("other_appointments") or ""):
+            kr["other_appointments"] = "; ".join(x for x in (kr.get("other_appointments"), extra) if x)
+        gone.add(id(dr))
+        log.append(dict(pr))
+    _write_csv(out, SAME_PERSON_COLS, log)
+    return [r for r in faculty if id(r) not in gone], len(log)
 
 
 def drop_faculty_namesakes(faculty: list[dict], unconfirmed: list[dict], reasons: dict,
@@ -885,6 +950,7 @@ def _export(con: sqlite3.Connection, out_dir: Path | None = None, snapshot_date:
     out_dir = Path(out_dir or paths.OUT_DIR)
     prev = _read_faculty(out_dir / "faculty.csv")
     _MATCHERS.clear()
+    _INST_LABELS.clear()
     from . import summary
     summary.PAGE_STATS.clear()
     _LISTINGS.clear()  # rebuilt per export: institutions may change, and id(con) can be reused
@@ -936,6 +1002,9 @@ def _export(con: sqlite3.Connection, out_dir: Path | None = None, snapshot_date:
     blank_shared_homepages(faculty + unconfirmed)
     namesakes: list[dict] = []
     unconfirmed, n_dup = drop_faculty_namesakes(faculty, unconfirmed, reasons, namesakes)
+    faculty, n_same = apply_same_person(faculty, Path(paths.HOME) / "data" / "seed" / "same_person.csv",
+                                        out_dir / "same_person_merged.csv")
+    phase(f"reviewed duplicates merged: {n_same}")
     write_merged_records(out_dir / "merged_records.csv", people, done, namesakes)
     key = lambda r: (r["country"], r["institution"], r["name"])  # noqa: E731
     faculty.sort(key=key)
