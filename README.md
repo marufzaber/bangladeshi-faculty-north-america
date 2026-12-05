@@ -1,10 +1,22 @@
-# Bangladeshi-Origin Professors in the US and Canada
+# Bangladeshi Professors in the USA and Canada: 1,407 Bangladeshi-Origin Faculty
 
-A public, evidence-backed list of **1,407 faculty of Bangladeshi origin** at **549 universities** in the United States and Canada, compiled from public university web pages in November–December 2026.
+A public, evidence-backed list of **1,407 Bangladeshi-origin professors and faculty** at **549 universities** in the United States and Canada (1,285 in the US, 122 in Canada), compiled from public university web pages in November–December 2026. It covers Bangladeshi-American and Bangladeshi-Canadian academics in engineering, computer science, medicine, the sciences, business and the social sciences, including alumni of BUET, the University of Dhaka and other Bangladeshi universities.
 
-**→ [Browse the list](data/browse/) · [Download faculty.csv](data/faculty.csv) · [How it was built](METHODOLOGY.md) · [Request a correction or removal](CORRECTIONS.md)**
+**→ [Browse by department](departments/README.md) · [Browse the full list](data/browse/) · [Download faculty.csv](data/faculty.csv) · [US universities ranked](data/us_universities.csv) · [How it was built](METHODOLOGY.md) · [Request a correction or removal](CORRECTIONS.md)**
 
 Every row links to the public page (`evidence_url`) that supports it, so anyone can check it.
+
+## Browse by department
+
+- [Engineering](departments/engineering.md) (399)
+- [Computer Science](departments/computer-science.md) (321)
+- [Medicine and Health Sciences](departments/medicine-and-health.md) (193)
+- [Natural Sciences (Physics, Chemistry, Biology, Mathematics, ...)](departments/natural-sciences.md) (176)
+- [Business, Economics and Finance](departments/business.md) (124)
+- [Social Sciences](departments/social-sciences.md) (94)
+- [Humanities](departments/humanities.md) (27)
+- [Education and Law](departments/education-and-law.md) (9)
+- [Other Fields](departments/other-fields.md) (64)
 
 ## At a glance
 

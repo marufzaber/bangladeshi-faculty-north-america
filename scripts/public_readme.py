@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Regenerate the top of the public README (numbers, charts, inclusion rules, columns) from
 data/stats.json + charts/aggregates.json; keeps everything from '## Limits' on. Usage: public_readme.py <dir>"""
-import csv, json, sys
+import csv, json, re, sys
 from pathlib import Path
 
 pub = Path(sys.argv[1])
@@ -18,13 +18,19 @@ top = [r for r in us_rank if int(r["rank"]) <= 20]
 top_us = "| Rank | University | State | Faculty |\n|---:|---|---|---:|\n" + "\n".join(
     f"| {r['rank']} | {r['institution']} | {r['state']} | {r['faculty']} |" for r in top)
 n_us_inst = len(us_rank)
-head = f"""# Bangladeshi-Origin Professors in the US and Canada
+dept_index = [(m.group(1), m.group(2), int(m.group(3).replace(",", ""))) for m in re.finditer(
+    r"^\| \[(.+?)\]\((.+?)\.md\) \| ([\d,]+) \|", (pub / "departments/README.md").read_text(encoding="utf-8"), re.M)]
+head = f"""# Bangladeshi Professors in the USA and Canada: {n:,} Bangladeshi-Origin Faculty
 
-A public, evidence-backed list of **{n:,} faculty of Bangladeshi origin** at **{ni} universities** in the United States and Canada, compiled from public university web pages in November–December 2026.
+A public, evidence-backed list of **{n:,} Bangladeshi-origin professors and faculty** at **{ni} universities** in the United States and Canada ({us:,} in the US, {ca:,} in Canada), compiled from public university web pages in November–December 2026. It covers Bangladeshi-American and Bangladeshi-Canadian academics in engineering, computer science, medicine, the sciences, business and the social sciences, including alumni of BUET, the University of Dhaka and other Bangladeshi universities.
 
-**→ [Browse the list](data/browse/) · [Download faculty.csv](data/faculty.csv) · [How it was built](METHODOLOGY.md) · [Request a correction or removal](CORRECTIONS.md)**
+**→ [Browse by department](departments/README.md) · [Browse the full list](data/browse/) · [Download faculty.csv](data/faculty.csv) · [US universities ranked](data/us_universities.csv) · [How it was built](METHODOLOGY.md) · [Request a correction or removal](CORRECTIONS.md)**
 
 Every row links to the public page (`evidence_url`) that supports it, so anyone can check it.
+
+## Browse by department
+
+""" + "\n".join(f"- [{t}](departments/{sl}.md) ({c:,})" for t, sl, c in dept_index) + f"""
 
 ## At a glance
 
