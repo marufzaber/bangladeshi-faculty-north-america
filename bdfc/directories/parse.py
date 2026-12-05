@@ -136,7 +136,7 @@ TITLE_WORDS = re.compile(
 _TITLE_CLASS = re.compile(r"title|position|job|rank|role|appointment|designation|faculty-type|subtitle|"
                           r"field--name-field-(?:title|position|rank)", re.I)
 _NAME_CLASS = re.compile(r"(?:^|[-_ ])(?:name|fullname|full-name|person-name|title-name|people-name|"
-                         r"profile-name|faculty-name|staff-name|card-title|card__title)(?:$|[-_ ])", re.I)
+                         r"profile-name|faculty-name|staff-name|card-title|card__title|listitem-title|listitem-name)(?:$|[-_ ])", re.I)
 _DEPT_CLASS = re.compile(r"department|dept|unit|division|program|affiliation", re.I)
 
 BLOCK_TAGS = {"p", "div", "li", "tr", "td", "th", "dd", "dt", "h1", "h2", "h3", "h4", "h5", "h6", "br",
@@ -269,6 +269,10 @@ def _cls(el) -> str:
 
 
 # ------------------------------------------------------------------------------------------ records
+_CARD_NOISE = re.compile(r"^\W*(show|view|see|read|more|click|email|e-mail|phone|office|photo|image|picture|headshot|skip|contact|"
+                         r"profile|website|link|expand|open|close)\b", re.I)
+
+
 def _record(el, base: str) -> Entry | None:
     """Extract one person from a record element, or None."""
     txt = _text(el)
@@ -293,6 +297,11 @@ def _record(el, base: str) -> Entry | None:
         ls = _lines(el)
         if ls and looks_like_name(ls[0]):
             name = clean_name(ls[0])
+        else:   # widget cards open with button/screen-reader text ("Show more about Dr. X"): first name-like of a few lines
+            for l in ls[1:5]:
+                if not _CARD_NOISE.match(l) and looks_like_name(l):
+                    name = clean_name(l)
+                    break
     if not name:
         return None
     # names that link to several people's names are lists, not records

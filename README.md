@@ -1,6 +1,6 @@
 # Bangladeshi-Origin Professors in the US and Canada
 
-A public, evidence-backed list of **1,391 faculty of Bangladeshi origin** at **548 universities** in the United States and Canada, compiled from public university web pages in November–December 2026.
+A public, evidence-backed list of **1,407 faculty of Bangladeshi origin** at **549 universities** in the United States and Canada, compiled from public university web pages in November–December 2026.
 
 **→ [Browse the list](data/browse/) · [Download faculty.csv](data/faculty.csv) · [How it was built](METHODOLOGY.md) · [Request a correction or removal](CORRECTIONS.md)**
 
@@ -10,10 +10,10 @@ Every row links to the public page (`evidence_url`) that supports it, so anyone 
 
 | | |
 |---|---|
-| Faculty | **1,391** (1,270 in the US, 121 in Canada) |
-| Universities | 548 |
-| Tenure-track / tenured professors | 1,201 |
-| Research, clinical or teaching professors and full-time lecturers | 190 |
+| Faculty | **1,407** (1,285 in the US, 122 in Canada) |
+| Universities | 549 |
+| Tenure-track / tenured professors | 1,216 |
+| Research, clinical or teaching professors and full-time lecturers | 191 |
 
 ## US universities with the most Bangladeshi-origin faculty
 
@@ -24,11 +24,11 @@ Every row links to the public page (`evidence_url`) that supports it, so anyone 
 | 3 | Pennsylvania State University-Main Campus | Pennsylvania | 12 |
 | 3 | University of South Carolina-Columbia | South Carolina | 12 |
 | 5 | Kennesaw State University | Georgia | 11 |
+| 5 | Texas A&M University-College Station | Texas | 11 |
 | 5 | The University of Texas at El Paso | Texas | 11 |
-| 7 | Florida International University | Florida | 10 |
-| 7 | Texas A&M University-College Station | Texas | 10 |
-| 7 | University of Missouri-Columbia | Missouri | 10 |
-| 7 | University of North Carolina at Charlotte | North Carolina | 10 |
+| 5 | University of Missouri-Columbia | Missouri | 11 |
+| 9 | Florida International University | Florida | 10 |
+| 9 | University of North Carolina at Charlotte | North Carolina | 10 |
 | 11 | Auburn University | Alabama | 9 |
 | 11 | George Mason University | Virginia | 9 |
 | 11 | Lamar University | Texas | 9 |
@@ -40,20 +40,20 @@ Every row links to the public page (`evidence_url`) that supports it, so anyone 
 | 19 | North Carolina A & T State University | North Carolina | 8 |
 | 19 | Tennessee State University | Tennessee | 8 |
 | 19 | Texas A & M International University | Texas | 8 |
+| 19 | Texas State University | Texas | 8 |
 | 19 | Texas Tech University | Texas | 8 |
 | 19 | The University of Alabama | Alabama | 8 |
 | 19 | The University of Texas at Tyler | Texas | 8 |
 | 19 | University of Alabama at Birmingham | Alabama | 8 |
-| 19 | University of Central Florida | Florida | 8 |
 | 19 | University of South Florida | Florida | 8 |
 
-The full ranking of all 505 US universities is in [`data/us_universities.csv`](data/us_universities.csv). Universities with equal counts share a rank. Counts are what public pages show: universities that block automated access are under-counted (see [Limits](#limits)).
+The full ranking of all 506 US universities is in [`data/us_universities.csv`](data/us_universities.csv). Universities with equal counts share a rank. Counts are what public pages show: universities that block automated access are under-counted (see [Limits](#limits)).
 
 ## Charts
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="charts/undergrad-top10-dark.svg">
-  <img src="charts/undergrad-top10-light.svg" alt="Top 10 Bangladeshi universities for the undergraduate degree, led by Bangladesh University of Engineering and Technology (391), University of Dhaka (304), Khulna University of Engineering and Technology (61)" width="760">
+  <img src="charts/undergrad-top10-light.svg" alt="Top 10 Bangladeshi universities for the undergraduate degree, led by Bangladesh University of Engineering and Technology (392), University of Dhaka (312), Khulna University of Engineering and Technology (61)" width="760">
 </picture>
 
 <picture>
@@ -63,27 +63,27 @@ The full ranking of all 505 US universities is in [`data/us_universities.csv`](d
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="charts/rank-dark.svg">
-  <img src="charts/rank-light.svg" alt="Pie chart: Assistant Professor 49%, Associate Professor 16%, Full Professor (incl. chairs, distinguished) 21%, Research / clinical / teaching professor 14%" width="760">
+  <img src="charts/rank-light.svg" alt="Pie chart: Assistant Professor 49%, Associate Professor 16%, Full Professor (incl. chairs, distinguished) 22%, Research / clinical / teaching professor 14%" width="760">
 </picture>
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="charts/field-dark.svg">
-  <img src="charts/field-light.svg" alt="Faculty by field, led by Engineering (397), Computer Science (322)" width="760">
+  <img src="charts/field-light.svg" alt="Faculty by field, led by Engineering (399), Computer Science (321)" width="760">
 </picture>
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="charts/states-top10-dark.svg">
-  <img src="charts/states-top10-light.svg" alt="Top 10 states and provinces, led by Texas (179), New York (62), Florida (57)" width="760">
+  <img src="charts/states-top10-light.svg" alt="Top 10 states and provinces, led by Texas (184), New York (62), California (57)" width="760">
 </picture>
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="charts/undergrad-public-top10-dark.svg">
-  <img src="charts/undergrad-public-top10-light.svg" alt="Top 10 Bangladeshi public universities for the undergraduate degree, led by Bangladesh University of Engineering and Technology (391), University of Dhaka (304)" width="760">
+  <img src="charts/undergrad-public-top10-light.svg" alt="Top 10 Bangladeshi public universities for the undergraduate degree, led by Bangladesh University of Engineering and Technology (392), University of Dhaka (312)" width="760">
 </picture>
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="charts/undergrad-private-top10-dark.svg">
-  <img src="charts/undergrad-private-top10-light.svg" alt="Top 10 Bangladeshi private universities for the undergraduate degree, led by North South University (17), Ahsanullah University of Science and Technology (15), BRAC University (14)" width="760">
+  <img src="charts/undergrad-private-top10-light.svg" alt="Top 10 Bangladeshi private universities for the undergraduate degree, led by North South University (17), Ahsanullah University of Science and Technology (16), BRAC University (14)" width="760">
 </picture>
 
 <picture>

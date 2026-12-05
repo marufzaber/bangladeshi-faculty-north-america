@@ -2,11 +2,11 @@
  "undergrad-top10": [
   [
    "Bangladesh University of Engineering and Technology",
-   391
+   392
   ],
   [
    "University of Dhaka",
-   304
+   312
   ],
   [
    "Khulna University of Engineering and Technology",
@@ -14,7 +14,7 @@
   ],
   [
    "Shahjalal University of Science and Technology",
-   41
+   43
   ],
   [
    "Jahangirnagar University",
@@ -22,7 +22,7 @@
   ],
   [
    "Bangladesh Agricultural University",
-   30
+   31
   ],
   [
    "University of Rajshahi",
@@ -33,26 +33,26 @@
    25
   ],
   [
-   "University of Chittagong",
-   24
+   "Khulna University",
+   23
   ],
   [
-   "Khulna University",
+   "Dhaka Medical College",
    23
   ]
  ],
  "university-type": [
   [
    "US R1 (very high research)",
-   569
+   579
   ],
   [
    "US R2 (high research)",
-   263
+   267
   ],
   [
    "Other US universities",
-   438
+   439
   ],
   [
    "Canada U15 (research-intensive)",
@@ -60,51 +60,51 @@
   ],
   [
    "Other Canadian universities",
-   75
+   76
   ]
  ],
  "rank": [
   [
    "Assistant Professor",
-   678
+   685
   ],
   [
    "Associate Professor",
-   224
+   225
   ],
   [
    "Full Professor (incl. chairs, distinguished)",
-   299
+   306
   ],
   [
    "Research / clinical / teaching professor",
-   190
+   191
   ]
  ],
  "field": [
   [
    "Engineering",
-   397
+   399
   ],
   [
    "Computer Science",
-   322
+   321
   ],
   [
    "Medicine & Health",
-   190
+   193
   ],
   [
    "Natural Sciences",
-   174
+   176
   ],
   [
    "Business",
-   123
+   124
   ],
   [
    "Social Sciences",
-   90
+   94
   ],
   [
    "Humanities",
@@ -112,25 +112,25 @@
   ],
   [
    "Other (incl. education, law)",
-   68
+   73
   ]
  ],
  "states-top10": [
   [
    "Texas",
-   179
+   184
   ],
   [
    "New York",
    62
   ],
   [
-   "Florida",
+   "California",
    57
   ],
   [
-   "California",
-   57
+   "Florida",
+   56
   ],
   [
    "Illinois",
@@ -142,29 +142,29 @@
   ],
   [
    "Georgia",
-   47
+   48
+  ],
+  [
+   "Pennsylvania",
+   43
   ],
   [
    "Ontario",
-   43
+   42
   ],
   [
    "Tennessee",
    42
-  ],
-  [
-   "Ohio",
-   41
   ]
  ],
  "undergrad-public-top10": [
   [
    "Bangladesh University of Engineering and Technology",
-   391
+   392
   ],
   [
    "University of Dhaka",
-   304
+   312
   ],
   [
    "Khulna University of Engineering and Technology",
@@ -172,7 +172,7 @@
   ],
   [
    "Shahjalal University of Science and Technology",
-   41
+   43
   ],
   [
    "Jahangirnagar University",
@@ -180,7 +180,7 @@
   ],
   [
    "Bangladesh Agricultural University",
-   30
+   31
   ],
   [
    "University of Rajshahi",
@@ -191,11 +191,11 @@
    25
   ],
   [
-   "University of Chittagong",
-   24
+   "Khulna University",
+   23
   ],
   [
-   "Khulna University",
+   "University of Chittagong",
    23
   ]
  ],
@@ -206,7 +206,7 @@
   ],
   [
    "Ahsanullah University of Science and Technology",
-   15
+   16
   ],
   [
    "BRAC University",
@@ -214,7 +214,7 @@
   ],
   [
    "American International University-Bangladesh",
-   10
+   11
   ],
   [
    "Independent University, Bangladesh",
@@ -256,7 +256,7 @@
   ],
   [
    "Chittagong Medical College",
-   5
+   6
   ],
   [
    "Rajshahi Medical College",

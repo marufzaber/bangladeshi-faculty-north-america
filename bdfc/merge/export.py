@@ -332,7 +332,9 @@ def listing_fallback(con: sqlite3.Connection, p: dedupe.Person) -> dict | None:
     return next(iter(found.values())) if len(found) == 1 else None
 
 
-def _basis(p: dedupe.Person) -> str | None:
+def _basis(p: dedupe.Person, undergrad: str | None = None) -> str | None:
+    """`undergrad`: the row's own undergrad_institution. A member's bd_undergrad only counts toward "both" when the
+    row's undergrad is blank or Bangladeshi (QA F5: Saleh Tanveer, BA Pomona, is born_raised_bd, not both)."""
     prim = p.primary
     bases = {m["origin_basis"] for m in p.members if m["verdict"] == "bd_origin" and m["confidence"] == "High"
              and m["quote_verified"] == 1}
@@ -340,10 +342,30 @@ def _basis(p: dedupe.Person) -> str | None:
         return prim["origin_basis"]
     bases |= {prim["origin_basis"]}
     if {"bd_undergrad", "born_raised_bd"} <= bases:
+        if undergrad and not _bd_institution(undergrad):
+            return "born_raised_bd"
         return "both"
     if prim["origin_basis"] == "bd_masters" and "bd_undergrad" in bases:
         return "bd_undergrad"   # another record names the BD undergrad: the stronger basis wins
     return prim["origin_basis"]
+
+
+def demote_both(rows: list[dict]) -> int:
+    """origin_basis 'both' (Bangladeshi undergrad + born/raised) needs the row's final undergrad_institution to be
+    Bangladeshi: undergrad fields are filled after _basis runs (page enrichment, field fills, row merges), so the
+    check is repeated on the finished rows (QA: Saleh Tanveer, BA Pomona)."""
+    n = 0
+    for r in rows:
+        ug = r.get("undergrad_institution")
+        if r.get("origin_basis") == "both" and ug and not _bd_institution(ug):
+            r["origin_basis"] = "born_raised_bd"
+            n += 1
+    return n
+
+
+def _bd_institution(name: str) -> bool:
+    from ..keywords import canonical_bd_institution
+    return bool(canonical_bd_institution(name))
 
 
 _PAGES: dict[str, tuple | None] = {}   # url -> (page_type, fetched_at) | None, preloaded for every URL the export asks about
@@ -625,7 +647,7 @@ def person_row(con: sqlite3.Connection, p: dedupe.Person, appts: list[dict]) -> 
         institution=inst_labels(con).get(inst_id) or inst["name"] if inst else (inst_id or ""),
         profile_url=profile,
         joining_year=jy, joining_year_source=js,
-        origin_basis=_basis(p),
+        origin_basis=_basis(p, r.get("undergrad_institution")),
         confidence=prim["confidence"],
         evidence_url=ev_url, evidence_quote=ev_quote,
         other_appointments=_fmt_appts(appts),
@@ -638,12 +660,83 @@ def person_row(con: sqlite3.Connection, p: dedupe.Person, appts: list[dict]) -> 
     out = {k: ("" if r.get(k) is None else r[k]) for k in FACULTY_COLS}
     fills.apply(out)   # researched values for blank department / undergrad fields (data/seed/field_fills.csv)
     out["_inst_id"] = inst_id  # internal (summary by tier); not written
+    out["_orcids"] = person_orcids(p)  # internal (identical-name merge); not written
     if profile_before:
         pre.add("profile_url")
     if jy_before:
         pre |= {"joining_year", "joining_year_source"}
     out["_pre"] = pre  # internal (summary: column coverage before enrichment); not written
     return out
+
+
+def person_orcids(p: dedupe.Person) -> set[str]:
+    """Every ORCID a person's records carry (the orcid column, the note, or an orcid.org URL among its URLs)."""
+    ids: set[str] = set()
+    for m in p.members:
+        if (o := dedupe.orcid_of(m)):
+            ids.add(o)
+        try:
+            urls = json.loads(m["urls"] or "[]")
+        except (ValueError, TypeError):
+            urls = []
+        ids.update(x.group(1) for u in urls if "orcid.org" in str(u) and (x := dedupe._ORCID.search(str(u))))
+    return ids
+
+
+def _inst_key(s: str | None) -> str:
+    return " ".join(w for w in re.split(r"[^a-z0-9]+", (dedupe._ascii(s or "")).lower()) if w and w not in ("the", "of", "at", "and"))
+
+
+def _facts_conflict(a: dict, b: dict) -> bool:
+    """Two same-named rows that disagree on a fact are different people (two 'Mohammad Rahman' at one big
+    university): a different non-empty phd/ms/undergrad institution, or a very different department."""
+    from rapidfuzz import fuzz
+    for k in ("phd_institution", "ms_institution", "undergrad_institution"):
+        x, y = _inst_key(a.get(k)), _inst_key(b.get(k))
+        if x and y and fuzz.token_set_ratio(x, y) < 90:
+            return True
+    x, y = _inst_key(a.get("department")), _inst_key(b.get("department"))
+    return bool(x and y and fuzz.token_set_ratio(x, y) < 50)
+
+
+IDENTICAL_COLS = ["keep_name", "keep_institution", "drop_name", "drop_institution", "reason", "evidence_url"]
+_BASIS_RANK = {"both": 4, "bd_undergrad": 3, "born_raised_bd": 2, "bd_masters": 1, "indirect": 0}
+
+
+def merge_identical_names(faculty: list[dict], out: Path) -> tuple[list[dict], int]:
+    """Two rows with the very same name at the very same institution are one person (QA F4: Shubhra Kanti Karmaker
+    twice, two OpenAlex ids), unless their ORCIDs differ. The row with a university profile page stays; its blanks
+    are filled from the other row, and the stronger origin_basis wins."""
+    groups: dict[tuple, list[dict]] = {}
+    for r in faculty:
+        groups.setdefault((r["name"], r["institution"]), []).append(r)
+    gone, log = set(), []
+    for rows in groups.values():
+        if len(rows) < 2:
+            continue
+        rows = sorted(rows, key=lambda r: (not r.get("profile_url"), r.get("confidence") != "High",
+                                           -sum(1 for k in FACULTY_COLS if r.get(k))))
+        keep = rows[0]
+        for d in rows[1:]:
+            ko, do = keep.get("_orcids") or set(), d.get("_orcids") or set()
+            if ko and do and not (ko & do):
+                continue   # two ORCIDs: two people who share a name
+            if _facts_conflict(keep, d):
+                continue   # different degrees or department: stays for review
+            for k in FACULTY_COLS:
+                if k not in ("origin_basis", "confidence", "evidence_url", "evidence_quote", "retrieved_date") \
+                        and not keep.get(k) and d.get(k):
+                    keep[k] = d[k]
+            if _BASIS_RANK.get(d["origin_basis"], -1) > _BASIS_RANK.get(keep["origin_basis"], -1):
+                keep["origin_basis"] = d["origin_basis"]
+            keep["_orcids"] = ko | do
+            gone.add(id(d))
+            log.append({"keep_name": keep["name"], "keep_institution": keep["institution"], "drop_name": d["name"],
+                        "drop_institution": d["institution"],
+                        "reason": "identical name and institution, no conflicting ORCID",
+                        "evidence_url": d.get("evidence_url", "")})
+    _write_csv(out, IDENTICAL_COLS, log)
+    return [r for r in faculty if id(r) not in gone], len(log)
 
 
 def blank_shared_homepages(rows: list[dict]) -> None:
@@ -1008,10 +1101,13 @@ def _export(con: sqlite3.Connection, out_dir: Path | None = None, snapshot_date:
     blank_shared_homepages(faculty + unconfirmed)
     namesakes: list[dict] = []
     unconfirmed, n_dup = drop_faculty_namesakes(faculty, unconfirmed, reasons, namesakes)
+    faculty, n_ident = merge_identical_names(faculty, out_dir / "identical_name_merged.csv")
+    phase(f"identical-name rows merged: {n_ident}")
     faculty, n_same = apply_same_person(faculty, Path(paths.HOME) / "data" / "seed" / "same_person.csv",
                                         out_dir / "same_person_merged.csv")
     phase(f"reviewed duplicates merged: {n_same}")
     write_merged_records(out_dir / "merged_records.csv", people, done, namesakes)
+    phase(f"'both' demoted (undergrad not Bangladeshi): {demote_both(faculty)}")
     key = lambda r: (r["country"], r["institution"], r["name"])  # noqa: E731
     faculty.sort(key=key)
     unconfirmed.sort(key=key)

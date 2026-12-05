@@ -210,6 +210,45 @@ def render_pass(con, inst_ids: list[str] | None = None) -> dict:
     return out
 
 
+def replay_pass(con, inst_ids: list[str] | None = None, statuses=("needs_render", "empty")) -> dict:
+    """Re-extract directories parked as needs_render/empty from their CACHED plain HTML with the current parser
+    (no Chrome, no new directory fetches): many were parked only because an older parser found no people in
+    markup that is perfectly static (widget cards). Directories that still yield nothing keep their status.
+    New listings get their profiles fetched and the coverage note refreshed."""
+    from .adapters import get as adapter
+    from .listings import extract_directory
+
+    net.set_no_render(True)
+    marks = ",".join("?" * len(statuses))
+    ids = [r[0] for r in con.execute(f"SELECT DISTINCT inst_id FROM directories WHERE status IN ({marks})", statuses)]
+    if inst_ids is not None:
+        ids = [i for i in ids if i in set(inst_ids)]
+    out: dict = {}
+    for iid in ids:
+        inst = load_inst(con, iid)
+        n_new = n_fixed = 0
+        dirs = con.execute(f"SELECT * FROM directories WHERE inst_id=? AND status IN ({marks})", (iid, *statuses)).fetchall()
+        for d in dirs:
+            n, status = extract_directory(con, inst, d, adapter(iid))
+            if status in ("done", "student_directory"):
+                n_fixed += 1
+                con.execute("UPDATE directories SET status=? WHERE dir_url=?", (status, d["dir_url"]))
+            n_new += n
+        if not n_new:
+            continue
+        pstats = fetch_profiles(con, iid)
+        total = con.execute("SELECT count(*) FROM directories WHERE inst_id=?", (iid,)).fetchone()[0]
+        old = con.execute("SELECT status_reason FROM institutions WHERE inst_id=?", (iid,)).fetchone()[0] or ""
+        keep = " ".join(w for w in old.split() if w.startswith(("unreachable=", "http_", "bot_", "homepage=")))
+        n_render = con.execute("SELECT count(*) FROM directories WHERE inst_id=? AND status='needs_render'", (iid,)).fetchone()[0]
+        if n_render:
+            keep += f" needs_render={n_render}"
+        _set(con, iid, "done", (coverage_note(con, iid, total) + " " + keep).strip())
+        out[iid] = {"dirs_fixed": n_fixed, "new_listings": n_new, **pstats}
+        print(iid, out[iid], flush=True)
+    return out
+
+
 def _retry_tripped(con, inst_id: str) -> dict:
     """Agent 5's host circuit breaker skips URLs on a host after 10 straight failures. At the end of the
     institution, release its tripped hosts and retry the skipped directories and profiles once (a released
@@ -316,6 +355,9 @@ def add_cli(sub) -> None:
                    help="verified-'insufficient' scholarly candidates with a tenure/rct listing: fetch homepage + linked CV")
     p.add_argument("--render-pass", action="store_true",
                    help="render + extract the needs_render directories one at a time (all, or --inst/--shard)")
+    p.add_argument("--replay", action="store_true",
+                   help="re-extract needs_render/empty directories from the cached plain HTML with the current parser "
+                        "(no Chrome), then fetch the new listings' profiles (all, or --inst/--shard)")
     p.add_argument("--alt-hosts", action="store_true",
                    help="walled/failed main hosts: probe people./faculty./personal./... hosts on the same domain and the "
                         "candidates' personal-site paths (never touches the walled host)")
@@ -363,6 +405,12 @@ def run_cli(args, con) -> None:
 
         net.set_max_rate(args.max_rate if args.max_rate is not None else 3.0)
         print(fetch_await_profile(con), flush=True)
+        return
+    if args.replay:
+        ids = args.inst or ([r[0] for r in con.execute("SELECT inst_id FROM institutions WHERE shard=?", (args.shard,))]
+                            if args.shard is not None else None)
+        net.set_max_rate(args.max_rate if args.max_rate is not None else 3.0)
+        replay_pass(con, ids)
         return
     if args.render_pass:
         ids = args.inst or ([r[0] for r in con.execute("SELECT inst_id FROM institutions WHERE shard=?", (args.shard,))]

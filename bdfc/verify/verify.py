@@ -1718,9 +1718,9 @@ def reapply_rules(con: sqlite3.Connection, cand_ids: list[int], *, reader=_defau
     return changed
 
 
-OWNER_DEGREE = re.compile(r"(?i)\b(B\.?\s?Sc|B\.?\s?S|B\.?\s?A|BBA|B\.?\s?Tech|B\.?\s?E|B\.?\s?Pharm|MBBS|BDS|LLB|M\.?D|"
+OWNER_DEGREE = re.compile(r"(?i)\b(B\.?\s?S\.?\s?S|BBS|B\.?\s?Com|B\.?\s?Arch|M\.?\s?S\.?\s?S|MBS|B\.?\s?Sc|B\.?\s?S|B\.?\s?A|BBA|B\.?\s?Tech|B\.?\s?E|B\.?\s?Pharm|MBBS|BDS|LLB|M\.?D|"
                           r"bachelor\w*|undergrad\w*|M\.?\s?Sc|M\.?\s?S|M\.?\s?A|MBA|M\.?\s?Phil|M\.?\s?Tech|master\w*)\b")
-OWNER_MASTERS = re.compile(r"(?i)\b(M\.?\s?Sc|M\.?\s?S|M\.?\s?A|MBA|M\.?\s?Phil|M\.?\s?Tech|master\w*)\b")
+OWNER_MASTERS = re.compile(r"(?i)\b(M\.?\s?S\.?\s?S|MBS|M\.?\s?Sc|M\.?\s?S|M\.?\s?A|MBA|M\.?\s?Phil|M\.?\s?Tech|master\w*)\b")
 OWNER_MODEL = "rule:owner_seed"
 
 
