@@ -2,211 +2,211 @@
  "undergrad-top10": [
   [
    "Bangladesh University of Engineering and Technology",
-   349
+   391
   ],
   [
    "University of Dhaka",
-   278
+   304
   ],
   [
    "Khulna University of Engineering and Technology",
-   58
-  ],
-  [
-   "Jahangirnagar University",
-   37
+   61
   ],
   [
    "Shahjalal University of Science and Technology",
-   37
+   41
+  ],
+  [
+   "Jahangirnagar University",
+   40
   ],
   [
    "Bangladesh Agricultural University",
-   28
+   30
   ],
   [
    "University of Rajshahi",
-   26
+   29
   ],
   [
    "Chittagong University of Engineering and Technology",
+   25
+  ],
+  [
+   "University of Chittagong",
    24
   ],
   [
    "Khulna University",
    23
-  ],
-  [
-   "University of Chittagong",
-   21
   ]
  ],
  "university-type": [
   [
    "US R1 (very high research)",
-   507
+   569
   ],
   [
    "US R2 (high research)",
-   240
+   263
   ],
   [
    "Other US universities",
-   406
+   438
   ],
   [
    "Canada U15 (research-intensive)",
-   41
+   46
   ],
   [
    "Other Canadian universities",
-   69
+   75
   ]
  ],
  "rank": [
   [
    "Assistant Professor",
-   635
+   678
   ],
   [
    "Associate Professor",
-   209
+   224
   ],
   [
    "Full Professor (incl. chairs, distinguished)",
-   251
+   299
   ],
   [
    "Research / clinical / teaching professor",
-   168
+   190
   ]
  ],
  "field": [
   [
    "Engineering",
-   365
+   397
   ],
   [
    "Computer Science",
-   293
+   322
   ],
   [
    "Medicine & Health",
-   167
+   190
   ],
   [
    "Natural Sciences",
-   155
+   174
   ],
   [
    "Business",
-   117
+   123
   ],
   [
    "Social Sciences",
-   82
+   90
   ],
   [
    "Humanities",
-   25
+   27
   ],
   [
    "Other (incl. education, law)",
-   59
+   68
   ]
  ],
  "states-top10": [
   [
    "Texas",
-   156
+   179
   ],
   [
    "New York",
-   57
+   62
   ],
   [
    "Florida",
-   55
+   57
+  ],
+  [
+   "California",
+   57
   ],
   [
    "Illinois",
-   50
+   53
   ],
   [
    "Alabama",
    49
   ],
   [
-   "California",
-   49
-  ],
-  [
    "Georgia",
-   44
-  ],
-  [
-   "Tennessee",
-   41
+   47
   ],
   [
    "Ontario",
-   38
+   43
   ],
   [
-   "North Carolina",
-   38
+   "Tennessee",
+   42
+  ],
+  [
+   "Ohio",
+   41
   ]
  ],
  "undergrad-public-top10": [
   [
    "Bangladesh University of Engineering and Technology",
-   349
+   391
   ],
   [
    "University of Dhaka",
-   278
+   304
   ],
   [
    "Khulna University of Engineering and Technology",
-   58
-  ],
-  [
-   "Jahangirnagar University",
-   37
+   61
   ],
   [
    "Shahjalal University of Science and Technology",
-   37
+   41
+  ],
+  [
+   "Jahangirnagar University",
+   40
   ],
   [
    "Bangladesh Agricultural University",
-   28
+   30
   ],
   [
    "University of Rajshahi",
-   26
+   29
   ],
   [
    "Chittagong University of Engineering and Technology",
+   25
+  ],
+  [
+   "University of Chittagong",
    24
   ],
   [
    "Khulna University",
    23
-  ],
-  [
-   "University of Chittagong",
-   21
   ]
  ],
  "undergrad-private-top10": [
   [
-   "Ahsanullah University of Science and Technology",
-   14
+   "North South University",
+   17
   ],
   [
-   "North South University",
-   14
+   "Ahsanullah University of Science and Technology",
+   15
   ],
   [
    "BRAC University",
@@ -215,6 +215,10 @@
   [
    "American International University-Bangladesh",
    10
+  ],
+  [
+   "Independent University, Bangladesh",
+   3
   ],
   [
    "International Islamic University Chittagong",
@@ -229,10 +233,6 @@
    2
   ],
   [
-   "Independent University, Bangladesh",
-   2
-  ],
-  [
    "University of Development Alternative",
    2
   ],
@@ -244,19 +244,23 @@
  "undergrad-medical-top10": [
   [
    "Dhaka Medical College",
-   18
+   23
   ],
   [
    "Sir Salimullah Medical College",
-   6
+   8
   ],
   [
    "Mymensingh Medical College",
+   7
+  ],
+  [
+   "Chittagong Medical College",
    5
   ],
   [
    "Rajshahi Medical College",
-   3
+   5
   ],
   [
    "Sher-e-Bangla Medical College",
@@ -267,19 +271,15 @@
    2
   ],
   [
+   "Khulna Medical College",
+   2
+  ],
+  [
    "Shaheed Suhrawardy Medical College",
    2
   ],
   [
-   "Chittagong Medical College",
-   2
-  ],
-  [
    "Rangpur Medical College",
-   1
-  ],
-  [
-   "Jahurul Islam Medical College",
    1
   ]
  ]

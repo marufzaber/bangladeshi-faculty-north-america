@@ -96,7 +96,7 @@ def catalog_guesses(year: int | None = None) -> list[str]:
 DEPT_SUBDOMAINS = ["engineering", "engr", "engin", "coe", "cs", "eecs", "ece", "ee", "me", "cse", "med", "medicine",
                    "som", "pharmacy", "nursing", "publichealth", "sph", "math", "physics", "chem", "chemistry",
                    "bio", "biology", "stat", "statistics", "business", "econ", "economics", "cas", "las", "lsa",
-                   "artsci", "sas", "science", "sciences"]
+                   "artsci", "sas", "science", "sciences", "faculty", "people", "personal"]
 _MED_SUBS = {"med", "medicine", "som", "pharmacy", "nursing", "publichealth", "sph"}
 # Faculty profile systems often live on their own host (profiles.utdallas.edu, vivo.brown.edu, experts.x.edu).
 PROFILE_HOSTS = ["profiles", "experts", "scholars", "vivo", "facultyprofiles"]

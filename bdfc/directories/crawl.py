@@ -316,6 +316,9 @@ def add_cli(sub) -> None:
                    help="verified-'insufficient' scholarly candidates with a tenure/rct listing: fetch homepage + linked CV")
     p.add_argument("--render-pass", action="store_true",
                    help="render + extract the needs_render directories one at a time (all, or --inst/--shard)")
+    p.add_argument("--alt-hosts", action="store_true",
+                   help="walled/failed main hosts: probe people./faculty./personal./... hosts on the same domain and the "
+                        "candidates' personal-site paths (never touches the walled host)")
     p.add_argument("--await-profile", action="store_true",
                    help="fetch the uncached URLs of candidates the verifier parked as await_profile (standing job; "
                         "failed URLs retried after 24 h)")
@@ -348,6 +351,12 @@ def run_cli(args, con) -> None:
                             if args.shard is not None else None)
         net.set_max_rate(args.max_rate if args.max_rate is not None else 2.0)
         print(followup_insufficient(con, ids), flush=True)
+        return
+    if args.alt_hosts:
+        from .althost import fetch_alt_host_pages
+
+        net.set_max_rate(args.max_rate if args.max_rate is not None else 3.0)
+        print(fetch_alt_host_pages(con, args.inst or None), flush=True)
         return
     if args.await_profile:
         from .profiles import fetch_await_profile

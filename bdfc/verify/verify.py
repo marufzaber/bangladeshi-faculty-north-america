@@ -673,7 +673,7 @@ def _quote_has_bd(q: str) -> bool:
     return bool(canonical_bd_institution(q)) or any(h.strength == "strong" for h in scan(q))
 
 
-def widen_quote(quote: str, text: str, institution: str | None = None) -> str | None:
+def widen_quote(quote: str, text: str, institution: str | None = None, *, chain: bool = False) -> str | None:
     """A degree line whose Bangladeshi institution sits on the adjacent line ("BSc (Honors) ... | 2001" / "Jahangirnagar
     University, Bangladesh"): the line pair as one verbatim span, so the quote alone names the institution (Agent 9,
     criteria 4-5). The next line is tried before the previous one; a neighbour naming the row's institution wins."""
@@ -714,6 +714,20 @@ def widen_quote(quote: str, text: str, institution: str | None = None) -> str | 
     if hdr_cand and len(hdr_cand) <= 400 and _quote_has_bd(hdr_cand):
         return hdr_cand
     cands = [c for c in cands if _quote_has_bd(c) and len(c) <= 400 and c.strip()]
+    if chain and not cands and start > 0:
+        # Medium rows only: the nearest earlier sentence (this line or the line above) with a Bangladesh signal,
+        # through the quote ("... taught at ... Jahangirnagar University ...\nDr. X got his PhD ..., and he ranked
+        # first among 32,000 students in the Secondary School Certificate exam.", Agent 9 2026-12-04, Hasnat Dewan)
+        ps = text.rfind("\n", 0, start - 1) + 1
+        region = text[ps:i]
+        marks = [0] + [m.end() for m in re.finditer(r"(?<=[.!?])\s+|\n", region)
+                       if not re.search(r"\b(?:Dr|Mr|Mrs|Ms|Prof|St|Jr|Sr)\.$", region[:m.start()])]
+        for st in reversed(marks):
+            cand = text[ps + st:i + len(quote)]
+            if len(cand) > 700:
+                continue
+            if _quote_has_bd(cand[:len(cand) - len(quote)]):
+                return cand
     cands.sort(key=len)
     if institution:
         pref = [c for c in cands if canonical_bd_institution(c) == canonical_bd_institution(institution, assume_bd=True)]
@@ -790,7 +804,7 @@ def is_placeholder_institution(v: str) -> bool:
 
 
 NON_PERSON_NAME = re.compile(r"(?i)\b(universit\w*|institut\w*|technolog\w*|bangladesh\w*|department|college|school|faculty|"
-                             r"laborator\w*|hospital|engineering|cent(?:re|er)|academy|association|foundation|ministry|commission)\b")
+                             r"laborator\w*|hospital|engineering|cent(?:re|er)|academy|association|foundation|ministry|commission|recipients?|awards?)\b")
 
 
 def postprocess(b: Bundle, out: dict) -> dict:
@@ -849,7 +863,7 @@ def postprocess(b: Bundle, out: dict) -> dict:
             and row["evidence_quote"] and not _quote_has_bd(row["evidence_quote"]):
         # Medium/indirect rows on a page: the quote should show the Bangladesh evidence too (country label above)
         text = sources.get(row["evidence_url"]) or ""
-        wide = widen_quote(row["evidence_quote"], text) if text else None
+        wide = widen_quote(row["evidence_quote"], text, chain=True) if text else None
         if wide and find_verbatim(wide, text) == wide:
             row["evidence_quote"] = wide
     if row["verdict"] == "bd_origin" and row["quote_verified"] and not from_note:
@@ -866,6 +880,16 @@ def postprocess(b: Bundle, out: dict) -> dict:
         # evidence belongs to the real person named in the block (Connsier 2026-12-03, cand 27781)
         row["verdict"], kind = "insufficient", "none"
         row["rule_note"] = f"candidate name {b.person.get('name')!r} is not a person's name"
+    if row["verdict"] == "bd_origin" and kind not in EXPLICIT and row["quote_verified"] and not from_note \
+            and row["evidence_quote"] and not _quote_has_bd(row["evidence_quote"]):
+        # Medium/indirect needs some Bangladesh signal: when neither the (widened) quote nor anywhere on the cited
+        # page has one, the row is unconfirmed, not indirect evidence (Agent 9 2026-12-04, Hasnat Dewan: an SSC
+        # quote on an alumni-awards page with no Bangladesh mention; SSC also exists in India/Pakistan)
+        from ..keywords import scan
+        page_text = "\n".join(filter(None, [sources.get(row["evidence_url"]), full.get(row["evidence_url"])]))
+        if not any(h.strength == "strong" for h in scan(page_text)) and not canonical_bd_institution(page_text):   # SSC etc. are weak
+            row["verdict"], kind = "insufficient", "none"
+            row["rule_note"] = "no Bangladesh signal in the quote or on the cited page"
     if row["verdict"] == "bd_origin" and kind in EXPLICIT and b.meta.get("bd_basis") == "employment_only" \
             and not b.pages:
         kind = "early_bd_affiliation"   # an ORCID record with only BD jobs cannot show a BD degree
@@ -1297,7 +1321,7 @@ def run_queue(con: sqlite3.Connection, workers: int = 2, *, model: str = DEFAULT
             con.execute("UPDATE candidates SET status='pending' WHERE status='error'")
         db_file = db_path or con.execute("PRAGMA database_list").fetchone()["file"]
         thr = throttle or Throttle(model=model, db_path=db_file)
-        rejected: set[int] = set()     # permanent gate rejections, not re-asked by this process
+        rejected: dict[int, str] = {}  # gate rejections -> urls then: re-asked by this process only when urls change
         total = {"done": 0, "error": 0, "skipped": 0, "deferred": 0, "rule": 0, "ai_calls": 0, "cost_usd": 0.0,
                  "passes": 0}
         decided, decided_at = {}, 0.0
@@ -1307,6 +1331,11 @@ def run_queue(con: sqlite3.Connection, workers: int = 2, *, model: str = DEFAULT
             if gate is _gate:     # default: one batch decision, reused for GATE_REFRESH_S; per-candidate for new ids
                 if time.time() - decided_at >= GATE_REFRESH_S:
                     decided, decided_at = _gate_batch(con), time.time()   # ~6 CPU-min on 10k pending (names)
+                    asked.clear()
+                    for k in range(0, len(decided), 500):      # the batch already saw every attached page
+                        ch = [c for c in list(decided)[k:k + 500] if not decided[c][0]]
+                        asked.update({r["cand_id"]: r["urls"] or "[]" for r in con.execute(
+                            f"SELECT cand_id, urls FROM candidates WHERE cand_id IN ({','.join('?' * len(ch))})", ch)} if ch else {})
                 pass_gate = lambda c, cid, d=decided, sn=asked: _cached_gate(c, cid, d, sn)  # noqa: E731
             if total["passes"]:
                 _reconcile_status(con)     # between passes no worker holds a claim: free any stuck in_progress
@@ -1351,8 +1380,10 @@ def _cached_gate(con, cand_id: int, decided: dict, asked: dict | None = None) ->
     the batch ran, and waiting for the next refresh would delay it up to GATE_REFRESH_S. Each url set is asked once
     (`asked`): a per-candidate gate call costs seconds, and a page without BD hits stays deferred."""
     d = decided.get(cand_id)
-    if d is None or not d[1]:
+    if d is None or d[0]:
         return d if d is not None else _gate(con, cand_id)
+    # deferred or rejected: a page attached since the batch (web leads, --candidate-urls) can change the decision,
+    # e.g. a page on the institution's own domain lifts the "ORCID employment is all abroad" rejection (cand 8286)
     r = con.execute("SELECT urls FROM candidates WHERE cand_id=?", (cand_id,)).fetchone()
     urls = (r["urls"] or "[]") if r else "[]"
     try:
@@ -1446,7 +1477,9 @@ def _one_pass(db_file, workers, *, model, limit, thr, caller, reader, links_read
                         continue
                     if source in GATED_SOURCES:
                         try:
-                            ok, deferred = (False, False) if cid in rejected else gate(wc, cid)
+                            urls_now = (wc.execute("SELECT urls FROM candidates WHERE cand_id=?", (cid,)).fetchone()
+                                        or {"urls": None})["urls"] or "[]"
+                            ok, deferred = (False, False) if rejected.get(cid) == urls_now else gate(wc, cid)
                         except Exception as e:  # noqa: BLE001 - a gate failure must not kill the worker
                             log.error("gate failed for cand %s: %s: %s", cid, type(e).__name__, str(e)[:200])
                             ok, deferred = False, True      # try again next pass
@@ -1455,7 +1488,7 @@ def _one_pass(db_file, workers, *, model, limit, thr, caller, reader, links_read
                             with lock:
                                 stats["deferred" if deferred else "skipped"] += 1
                                 if not deferred:
-                                    rejected.add(cid)
+                                    rejected[cid] = urls_now      # not re-asked until its urls change
                             continue
                     if wc.execute("UPDATE candidates SET status='in_progress' WHERE cand_id=? AND status='pending'",
                                   (cid,)).rowcount != 1:
@@ -1634,6 +1667,15 @@ def stale_verifications(con: sqlite3.Connection) -> list[int]:
         elif not r["model"].startswith("rule:") and _fetched_since(con, r["cand_id"], r["cached"], r["created_at"]):
             out.append(r["cand_id"])
         elif r["await_profile"] and profile_urls(con, r["cand_id"]):
+            out.append(r["cand_id"])
+    # Keyword candidates that were NOT accepted: a page attached and fetched after the verification (a web lead's
+    # CV/profile, `bdfc scholarly web-leads` 2026-12-04: e.g. 22188, 22209 verified insufficient on 12-01, their lead
+    # page with the BUET degree came later). Only rows with the `cached` list, so old rows do not churn.
+    for r in con.execute("SELECT v.cand_id, json_extract(v.raw_json,'$.cached') cached, v.created_at "
+                         "FROM verifications v JOIN candidates c USING(cand_id) WHERE c.source='keyword' "
+                         f"AND v.verdict != 'bd_origin' AND v.model != 'none' AND v.model != '{OWNER_MODEL}' "
+                         "AND v.model NOT LIKE 'rule:%' AND json_extract(v.raw_json,'$.cached') IS NOT NULL"):
+        if _fetched_since(con, r["cand_id"], r["cached"], r["created_at"]):
             out.append(r["cand_id"])
     return out
 
@@ -1836,7 +1878,10 @@ def import_evidence_file(con: sqlite3.Connection, url: str, file: str, *, dry_ru
     f = paths.HOME / "data" / "evidence" / file
     if not f.is_file() or f.resolve().parent != (paths.HOME / "data" / "evidence").resolve():
         return None
-    text, links = extract.html_to_text_links(f.read_text(encoding="utf-8", errors="replace"), url)
+    if f.suffix.lower() == ".pdf":      # a CV / thesis PDF saved by hand: the crawler's own PDF extraction
+        text, links = extract.pdf_to_text_links(f.read_bytes())
+    else:
+        text, links = extract.html_to_text_links(f.read_text(encoding="utf-8", errors="replace"), url)
     if dry_run:
         return text
     from urllib.parse import urlsplit
@@ -1845,8 +1890,8 @@ def import_evidence_file(con: sqlite3.Connection, url: str, file: str, *, dry_ru
     host = (urlsplit(url).hostname or "").lower()
     with db.tx(con):
         con.execute("INSERT OR REPLACE INTO pages(url, domain, page_type, inst_id, status, http_status, content_type, "
-                    "fetched_at, error) VALUES (?, ?, ?, ?, 'ok', 200, 'text/html', ?, 'saved by hand: data/evidence/' || ?)",
-                    (url, host, page_type, inst_id, now_iso(), file))
+                    "fetched_at, error) VALUES (?, ?, ?, ?, 'ok', 200, ?, ?, 'saved by hand: data/evidence/' || ?)",
+                    (url, host, page_type, inst_id, "application/pdf" if f.suffix.lower() == ".pdf" else "text/html", now_iso(), file))
     return text
 
 

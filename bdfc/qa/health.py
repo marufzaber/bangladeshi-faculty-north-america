@@ -94,7 +94,7 @@ def check_watchdog(status: dict | None, now: datetime, drained: set[int] = froze
 _LOG_LINE = re.compile(r"^(\d{4}-\d\d-\d\d \d\d:\d\d:\d\d),\d+ (\S+) (.*)$")
 
 
-def check_verify_log(lines: list[str], now_local: datetime) -> list[H]:
+def check_verify_log(lines: list[str], now_local: datetime, runner_alive: bool = False) -> list[H]:
     """Stuck paused: the tail is only throttle-pause lines for > PAUSED_TOO_LONG. 'token not set' = the runner can
     never resume by itself (2026-12-02: 2 h silent pause after moving under the watchdog)."""
     parsed = [(datetime.strptime(m.group(1), "%Y-%m-%d %H:%M:%S"), m.group(2), m.group(3))
@@ -116,7 +116,10 @@ def check_verify_log(lines: list[str], now_local: datetime) -> list[H]:
         out.append(H("throttle_stuck_paused", ERROR,
                      f"paused since {run_start:%H:%M} local" + (" — ISOMUX_AGENT_TOKEN not set: it can never resume"
                                                                 if tok else "")))
-    if (m := next((m for _, _, m in reversed(parsed) if "exiting (code" in m), None)) and parsed[-1][2] == m:
+    # the log's last line is an exit, unless a relaunched runner (alive per the watchdog's lock-pid check) has not
+    # logged yet (Agent 7's stop/reverify/reapply/run sequence, 2026-12-04 08:34Z)
+    if not runner_alive and (m := next((m for _, _, m in reversed(parsed) if "exiting (code" in m), None)) \
+            and parsed[-1][2] == m:
         out.append(H("verify_exited", ERROR, m[:120]))
     return out
 
@@ -256,7 +259,7 @@ def run_all(home: Path, db: Path, now: datetime | None = None) -> list[H]:
         with open(log, "rb") as f:
             f.seek(max(0, log.stat().st_size - 200_000))
             lines = f.read().decode("utf-8", "replace").splitlines()[1:]
-        out += check_verify_log(lines, datetime.now())
+        out += check_verify_log(lines, datetime.now(), bool(status and status.get("verify") == "running"))
     con = sqlite3.connect(f"file:{db}?mode=ro", uri=True, timeout=60)
     out += check_throttle_log(con, now, bool(status and status.get("verify") == "running"))
     out += check_queue(con, now)

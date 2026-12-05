@@ -57,8 +57,12 @@ def _canon(t: str) -> str:
     return _VARIANTS.get(t, t)
 
 
+_DASHES = {c: "-" for c in "\u2010\u2011\u2012\u2013\u2014\u2015\u2212\ufe63\uff0d"}   # Unicode hyphens/dashes/minus
+
+
 def _ascii(s: str) -> str:
-    return unicodedata.normalize("NFKD", s or "").encode("ascii", "ignore").decode()
+    """ASCII fold; Unicode hyphens become "-" first (else "Bin\u2010Shafique" would lose the hyphen and fuse into one token)."""
+    return unicodedata.normalize("NFKD", (s or "").translate(str.maketrans(_DASHES))).encode("ascii", "ignore").decode()
 
 
 def name_parts(name: str, keep_honorific: bool = False) -> tuple[list[str], str] | None:

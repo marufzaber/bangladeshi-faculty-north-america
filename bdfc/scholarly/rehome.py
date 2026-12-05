@@ -26,17 +26,26 @@ def preserve(old_note: str | None, new_note: dict) -> dict:
 
 def orcid_professor_inst(note: dict, inst_id: str | None, m: InstitutionMatcher) -> tuple[str, dict] | None:
     """(inst_id, entry) of a counted Professor title at an in-scope institution other than inst_id; None if the
-    ORCID titles include one at inst_id itself (then nothing to do) or none matches."""
-    hits = []
+    ORCID titles include one at inst_id itself (then nothing to do) or none matches.
+    Superseded entry (Connsier 2026-12-04, Bashima Islam: OpenAlex said WPI, ORCID has WPI 2021-2026 ended and
+    UMass Amherst 2026- open): when every ORCID entry at inst_id has ended, an OPEN counted title elsewhere that
+    starts no earlier than the last end wins; otherwise a title at inst_id (ended or not) keeps the person there."""
+    hits, own_ends = [], []
     for a in note.get("orcid_current_us_ca") or []:
         if not isinstance(a, dict) or faculty_role(a.get("role")) is not True:
             continue
         ror = a.get("org_id") if (a.get("org_id_source") or "").upper() == "ROR" else None
         if inst_id and m.same_inst(inst_id, ror=ror, name=a.get("org"), country=a.get("country")):
-            return None
+            if a.get("end") is None:
+                return None
+            own_ends.append(a["end"])
+            continue
         iid = m.match(ror=ror, name=a.get("org"), country=a.get("country"))[0]
-        if iid:
+        if iid and iid != inst_id:      # a second spelling of the same institution is not "elsewhere"
             hits.append((iid, a))
+    if own_ends:        # titles at inst_id, all ended: only a later-starting open title elsewhere supersedes them
+        last_end = max(own_ends)
+        hits = [h for h in hits if h[1].get("end") is None and (h[1].get("start") or 0) >= last_end]
     hits.sort(key=lambda h: h[1].get("start") or 0, reverse=True)      # most recent appointment
     return hits[0] if hits else None
 
@@ -98,7 +107,8 @@ def rehome(con: sqlite3.Connection) -> dict:
                 st["moved"] += 1
                 continue
         else:
-            flag = {"inst_id": hit[0], "title": hit[1].get("role"), "org": hit[1].get("org")} if hit else None
+            flag = {"inst_id": hit[0], "title": hit[1].get("role"), "org": hit[1].get("org")} \
+                if hit and hit[0] != r["inst_id"] else None     # no flag for the institution the row already sits at
             if flag != note.get("orcid_inst_flag"):
                 new = {k: v for k, v in note.items() if k != "orcid_inst_flag"} | ({"orcid_inst_flag": flag} if flag else {})
                 updates.append((r["inst_id"], json.dumps(new), r["cand_id"]))

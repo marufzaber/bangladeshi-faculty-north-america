@@ -132,6 +132,7 @@ _INST_DROP = {"the", "of", "at", "and", "in", "campus", "main"}
 
 
 def _inst_key(s: str) -> str:
+    s = re.sub(r" \([A-Z]{2}\)$", "", s or "")   # export label of a shared name: "York University (ON)"
     s = _ascii(s).lower().replace("&", " and ")
     s = re.sub(r"[^a-z0-9 ]+", " ", s)
     return " ".join(t for t in s.split() if t not in _INST_DROP)

@@ -19,11 +19,16 @@ _ABBR = [(r"\bUn[iv]v?\b\.?", "University"), (r"\bEngrng\b\.?", "Engineering"), 
          (r"\bInt'?l\b\.?", "International"), (r"\s&\s", " and "), (r"\bS ?& ?T\b", "Science and Technology")]
 
 
+_BUET = re.compile(r"(?i)\bBangladesh\s+University\s+(?:of\s+)?Eng(?:ineering|g|r)?\.?(?:\s+(?:and\s+)?Tech(?:nology)?\.?)?")
+
+
 def _expand(text: str) -> str:
     t = normalize(text)
     for pat, rep in _ABBR:
         t = re.sub(pat, rep, t)
-    return t
+    # "Bangladesh Univ. Eng. & Technology", "Bangladesh University of Engineering Technology": BUET, not the
+    # private "Bangladesh University"
+    return _BUET.sub("Bangladesh University of Engineering and Technology", t)
 
 
 @lru_cache(maxsize=1)

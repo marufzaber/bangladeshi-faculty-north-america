@@ -106,6 +106,8 @@ def _strong_bd_institutions(line_n: str):
             yield s, e, p
 
 
+WRAPPED_BUET = re.compile(r"(?i)Bangladesh\s+Univ(?:ersity|\.)?[\s,;]*$")
+WRAPPED_NEXT = re.compile(r"(?i)^\s*(?:of\s+)?Eng")
 PUNCT_GAP = re.compile(r"[\s,;:(\[\-–—]*")
 BARE = re.compile(r"[A-Z]{2}")                 # BA, BS, BE, MA, MS, MD: also US state codes
 CITY_COMMA = re.compile(r"[A-Z][a-z]+,\s*$")
@@ -131,7 +133,17 @@ def find_degree(text: str, line_must_contain: str | None = None, name: str | Non
 
     found = {}
     prev = ""
-    for line in text.splitlines():
+    src_lines = text.splitlines()
+    skip_next = False
+    for k, line in enumerate(src_lines):
+        if skip_next:
+            skip_next = False
+            continue
+        wrapped = False
+        # a PDF/catalog line break inside the name: "... Bangladesh University" / "of Engineering and Technology"
+        if WRAPPED_BUET.search(line) and k + 1 < len(src_lines) and WRAPPED_NEXT.match(src_lines[k + 1]):
+            line = line.rstrip() + " " + src_lines[k + 1].lstrip()
+            wrapped = skip_next = True
         line_n = normalize(line)
         if OTHERS_HEADING.match(line_n):
             break                               # the rest of the page is about other people
@@ -175,6 +187,8 @@ def find_degree(text: str, line_must_contain: str | None = None, name: str | Non
             if OTHER_PEOPLE.search(ctx):
                 return None                        # degree may belong to someone else: let the AI read it
             quote = V.find_verbatim(span, line) if len(span) >= 15 else None
+            if not quote and wrapped and len(span) >= 15:
+                quote = V.find_verbatim(span, text)   # the joined line is verbatim only across the line break
             if not quote:
                 continue
             years = YEAR.findall(span)

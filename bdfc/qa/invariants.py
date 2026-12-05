@@ -88,7 +88,7 @@ UNCONFIRMED_REASONS = {"insufficient_evidence", "role_unknown", "excluded_title"
                        "quote_not_verified", "quote_not_in_cache", "low_confidence", "origin_basis_missing"}
 FORBIDDEN_COL = re.compile(r"(?i)religio|ethnic|name_?score|lexicon|caste")
 
-# A line that looks like a person's name heading on a multi-person page ("Firstname Lastname").
+# A line that looks like a person's name heading on a multi-person page ("Sazadur Rahman").
 _NAME_HEADING = re.compile(r"^(?:(?:Dr|Prof)\.?\s+)?(?:[A-Z]\.\s*|[A-Z][A-Za-z'\-]+\s+)(?:(?:[A-Z]\.\s*|[A-Z][A-Za-z'\-]+)\s*){1,5}$")
 # ... and a roster heading is followed within two lines by a role line
 _ROLE_LINE = re.compile(r"^\s*(?:[A-Za-z.,&'\- ]{0,50}\s)?(?:professor|lecturer|director|dean|chair|scientist|researcher|"
@@ -113,7 +113,7 @@ def roster_headings(text: str) -> list[tuple[int, str]]:
     return out
 
 
-_NICK = re.compile(r"\s*\(([A-Z][A-Za-z'\-]+(?:\s+[A-Z][A-Za-z'\-]+)?)\)\s*$")   # "Firstname Middle Last (Nick)"
+_NICK = re.compile(r"\s*\(([A-Z][A-Za-z'\-]+(?:\s+[A-Z][A-Za-z'\-]+)?)\)\s*$")   # "Faizaa Fariya Hridi (Hridi)"
 
 
 _STUDENT_ROLE = re.compile(r"^\s*(?:(?:ph\.?\s?d\.?|graduate|doctoral|master'?s|m\.?s\.?|undergraduate)\s+(?:student|candidate)|"
@@ -123,7 +123,7 @@ _STUDENT_ROLE = re.compile(r"^\s*(?:(?:ph\.?\s?d\.?|graduate|doctoral|master'?s|
 
 def _person_block(text: str, heading: str, before: int) -> bool:
     """The heading's very next line is a student/postdoc role ("PhD Student"): a student's block on a roster, even
-    when the name is not in the lexicon ("Firstname Middle Last (Nick)", cand 27802). Students only: label lines
+    when the name is not in the lexicon ("Faizaa Fariya Hridi (Hridi)", cand 27802). Students only: label lines
     like "Job Title" / "Professor" on single profiles would match a faculty role."""
     k = text.rfind(heading + "\n", 0, before)
     if k < 0:
@@ -266,7 +266,7 @@ def _span_problems(text: str, i: int, j: int, toks: set[str], blocks) -> list[tu
     out = []
     # Nearest roster heading before the quote (directories, lab/center rosters). A mention of our person between
     # that heading and the quote ("under the supervision of Prof. X") does not make the block theirs
-    # (e.g. a professor credited with a student's BUET B.Sc. listed lower on the same page).
+    # (cand 14342: Tehranipoor credited with Sazadur Rahman's BUET B.Sc.).
     if len(blocks) >= 2:
         prev = [h for at, h in blocks if at < i]
         if prev and not set(name_tokens(prev[-1])) & toks:
@@ -339,7 +339,9 @@ def check_institutions(rows: list[dict], ctx: Ctx) -> Iterable[V]:
     for r in rows:
         if r.get("country") not in ("US", "CA"):
             yield V("F6_country", ERROR, _who(r), f"country={r.get('country')!r}")
-        elif ctx.institutions and (r.get("institution"), r.get("country")) not in ctx.institutions:
+        elif ctx.institutions and (r.get("institution"), r.get("country")) not in ctx.institutions \
+                and (re.sub(r" \([A-Z]{2}\)$", "", r.get("institution") or ""), r.get("country")) not in ctx.institutions:
+            # (a name shared by several institutions carries the state/province, "Lincoln University (MO)", e3b26e0)
             yield V("F6_institution_unknown", ERROR, _who(r), f"{r.get('institution')!r}/{r.get('country')}")
 
 

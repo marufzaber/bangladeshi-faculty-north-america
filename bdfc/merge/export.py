@@ -913,12 +913,18 @@ def _dir_is_catalog(con: sqlite3.Connection, dir_url: str | None) -> bool:
                                                     or r["discovered_by"] == "catalog")))
 
 
-def provenance(con: sqlite3.Connection, p: dedupe.Person) -> str | None:
+def provenance(con: sqlite3.Connection, p: dedupe.Person, row: dict | None = None) -> str | None:
     """'news' or 'catalog' when the person rests only on an announcement or a course-catalog roster, i.e. there
     is no corroborating non-catalog directory listing / profile page and no current ORCID faculty entry
     (SPEC 2026-12-01: new-faculty announcements count only with directory/ORCID corroboration)."""
     news = catalog = False
     corroborated = orcid_us_ca_role(con, p) is not None
+    # the person's own profile page at this institution (a member's listing there, or the name-matched listing of
+    # the institution's directory) that is not a catalog/roster: they are in the current directory (recall audit
+    # 2026-12-04: 30 of 55 catalog_only rows, e.g. UTA's catalog rows all have uta.edu/academics/faculty/profile)
+    prof = (row or {}).get("profile_url")
+    if prof and not is_catalog_url(prof) and not enrich.is_roster_url(prof):
+        corroborated = True
     for m in p.members:
         n = dedupe._note(m)
         page = n.get("page")
@@ -980,7 +986,7 @@ def _export(con: sqlite3.Connection, out_dir: Path | None = None, snapshot_date:
                 done[i] = ("abbrev", None, None)
                 continue
             why = classify(p, row)
-            if why is None and not dedupe.owner_include(p.primary) and (prov := provenance(con, p)):
+            if why is None and not dedupe.owner_include(p.primary) and (prov := provenance(con, p, row)):
                 why = f"{prov}_only"
             if why is None:
                 enrich_pages(con, p, row)

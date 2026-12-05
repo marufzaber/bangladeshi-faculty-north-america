@@ -33,7 +33,8 @@ SOURCE_RANK = {"keyword": 4, "orcid": 3, "wikidata": 2, "dblp": 2, "openalex": 1
 
 
 def _ascii(s: str) -> str:
-    return unicodedata.normalize("NFKD", s).encode("ascii", "ignore").decode()
+    from ..scholarly.names import _ascii as fold
+    return fold(s)
 
 
 def same_name(a: str | None, b: str | None) -> bool:
