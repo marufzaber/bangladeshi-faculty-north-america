@@ -1,21 +1,22 @@
 # Bangladeshi-Origin Engineering Professors in the US and Canada
 
-**399 faculty of Bangladeshi origin** in engineering at US and Canadian universities (366 in the US, 33 in Canada), part of the [list of 1,407 Bangladeshi-origin professors](../README.md). Most represented: The University of Texas at Arlington (8), University of North Carolina at Charlotte (8), The University of Texas at El Paso (7).
+**406 faculty of Bangladeshi origin** in engineering at US and Canadian universities (373 in the US, 33 in Canada), part of the [list of 1,420 Bangladeshi-origin professors](../README.md). Most represented: The University of Texas at Arlington (8), University of North Carolina at Charlotte (8), The University of Texas at El Paso (7).
 
 Each name links to the person's official profile page where one is known. [All departments](README.md) · [Download the full CSV](../data/faculty.csv) · [Request a correction or removal](../CORRECTIONS.md)
 
 ## Departments
 
-- [Electrical and Computer Engineering](#electrical-and-computer-engineering) (60)
-- [Mechanical Engineering](#mechanical-engineering) (34)
+- [Electrical and Computer Engineering](#electrical-and-computer-engineering) (63)
+- [Mechanical Engineering](#mechanical-engineering) (35)
 - [Engineering](#engineering) (22)
 - [Civil Engineering](#civil-engineering) (12)
-- [Electrical Engineering](#electrical-engineering) (12)
+- [Electrical Engineering](#electrical-engineering) (11)
 - [Civil and Environmental Engineering](#civil-and-environmental-engineering) (10)
 - [Engineering Technology](#engineering-technology) (10)
 - [Mechanical and Aerospace Engineering](#mechanical-and-aerospace-engineering) (8)
 - [Electrical Engineering and Computer Science](#electrical-engineering-and-computer-science) (7)
 - [Mechanical and Industrial Engineering](#mechanical-and-industrial-engineering) (7)
+- [Ingram School of Engineering](#ingram-school-of-engineering) (6)
 - [Aerospace and Mechanical Engineering](#aerospace-and-mechanical-engineering) (4)
 - [Chemical Engineering](#chemical-engineering) (4)
 - [Industrial, Manufacturing and Systems Engineering](#industrial-manufacturing-and-systems-engineering) (4)
@@ -30,7 +31,7 @@ Each name links to the person's official profile page where one is known. [All d
 - [Hal Marcus College of Science and Engineering](#hal-marcus-college-of-science-and-engineering) (3)
 - [Mechanical and Civil Engineering](#mechanical-and-civil-engineering) (3)
 - [Science and Engineering](#science-and-engineering) (3)
-- [Other departments](#other-departments) (169)
+- [Other departments](#other-departments) (167)
 
 ## Electrical and Computer Engineering
 
@@ -56,6 +57,7 @@ Each name links to the person's official profile page where one is known. [All d
 | [Selim Shahriar](https://appliedphysics.northwestern.edu/people/faculty/selim-shahriar.html) | Northwestern University | Electrical and Computer Engineering | Professor of Electrical and Computer Engineering | Massachusetts Institute of Technology |
 | [Muhammad Ashraful Alam](https://engineering.purdue.edu/ECE/People/ptProfile?resource_id=3171) | Purdue University-Main Campus | Electrical and Computer Engineering | Jai N. Gupta Distinguished Professor of Electrical and Computer Engineering | Bangladesh University of Engineering and Technology |
 | [Mohammad Ashraf Khan](https://mashrafkhan.net/) | Saginaw Valley State University | Electrical and Computer Engineering | Associate Professor | Bangladesh University of Engineering and Technology |
+| [Mahmud Rahman](https://www.scu.edu/engineering/faculty/rahman-mahmud/) | Santa Clara University | Electrical and Computer Engineering | Associate Professor of Electrical and Computer Engineering | Dhaka University of Engineering and Technology |
 | [Md Zahidul Islam](https://faculty.siu.edu/profiles/g-i/islam-md-zahidul.php) | Southern Illinois University-Carbondale | Electrical and Computer Engineering | Assistant Professor | Bangladesh University of Engineering and Technology |
 | [Md Abu Sayeed](https://www.stevens.edu/profile/msayeed1) | Stevens Institute of Technology | Department of Electrical and Computer Engineering | Teaching Assistant Professor | Khulna University of Engineering and Technology |
 | [Saroj Biswas](https://engineering.temple.edu/tu-util/email/decode?email=fnjfvo.wbenf+ryczrg+hqr) | Temple University | Electrical and Computer Engineering | Professor | Bangladesh University of Engineering and Technology |
@@ -80,6 +82,8 @@ Each name links to the person's official profile page where one is known. [All d
 | [Anhar Bhuiyan](https://www.uml.edu/engineering/electrical-computer/faculty/bhuiyan-a-f-m-anhar-uddin.aspx) | University of Massachusetts-Lowell | Electrical and Computer Engineering | Assistant Professor | Bangladesh University of Engineering and Technology |
 | [Hasan Ali](https://umwa.memphis.edu/fcv/viewprofile.php?uuid=mhali) | University of Memphis | Electrical and Computer Engineering | Professor | Rajshahi University of Engineering and Technology |
 | [Rabiul Islam](https://orcid.org/0000-0002-9439-9766) | University of Mississippi | Electrical and Computer Engineering | Assistant Professor | Chittagong University of Engineering and Technology |
+| [Md Ashikuzzaman](https://sse.umkc.edu/profiles/ashikuzzaman-md.html) | University of Missouri-Kansas City | Electrical and Computer Engineering | Assistant Professor | Bangladesh University of Engineering and Technology |
+| [Mostafizur Rahman](https://computing-lab.com/group/mostafizur-rahman/) | University of Missouri-Kansas City | Electrical and Computer Engineering | Associate Professor | North South University |
 | [Mohammad Rashedul Hasan](https://mrhasan-ai.github.io/) | University of Nebraska-Lincoln | Electrical and Computer Engineering | Assistant Professor of Big Data & AI |  |
 | [MD Shaad Mahmud](https://ceps.unh.edu/person/md-shaad-mahmud) | University of New Hampshire-Main Campus | Electrical and Computer Engineering | Associate Professor | American International University-Bangladesh |
 | [Badrul Chowdhury](https://engineering.charlotte.edu/people/badrul-chowdhury/) | University of North Carolina at Charlotte | Electrical and Computer Engineering | Duke Energy Distinguished Professor | Bangladesh University of Engineering and Technology |
@@ -122,6 +126,7 @@ Each name links to the person's official profile page where one is known. [All d
 | [Mohammed Abdul Hannan](https://mech.ubc.ca/mohammed-a-hannan/) | The University of British Columbia | Mechanical Engineering | Lecturer | Bangladesh University of Engineering and Technology |
 | [Md Salah Uddin](https://orcid.org/0000-0002-7840-1707) | The University of Texas Permian Basin | Mechanical Engineering | Assistant Professor | Bangladesh University of Engineering and Technology |
 | [Mohammad Rejaul Haque](https://orcid.org/0000-0003-3105-0927) | The University of Texas Permian Basin | Department of Mechanical Engineering | Assistant Professor (Tenure-track) | Bangladesh University of Engineering and Technology |
+| [Mohammad Refatul Islam](https://www.utrgv.edu/reu_mse/team/index.htm) | The University of Texas Rio Grande Valley | Department of Mechanical Engineering | Assistant Professor | Bangladesh University of Engineering and Technology |
 | [Mohammad Kamal Hossain](https://www.tuskegee.edu/academics/colleges-schools/coe/mechanical-engineering/Hossain_Resume.pdf) | Tuskegee University | Mechanical Engineering | Associate Professor | Bangladesh University of Engineering and Technology |
 | [Munshi Mahbubul Basit](https://www.tuskegee.edu/academics/colleges-schools/coe/mechanical-engineering/resume_basit_new_updated-1.pdf) | Tuskegee University | Mechanical Engineering | Associate Professor | Bangladesh University of Engineering and Technology |
 | [Sreedev Das](https://www.uaf.edu/acep/about/our-team/sreedev-das.php) | University of Alaska Fairbanks | Mechanical Engineering | Assistant Professor of Mechanical Engineering | Bangladesh University of Engineering and Technology |
@@ -190,7 +195,6 @@ Each name links to the person's official profile page where one is known. [All d
 | [MD SHAHIN ALAM](https://orcid.org/0000-0002-4926-4459) | Illinois State University | Electrical Engineering | Assistant Professor | Rajshahi University of Engineering and Technology |
 | [Sanjida Moury](https://orcid.org/0000-0002-0251-5185) | Lakehead University | Electrical Engineering | Assistant Professor | Khulna University of Engineering and Technology |
 | [Md Habib Ullah](https://orcid.org/0000-0002-8622-4675) | Pennsylvania State University-Main Campus | Electrical Engineering | Assistant Professor | Ahsanullah University of Science and Technology |
-| [Ariful Haque](https://faculty.txst.edu/profile/2325757) | Texas State University | Electrical Engineering | Assistant Professor | Bangladesh University of Engineering and Technology |
 | [Md. Masud Rana](https://www.uttyler.edu/directory/electrical-engineering/md-masud-rana.php) | The University of Texas at Tyler | Electrical Engineering | Assistant Professor | Khulna University of Engineering and Technology |
 | [Shawana Tabassum](https://www.uttyler.edu/directory/electrical-engineering/tabassum.php) | The University of Texas at Tyler | Electrical Engineering | Associate Professor of Electrical Engineering | Bangladesh University of Engineering and Technology |
 | [Mohammod Ali](https://sc.edu/study/colleges_schools/engineering_and_computing/faculty-staff/alimohammod.php) | University of South Carolina-Columbia | Electrical Engineering | Professor, Electrical Engineering | Bangladesh University of Engineering and Technology |
@@ -216,7 +220,7 @@ Each name links to the person's official profile page where one is known. [All d
 
 | Name | University | Department | Title | Bangladeshi undergraduate |
 |---|---|---|---|---|
-| [Hossain Ahmed](https://www.apsu.edu/academic-affairs/faculty/faculty_directory/current_full_time_faculty/index.php) | Austin Peay State University | Engineering Technology | Assistant Professor of Engineering Technology | Chittagong University of Engineering and Technology |
+| [Hossain Ahmed](https://www.apsu.edu/directory/faculty/ahmedh.php) | Austin Peay State University | Engineering Technology | Assistant Professor of Engineering Technology | Chittagong University of Engineering and Technology |
 | [Md. Ali Haider](https://www.apsu.edu/directory/faculty/haiderm.php) | Austin Peay State University | Engineering Technology | Assistant Professor | Bangladesh University of Engineering and Technology |
 | [Mohammad Arif Hossain](https://ma-hossain.github.io/) | Middle Tennessee State University | Engineering Technology | Assistant Professor, Engineering Technology | Khulna University of Engineering and Technology |
 | [Abul K. M. Azad](https://www.niu.edu/CEET/about/directory/azad-abul.shtml) | Northern Illinois University | Engineering Technology | Professor | University of Dhaka |
@@ -263,6 +267,17 @@ Each name links to the person's official profile page where one is known. [All d
 | [Mohammad Motaher Hossain](https://www.tamuk.edu/engineering/departments/mien/faculty_staff/MohammadHossain.html) | Texas A&M University-Kingsville | Department of Mechanical and Industrial Engineering | Professor | Chittagong University of Engineering and Technology |
 | [Shah Alam](https://www.tamuk.edu/engineering/departments/mien/faculty_staff/ShahAlam.html) | Texas A&M University-Kingsville | Mechanical and Industrial Engineering | Associate Professor | Bangladesh University of Engineering and Technology |
 | [Nusrat Chowdhury](https://orcid.org/0000-0002-3113-6635) | University of Minnesota-Duluth | Mechanical and Industrial Engineering | Assistant Professor |  |
+
+## Ingram School of Engineering
+
+| Name | University | Department | Title | Bangladeshi undergraduate |
+|---|---|---|---|---|
+| [Anandi K Dutta](https://faculty.txst.edu/profile/2538935) | Texas State University | Ingram School of Engineering | Assistant Professor | American International University-Bangladesh |
+| [Ariful Haque](https://faculty.txst.edu/profile/2325757) | Texas State University | Ingram School of Engineering | Assistant Professor | Bangladesh University of Engineering and Technology |
+| [M Al Mamun](https://faculty.txst.edu/profile/2705568) | Texas State University | Ingram School of Engineering | Assistant Professor | Islamic University of Technology |
+| [Md Imrul Reza Shishir](https://faculty.txst.edu/profile/2633410) | Texas State University | Ingram School of Engineering | Lecturer | Bangladesh University of Engineering and Technology |
+| [Muzaffer Akanda](https://faculty.txst.edu/profile/2208306) | Texas State University | Ingram School of Engineering | Lecturer | University of Rajshahi |
+| [Subasish Das](https://faculty.txst.edu/profile/2368853) | Texas State University | Ingram School of Engineering | Associate Professor | Bangladesh University of Engineering and Technology |
 
 ## Aerospace and Mechanical Engineering
 
@@ -473,8 +488,6 @@ Each name links to the person's official profile page where one is known. [All d
 | [Tarek Mahmud](https://openalex.org/A5043555436) | Texas A&M University-Kingsville | Eecs | Assistant Professor of Computer Science |  |
 | [Md Tamjid Hossain](https://orcid.org/0000-0002-5674-7918) | Texas A&M University-San Antonio | Department of Computational, Engineering, and Mathematical Sciences | Assistant Professor | Chittagong University of Engineering and Technology |
 | [Ehsan Kabir](https://openalex.org/A5051434549) | Texas A&M University-Texarkana | Computer Engineering | Lecturer |  |
-| [Anandi K Dutta](https://faculty.txst.edu/profile/2538935) | Texas State University | Ingram School of Engineering | Assistant Professor | American International University-Bangladesh |
-| [Subasish Das](https://ait-lab.vercel.app/) | Texas State University | Civil Engineering, Ingram School of Engineering | Associate Professor | Bangladesh University of Engineering and Technology |
 | [Muntazar Monsur](https://www.depts.ttu.edu/larc/DoLA-about/Faculty_and_Staff/Muntazar-Monsur/monsur.php) | Texas Tech University | Department of Landscape Architecture | Associate Professor | Bangladesh University of Engineering and Technology |
 | [Jubaer Ahmed](https://ise.utk.edu/people/jubaer-ahmed-phd/) | The University of Tennessee-Knoxville | Industrial and Systems Engineering | Assistant Professor of Practice | Bangladesh University of Engineering and Technology |
 | [Mahmudur Rahman](https://www.uta.edu/academics/faculty/profile?username=rahmanm15) | The University of Texas at Arlington | Industrial, Manufacturing, and Systems Engineering | Assistant Professor | Bangladesh University of Engineering and Technology |

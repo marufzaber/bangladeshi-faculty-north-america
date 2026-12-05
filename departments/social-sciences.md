@@ -1,6 +1,6 @@
 # Bangladeshi-Origin Social Sciences Professors in the US and Canada
 
-**94 faculty of Bangladeshi origin** in social sciences at US and Canadian universities (84 in the US, 10 in Canada), part of the [list of 1,407 Bangladeshi-origin professors](../README.md). Most represented: Texas A & M International University (3), University of New Mexico-Main Campus (3), The University of British Columbia (2).
+**95 faculty of Bangladeshi origin** in social sciences at US and Canadian universities (85 in the US, 10 in Canada), part of the [list of 1,420 Bangladeshi-origin professors](../README.md). Most represented: Texas A & M International University (3), University of New Mexico-Main Campus (3), The University of British Columbia (2).
 
 Each name links to the person's official profile page where one is known. [All departments](README.md) · [Download the full CSV](../data/faculty.csv) · [Request a correction or removal](../CORRECTIONS.md)
 
@@ -13,7 +13,7 @@ Each name links to the person's official profile page where one is known. [All d
 - [Humanities and Social Sciences](#humanities-and-social-sciences) (3)
 - [Social Sciences](#social-sciences) (3)
 - [Social Work](#social-work) (3)
-- [Other departments](#other-departments) (48)
+- [Other departments](#other-departments) (49)
 
 ## Economics
 
@@ -23,7 +23,7 @@ Each name links to the person's official profile page where one is known. [All d
 | [Samia Islam](https://experts.boisestate.edu/en/persons/samia-islam/) | Boise State University | Economics | Professor | University of Dhaka |
 | [Faress Bhuiyan](https://www.carleton.edu/directory/fbhuiyan/) | Carleton College | Economics | Associate Professor of Economics | Northwestern University |
 | [Ferdous Sardar](https://www.ccsu.edu/person/ferdous-sardar) | Central Connecticut State University | Economics | Assistant Professor | University of Dhaka |
-| [Aparna Howlader](https://www.chatham.edu/academics/undergraduate/economics/faculty/aparna-howalder.html) | Chatham University | Economics | Assistant Professor of Economics |  |
+| [Aparna Howlader](https://www.chatham.edu/academics/undergraduate/economics/faculty/aparna-howalder.html) | Chatham University | Economics | Assistant Professor of Economics | University of Dhaka |
 | [Md. Didarul Hasan](https://www.colgate.edu/about/directory/mhasan) | Colgate University | Economics | Lecturer in Economics | University of Chittagong |
 | [Sadia Priyanka](https://www.conncoll.edu/directories/faculty-profiles/sadia-priyanka) | Connecticut College | Economics | Associate Professor of Economics | BRAC University |
 | [Abu S. Shonchoy](https://economics.fiu.edu/people/full-time-faculty/profiles/abu-shonchoy.html) | Florida International University | Department of Economics | Professor | University of Dhaka |
@@ -142,6 +142,7 @@ Each name links to the person's official profile page where one is known. [All d
 | [Anis Rahman](https://ccde.com.uw.edu/person/anis-rahman/) | University of Washington-Seattle Campus | Center for Communication, Difference, and Equity | Assistant Teaching Professor |  |
 | [Nahiyan Faisal Azad](https://www.uwp.edu/faculty-and-staff/azad/) | University of Wisconsin-Parkside | Economics Department | Assistant Professor | BRAC University |
 | [Mohammad Mizan-Rahman](https://orcid.org/0000-0002-6816-8729) | University of Wisconsin-Platteville | History and Social Sciences | Lecturer | Shahjalal University of Science and Technology |
+| [Sakib Mahmud](https://uwex.wisconsin.edu/stories-news/meet-the-faculty-of-the-uw-bachelors-sustainable-management/) | University of Wisconsin-Superior | School of Business and Economics | Professor | North South University |
 | [Nazneen Ahmad](https://www.weber.edu/business/nazneen-ahmad.html) | Weber State University | John B. Goddard School of Business & Economics | Professor of Economics | Jahangirnagar University |
 | [Nafeez Fatima](https://www.wlu.ca/academics/faculties/lazaridis-school-of-business-and-economics/faculty-profiles/nafeez-fatima/index.html) | Wilfrid Laurier University | Lazaridis School of Business and Economics | Senior Lecturer, Economics | North South University |
 | [Hasan Faruq](https://www.xavier.edu/economics-program/directory/hasan-faruq) | Xavier University | Williams College of Business | Professor, Economics | Bard College |

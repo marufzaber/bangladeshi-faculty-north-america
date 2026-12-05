@@ -1,6 +1,6 @@
 # Bangladeshi-Origin Humanities Professors in the US and Canada
 
-**27 faculty of Bangladeshi origin** in humanities at US and Canadian universities (25 in the US, 2 in Canada), part of the [list of 1,407 Bangladeshi-origin professors](../README.md). Most represented: University of Southern Mississippi (2), Virginia Polytechnic Institute and State University (2), Toronto Metropolitan University (1).
+**27 faculty of Bangladeshi origin** in humanities at US and Canadian universities (25 in the US, 2 in Canada), part of the [list of 1,420 Bangladeshi-origin professors](../README.md). Most represented: University of Southern Mississippi (2), Virginia Polytechnic Institute and State University (2), Toronto Metropolitan University (1).
 
 Each name links to the person's official profile page where one is known. [All departments](README.md) · [Download the full CSV](../data/faculty.csv) · [Request a correction or removal](../CORRECTIONS.md)
 

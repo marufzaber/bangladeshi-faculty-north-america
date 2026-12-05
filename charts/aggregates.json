@@ -2,11 +2,11 @@
  "undergrad-top10": [
   [
    "Bangladesh University of Engineering and Technology",
-   392
+   396
   ],
   [
    "University of Dhaka",
-   312
+   315
   ],
   [
    "Khulna University of Engineering and Technology",
@@ -18,7 +18,7 @@
   ],
   [
    "Jahangirnagar University",
-   40
+   41
   ],
   [
    "Bangladesh Agricultural University",
@@ -26,7 +26,7 @@
   ],
   [
    "University of Rajshahi",
-   29
+   30
   ],
   [
    "Chittagong University of Engineering and Technology",
@@ -44,15 +44,15 @@
  "university-type": [
   [
    "US R1 (very high research)",
-   579
+   584
   ],
   [
    "US R2 (high research)",
-   267
+   271
   ],
   [
    "Other US universities",
-   439
+   443
   ],
   [
    "Canada U15 (research-intensive)",
@@ -66,29 +66,29 @@
  "rank": [
   [
    "Assistant Professor",
-   685
+   691
   ],
   [
    "Associate Professor",
-   225
+   228
   ],
   [
    "Full Professor (incl. chairs, distinguished)",
-   306
+   307
   ],
   [
    "Research / clinical / teaching professor",
-   191
+   194
   ]
  ],
  "field": [
   [
    "Engineering",
-   399
+   406
   ],
   [
    "Computer Science",
-   321
+   326
   ],
   [
    "Medicine & Health",
@@ -104,7 +104,7 @@
   ],
   [
    "Social Sciences",
-   94
+   95
   ],
   [
    "Humanities",
@@ -118,15 +118,15 @@
  "states-top10": [
   [
    "Texas",
-   184
+   188
   ],
   [
    "New York",
-   62
+   65
   ],
   [
    "California",
-   57
+   58
   ],
   [
    "Florida",
@@ -137,12 +137,12 @@
    53
   ],
   [
-   "Alabama",
+   "Georgia",
    49
   ],
   [
-   "Georgia",
-   48
+   "Alabama",
+   49
   ],
   [
    "Pennsylvania",
@@ -160,11 +160,11 @@
  "undergrad-public-top10": [
   [
    "Bangladesh University of Engineering and Technology",
-   392
+   396
   ],
   [
    "University of Dhaka",
-   312
+   315
   ],
   [
    "Khulna University of Engineering and Technology",
@@ -176,7 +176,7 @@
   ],
   [
    "Jahangirnagar University",
-   40
+   41
   ],
   [
    "Bangladesh Agricultural University",
@@ -184,7 +184,7 @@
   ],
   [
    "University of Rajshahi",
-   29
+   30
   ],
   [
    "Chittagong University of Engineering and Technology",
@@ -202,7 +202,7 @@
  "undergrad-private-top10": [
   [
    "North South University",
-   17
+   19
   ],
   [
    "Ahsanullah University of Science and Technology",

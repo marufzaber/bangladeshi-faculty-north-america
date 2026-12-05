@@ -1,6 +1,6 @@
 # Bangladeshi-Origin Natural Sciences (Physics, Chemistry, Biology, Mathematics, ...) Professors in the US and Canada
 
-**176 faculty of Bangladeshi origin** in natural sciences at US and Canadian universities (166 in the US, 10 in Canada), part of the [list of 1,407 Bangladeshi-origin professors](../README.md). Most represented: Kennesaw State University (4), Tennessee State University (4), Texas Tech University (4).
+**176 faculty of Bangladeshi origin** in natural sciences at US and Canadian universities (166 in the US, 10 in Canada), part of the [list of 1,420 Bangladeshi-origin professors](../README.md). Most represented: Kennesaw State University (4), Tennessee State University (4), Texas Tech University (4).
 
 Each name links to the person's official profile page where one is known. [All departments](README.md) · [Download the full CSV](../data/faculty.csv) · [Request a correction or removal](../CORRECTIONS.md)
 

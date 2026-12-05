@@ -1,6 +1,6 @@
 # Bangladeshi-Origin Other Fields Professors in the US and Canada
 
-**64 faculty of Bangladeshi origin** in other fields at US and Canadian universities (58 in the US, 6 in Canada), part of the [list of 1,407 Bangladeshi-origin professors](../README.md). Most represented: George Mason University (2), Louisiana State University and Agricultural & Mechanical College (2), North Carolina A & T State University (2).
+**64 faculty of Bangladeshi origin** in other fields at US and Canadian universities (58 in the US, 6 in Canada), part of the [list of 1,420 Bangladeshi-origin professors](../README.md). Most represented: George Mason University (2), Louisiana State University and Agricultural & Mechanical College (2), North Carolina A & T State University (2).
 
 Each name links to the person's official profile page where one is known. [All departments](README.md) · [Download the full CSV](../data/faculty.csv) · [Request a correction or removal](../CORRECTIONS.md)
 

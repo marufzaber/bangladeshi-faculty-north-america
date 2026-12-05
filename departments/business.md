@@ -1,6 +1,6 @@
 # Bangladeshi-Origin Business, Economics and Finance Professors in the US and Canada
 
-**124 faculty of Bangladeshi origin** in business, economics and finance at US and Canadian universities (102 in the US, 22 in Canada), part of the [list of 1,407 Bangladeshi-origin professors](../README.md). Most represented: Cape Breton University (4), Alabama A & M University (4), Morgan State University (4).
+**124 faculty of Bangladeshi origin** in business, economics and finance at US and Canadian universities (102 in the US, 22 in Canada), part of the [list of 1,420 Bangladeshi-origin professors](../README.md). Most represented: Cape Breton University (4), Alabama A & M University (4), Morgan State University (4).
 
 Each name links to the person's official profile page where one is known. [All departments](README.md) · [Download the full CSV](../data/faculty.csv) · [Request a correction or removal](../CORRECTIONS.md)
 

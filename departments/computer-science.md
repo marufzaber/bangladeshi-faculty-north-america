@@ -1,13 +1,13 @@
 # Bangladeshi-Origin Computer Science Professors in the US and Canada
 
-**321 faculty of Bangladeshi origin** in computer science at US and Canadian universities (296 in the US, 25 in Canada), part of the [list of 1,407 Bangladeshi-origin professors](../README.md). Most represented: Pennsylvania State University-Main Campus (8), University of South Florida (7), Kennesaw State University (6).
+**326 faculty of Bangladeshi origin** in computer science at US and Canadian universities (301 in the US, 25 in Canada), part of the [list of 1,420 Bangladeshi-origin professors](../README.md). Most represented: Pennsylvania State University-Main Campus (8), University of South Florida (7), Kennesaw State University (6).
 
 Each name links to the person's official profile page where one is known. [All departments](README.md) · [Download the full CSV](../data/faculty.csv) · [Request a correction or removal](../CORRECTIONS.md)
 
 ## Departments
 
-- [Computer Science](#computer-science) (121)
-- [Computer Science and Engineering](#computer-science-and-engineering) (22)
+- [Computer Science](#computer-science) (123)
+- [Computer Science and Engineering](#computer-science-and-engineering) (23)
 - [Computing](#computing) (10)
 - [College of Engineering and Computing](#college-of-engineering-and-computing) (6)
 - [Computer and Information Sciences](#computer-and-information-sciences) (6)
@@ -22,7 +22,7 @@ Each name links to the person's official profile page where one is known. [All d
 - [Computer Science and Software Engineering](#computer-science-and-software-engineering) (3)
 - [Cybersecurity](#cybersecurity) (3)
 - [Information Technology](#information-technology) (3)
-- [Other departments](#other-departments) (111)
+- [Other departments](#other-departments) (113)
 
 ## Computer Science
 
@@ -75,6 +75,7 @@ Each name links to the person's official profile page where one is known. [All d
 | [Mia Mohammad Imran](https://isc.mst.edu/people/ri/miamohammadimran/) | Missouri University of Science and Technology | Computer Science | Assistant Professor | University of Dhaka |
 | [Kazi Zakia Sultana](https://www.montclair.edu/faculty-staff/kazi-zakia-sultana) | Montclair State University | Computer Science | Assistant Professor | Bangladesh University of Engineering and Technology |
 | [Fahmida Hamid](https://orcid.org/0000-0002-2344-6297) | New College of Florida | Computer Science | Assistant Professor | University of Dhaka |
+| [Umme Zakia](https://www.nyit.edu/bio/umme-zakia/) | New York Institute of Technology | computer science | assistant professor of computer science | Jahangirnagar University |
 | [Kaushik Roy](https://profiles.ncat.edu/en/persons/be510775-3980-47f8-a640-cbe72634c1a4) | North Carolina A & T State University | Computer Science | Professor/Chair | University of Rajshahi |
 | [Manar Samad](https://profiles.ncat.edu/en/persons/649e408f-1af8-4ce9-acb7-16691ee8b0a8) | North Carolina A & T State University | Computer Science | Associate Professor - Computer Science | Bangladesh University of Engineering and Technology |
 | [Anupam Das](https://anupamdas.org/) | North Carolina State University at Raleigh | Computer Science | Associate Professor |  |
@@ -123,6 +124,7 @@ Each name links to the person's official profile page where one is known. [All d
 | [Shaikh Arifuzzaman](https://www.unlv.edu/news/expert/shaikh-arifuzzaman) | University of Nevada-Las Vegas | Department of Computer Science | Assistant Professor of Computer Science | Bangladesh University of Engineering and Technology |
 | [Momotaz Begum](https://ceps.unh.edu/person/momotaz-begum) | University of New Hampshire-Main Campus | Computer Science | Associate Professor | Bangladesh University of Engineering and Technology |
 | [Abdullah A. Mueen](https://www.cs.unm.edu/directory/faculty-profiles/abdullah-mueen.html) | University of New Mexico-Main Campus | Computer Science | Professor and Associate Department Chair | Bangladesh University of Engineering and Technology |
+| [Shahriar Nirjon](https://cs.unc.edu/news-article/nirjon-receives-nsf-career-award/) | University of North Carolina at Chapel Hill | Computer Science | Associate Professor |  |
 | [Dewan Ahmed](https://cci.charlotte.edu/directory/dewan-ahmed/) | University of North Carolina at Charlotte | Computer Science | Teaching Professor, Associate Chair of Academics | Bangladesh University of Engineering and Technology |
 | [S M Ferdous](https://cci.charlotte.edu/people/s-m-ferdous/) | University of North Carolina at Charlotte | Computer Science | Assistant Professor | Bangladesh University of Engineering and Technology |
 | [Amitabha Dey](https://orcid.org/0009-0006-3435-4730) | University of North Carolina at Greensboro | Department of Computer Science | Lecturer | BRAC University |
@@ -168,6 +170,7 @@ Each name links to the person's official profile page where one is known. [All d
 | [Faysal Shezan](https://www.uta.edu/academics/faculty/profile?username=shezanf) | The University of Texas at Arlington | Computer Science and Engineering | Assistant Professor | Bangladesh University of Engineering and Technology |
 | [Mohammad Islam](https://www.uta.edu/academics/faculty/profile?username=islamm6) | The University of Texas at Arlington | Computer Science and Engineering | Assistant Professor | Bangladesh University of Engineering and Technology |
 | [Muhammad Rashedul Haq Rashed](https://mrhrashed.github.io/) | The University of Texas at Arlington | Computer Science and Engineering | Assistant Professor |  |
+| [Nasrin Akhter](https://cse.buffalo.edu/~nasrinak/) | University at Buffalo | Department of Computer Science and Engineering | Assistant Professor of Teaching | University of Dhaka |
 | [Ishtiyaque Ahmad](https://ishtiyaque.github.io/) | University of California-Santa Cruz | Computer Science and Engineering | Assistant Professor | Bangladesh University of Engineering and Technology |
 | [Jurdana Iqrah](https://uca.edu/cse/facultystaff/jurdana-iqrah/) | University of Central Arkansas | Computer Science and Engineering | Assistant Professor | University of Dhaka |
 | [Md Jobair Hossain Faruk](https://uca.edu/cse/facultystaff/md-jobair-hossain-faruk/) | University of Central Arkansas | Computer Science and Engineering | Assistant Professor | Sultan Idris Education University |
@@ -396,6 +399,7 @@ Each name links to the person's official profile page where one is known. [All d
 | [Mohammad Ishtiaque Rahman](https://www.alphaxiv.org/@mohammad-ishtiaque-rahman) | Thomas More University | Computer Information Systems | Assistant Professor | University of Dhaka |
 | [Musfiq Rahman](https://faculty.tru.ca/mrahman/index.php) | Thompson Rivers University | Computing Science | Chair and Associate Professor | American International University-Bangladesh |
 | [Maminur Islam](https://internet3.trincoll.edu/facProfiles/Default.aspx?fid=1480894) | Trinity College | Facprofileslist | Assistant Professor of Computer Science | Bangladesh University of Engineering and Technology |
+| [Asif Imran](https://www.csusm.edu/profiles/users/aimran/curriculumvitae.pdf) | University at Buffalo | Department of Computer Science and Information Systems | Assistant Professor of Software Engineering | University of Dhaka |
 | [Mashrura Tasnim](https://openalex.org/A5058411895) | University of Alberta | Computing Science | Associate Lecturer |  |
 | [Anis Haque](https://profiles.ucalgary.ca/anis-syed-haque) | University of Calgary | Department of Electrical and Software Engineering, Schulich School of Engineering | Professor (Teaching) |  |
 | [Iftekhar Ahmed](http://iftekharahmed.info) | University of California-Irvine | Catalogue faculty list | Assistant Professor of Informatics | Shahjalal University of Science and Technology |
@@ -422,6 +426,7 @@ Each name links to the person's official profile page where one is known. [All d
 | [Anwar Hasan](https://uwaterloo.ca/electrical-computer-engineering/contacts/anwar-hasan) | University of Waterloo | Electrical and Computer Engineering | Professor and SVC Ripple Labs Chair | Bangladesh University of Engineering and Technology |
 | [Hossain Shahriar](https://uwf.edu/hmcse/departments/cybersecurity-information-technology/faculty/dr-hossain-shahriar.html) | University of West Florida | Hal Marcus College of Science and Engineering | Professor and Associate Director \| Cybersecurity and Information Technology; Center for Cybersecurity and AI | Bangladesh University of Engineering and Technology |
 | [Md. Shirajum Munir](https://orcid.org/0000-0002-7255-1085) | University of West Georgia | School of Computing, Analytics, and Modeling | Assistant Professor | Khulna University |
+| [Mostafizur Rahman](https://www.westga.edu/profile.php?emp_id=93857) | University of West Georgia | School of Computing, Analytics, and Modeling | Assistant Professor | Bangladesh University of Engineering and Technology |
 | [Amitava Karmaker](https://www.uwstout.edu/directory/karmakera) | University of Wisconsin-Stout | Mathematics, Statistics & Computer Science Department | Professor | Bangladesh University of Engineering and Technology |
 | [Tanmoy Sen](https://www.uwstout.edu/directory/sent) | University of Wisconsin-Stout | Mathematics, Statistics and Computer Science Department | Assistant Professor of Computer Science | Bangladesh University of Engineering and Technology |
 | [Arup Dey](http://catalog.valdosta.edu/faculty/) | Valdosta State University | Computer Science and Engineering Studies | Assistant Professor of Computer Science and Engineering Studies B | Shahjalal University of Science and Technology |

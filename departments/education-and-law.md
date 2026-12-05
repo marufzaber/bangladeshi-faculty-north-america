@@ -1,6 +1,6 @@
 # Bangladeshi-Origin Education and Law Professors in the US and Canada
 
-**9 faculty of Bangladeshi origin** in education and law at US and Canadian universities (8 in the US, 1 in Canada), part of the [list of 1,407 Bangladeshi-origin professors](../README.md). Most represented: Carleton University (1), East Stroudsburg University of Pennsylvania (1), Illinois Wesleyan University (1).
+**9 faculty of Bangladeshi origin** in education and law at US and Canadian universities (8 in the US, 1 in Canada), part of the [list of 1,420 Bangladeshi-origin professors](../README.md). Most represented: Carleton University (1), East Stroudsburg University of Pennsylvania (1), Illinois Wesleyan University (1).
 
 Each name links to the person's official profile page where one is known. [All departments](README.md) · [Download the full CSV](../data/faculty.csv) · [Request a correction or removal](../CORRECTIONS.md)
 

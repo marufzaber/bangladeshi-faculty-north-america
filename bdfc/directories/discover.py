@@ -467,6 +467,8 @@ def discover(con, inst_id: str, *, budget: int | None = None, max_seconds: float
             u = strip_paging(url)
             _put_dir(con, inst, u, unit, med or _is_med(url, unit or ""), by if by != "link" else "dept_index")
             con.execute("UPDATE directories SET status='failed' WHERE dir_url=? AND inst_id=?", (u, inst_id))
+        if p.status == "failed" and (p.error or "").startswith("too_many_redirects"):
+            return None  # a redirect loop on one guessed URL (soft-404 pattern) says nothing about the host's health
         if p.status == "failed" or wall:
             fails[h] = fails.get(h, 0) + 1
             if wall:

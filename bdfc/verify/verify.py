@@ -1670,11 +1670,12 @@ def stale_verifications(con: sqlite3.Connection) -> list[int]:
             out.append(r["cand_id"])
     # Keyword candidates that were NOT accepted: a page attached and fetched after the verification (a web lead's
     # CV/profile, `bdfc scholarly web-leads` 2026-12-04: e.g. 22188, 22209 verified insufficient on 12-01, their lead
-    # page with the BUET degree came later). Only rows with the `cached` list, so old rows do not churn.
+    # page with the BUET degree came later). Rows without the `cached` list (11 CV-step rows, 2026-12-05: 13260,
+    # 13289...) compare the page's fetched_at with the verification time; a redo writes the list, so no churn.
     for r in con.execute("SELECT v.cand_id, json_extract(v.raw_json,'$.cached') cached, v.created_at "
                          "FROM verifications v JOIN candidates c USING(cand_id) WHERE c.source='keyword' "
                          f"AND v.verdict != 'bd_origin' AND v.model != 'none' AND v.model != '{OWNER_MODEL}' "
-                         "AND v.model NOT LIKE 'rule:%' AND json_extract(v.raw_json,'$.cached') IS NOT NULL"):
+                         "AND v.model NOT LIKE 'rule:%'"):
         if _fetched_since(con, r["cand_id"], r["cached"], r["created_at"]):
             out.append(r["cand_id"])
     return out

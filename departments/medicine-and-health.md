@@ -1,12 +1,12 @@
 # Bangladeshi-Origin Medicine and Health Sciences Professors in the US and Canada
 
-**193 faculty of Bangladeshi origin** in medicine and health sciences at US and Canadian universities (180 in the US, 13 in Canada), part of the [list of 1,407 Bangladeshi-origin professors](../README.md). Most represented: Brown University (6), University of Arizona (5), University of Pittsburgh-Pittsburgh Campus (4).
+**193 faculty of Bangladeshi origin** in medicine and health sciences at US and Canadian universities (180 in the US, 13 in Canada), part of the [list of 1,420 Bangladeshi-origin professors](../README.md). Most represented: Brown University (6), University of Arizona (5), University of Pittsburgh-Pittsburgh Campus (4).
 
 Each name links to the person's official profile page where one is known. [All departments](README.md) · [Download the full CSV](../data/faculty.csv) · [Request a correction or removal](../CORRECTIONS.md)
 
 ## Departments
 
-- [Medicine](#medicine) (11)
+- [Medicine](#medicine) (10)
 - [Public Health](#public-health) (10)
 - [Pharmaceutical Sciences](#pharmaceutical-sciences) (9)
 - [Internal Medicine](#internal-medicine) (7)
@@ -20,7 +20,7 @@ Each name links to the person's official profile page where one is known. [All d
 - [Pediatrics](#pediatrics) (3)
 - [Physiology](#physiology) (3)
 - [Psychiatry](#psychiatry) (3)
-- [Other departments](#other-departments) (115)
+- [Other departments](#other-departments) (116)
 
 ## Medicine
 
@@ -30,7 +30,6 @@ Each name links to the person's official profile page where one is known. [All d
 | [Tanya Ali](https://vivo.brown.edu/display/taali) | Brown University | Medicine | Associate Professor of Medicine, Clinician Educator |  |
 | [Salma Khan](https://llu.edu/academics/faculty/khan-salma) | Loma Linda University | School of Medicine | Associate Research Professor, Medicine | Gandhi Medical College Bhopal |
 | [Amal K. Mitra](https://www.ttuhsc.edu/faculty-staff-directory/amal-krishna-mitra) | Texas Tech University Health Sciences Center | School of Medicine | Professor | University of Dhaka |
-| [Mushfiq H Shaikh](https://orcid.org/0000-0001-9953-3939) | The University of Texas Rio Grande Valley | School of Medicine | Assistant Professor | Dhaka Dental College |
 | [Saleh M. M. Rahman](https://med.ucf.edu/person/saleh-m-m-rahman-md-ph-d-m-p-h/) | University of Central Florida | Medicine | Professor of Medicine | Sir Salimullah Medical College |
 | [Dilruba Nasrin](https://www.medschool.umaryland.edu/profiles/nasrin-dilruba/) | University of Maryland, Baltimore | Medicine | Associate Professor | Chittagong Medical College |
 | [Nasifa Nur](https://profiles.umassmed.edu/display/30239229) | University of Massachusetts Chan Medical School | Medicine | Assistant Professor | Sir Salimullah Medical College |
@@ -233,6 +232,7 @@ Each name links to the person's official profile page where one is known. [All d
 | [Selina Akhter](https://med.uth.edu/psychiatry/2024/02/14/selina-akhter-md/) | The University of Texas Health Science Center at Houston | Louis A. Faillace, MD, Department of Psychiatry and Behavioral Sciences | Assistant Professor | Jahurul Islam Medical College |
 | [Mian Alauddin](https://orcid.org/0000-0002-0954-3605) | The University of Texas MD Anderson Cancer Center | Cancer Systems Imaging | Associate Professor | Edward College, Pabna |
 | [Mohammed Shawkat Razzaque](https://www.utrgv.edu/school-of-medicine/directory/profile-pages/mohammed-razzaque.pdf.htm) | The University of Texas Rio Grande Valley | Medical Education (School of Medicine) | Professor of Medical Education | University of Chittagong |
+| [Mushfiq H Shaikh](https://www.utrgv.edu/school-of-medicine/directory/profile-pages/mushfiq-shaikh.htm) | The University of Texas Rio Grande Valley | Director of Interprofessional Education, Assistant Professor of Medical Education | Assistant Professor of Medical Education | Dhaka Dental College |
 | [Monjur Ahmed](https://www.jefferson.edu/academics/colleges-schools-institutes/skmc/departments/medicine/divisions/gastroenterology-hepatology/faculty/ahmed.html) | Thomas Jefferson University | Medicine, Gastroenterology | Clinical Associate Professor | Dhaka Medical College |
 | [Mostafijur Rahman](https://sph.tulane.edu/enhs/mostafijur-rahman) | Tulane University of Louisiana | Environmental Health Sciences | Assistant Professor | Rajshahi University of Engineering and Technology |
 | [Muntasir Masum](https://orcid.org/0000-0002-4210-2844) | University at Albany | Epidemiology & Biostatistics | Assistant Professor 10 Months | University of Dhaka |
