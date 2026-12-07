@@ -1,6 +1,6 @@
 # Bangladeshi-Origin Computer Science Professors in the US and Canada
 
-**326 faculty of Bangladeshi origin** in computer science at US and Canadian universities (301 in the US, 25 in Canada), part of the [list of 1,420 Bangladeshi-origin professors](../README.md). Most represented: Pennsylvania State University-Main Campus (8), University of South Florida (7), Kennesaw State University (6).
+**326 faculty of Bangladeshi origin** in computer science at US and Canadian universities (301 in the US, 25 in Canada), part of the [list of 1,421 Bangladeshi-origin professors](../README.md). Most represented: Pennsylvania State University-Main Campus (8), University of South Florida (7), Kennesaw State University (6).
 
 Each name links to the person's official profile page where one is known. [All departments](README.md) · [Download the full CSV](../data/faculty.csv) · [Request a correction or removal](../CORRECTIONS.md)
 

@@ -1,19 +1,19 @@
 {
- "total": 1420,
+ "total": 1421,
  "institutions": 554,
  "country": {
   "CA": 122,
-  "US": 1298
+  "US": 1299
  },
  "role_type": {
-  "tenure-track/tenured": 1226,
+  "tenure-track/tenured": 1227,
   "research/clinical/teaching": 194
  },
- "with_profile_url": 1104,
+ "with_profile_url": 1105,
  "browse": [
   [
    "faculty_part01.csv",
-   1420,
+   1421,
    "CA Acadia University",
    "US Youngstown State University"
   ]

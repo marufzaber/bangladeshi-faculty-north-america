@@ -53,6 +53,7 @@ rank,institution,state,type,faculty
 52,Alabama A & M University,Alabama,Other,5
 52,Bradley University,Illinois,Other,5
 52,Farmingdale State College,New York,Other,5
+52,Florida State University,Florida,R1,5
 52,Fordham University,New York,R2,5
 52,Georgia Southern University,Georgia,R2,5
 52,James Madison University,Virginia,R2,5
@@ -68,45 +69,44 @@ rank,institution,state,type,faculty
 52,University of Texas Southwestern Medical Center,Texas,R1,5
 52,University of West Florida,Florida,R2,5
 52,Virginia Polytechnic Institute and State University,Virginia,R1,5
-70,Arizona State University Campus Immersion,Arizona,R1,4
-70,Bowling Green State University-Main Campus,Ohio,R2,4
-70,California Polytechnic State University-San Luis Obispo,California,Other,4
-70,California State University-Northridge,California,Other,4
-70,Central Michigan University,Michigan,R2,4
-70,Clemson University,South Carolina,R1,4
-70,Cornell University,New York,R1,4
-70,East Carolina University,North Carolina,R1,4
-70,Florida State University,Florida,R1,4
-70,Grand Valley State University,Michigan,Other,4
-70,Idaho State University,Idaho,R2,4
-70,Illinois State University,Illinois,R2,4
-70,Iowa State University,Iowa,R1,4
-70,Johns Hopkins University,Maryland,R1,4
-70,Kent State University at Kent,Ohio,R1,4
-70,Marquette University,Wisconsin,R2,4
-70,Miami University-Oxford,Ohio,R2,4
-70,New Mexico State University-Main Campus,New Mexico,R1,4
-70,North Carolina State University at Raleigh,North Carolina,R1,4
-70,North Dakota State University-Main Campus,North Dakota,R1,4
-70,Northern Kentucky University,Kentucky,Other,4
-70,Prairie View A & M University,Texas,R2,4
-70,Purdue University Fort Wayne,Indiana,Other,4
-70,Sam Houston State University,Texas,R2,4
-70,San Jose State University,California,R2,4
-70,Tennessee Technological University,Tennessee,R2,4
-70,The University of Texas at San Antonio,Texas,R1,4
-70,University of Georgia,Georgia,R1,4
-70,University of Maryland-Baltimore County,Maryland,R1,4
-70,University of Maryland-College Park,Maryland,R1,4
-70,University of Memphis,Tennessee,R1,4
-70,University of Missouri-Kansas City,Missouri,R1,4
-70,University of Nevada-Las Vegas,Nevada,R1,4
-70,University of South Alabama,Alabama,R2,4
-70,University of Toledo,Ohio,R1,4
-70,University of Vermont,Vermont,R1,4
-70,Virginia Commonwealth University,Virginia,R1,4
-70,Weber State University,Utah,Other,4
-70,Wichita State University,Kansas,R2,4
+71,Arizona State University Campus Immersion,Arizona,R1,4
+71,Bowling Green State University-Main Campus,Ohio,R2,4
+71,California Polytechnic State University-San Luis Obispo,California,Other,4
+71,California State University-Northridge,California,Other,4
+71,Central Michigan University,Michigan,R2,4
+71,Clemson University,South Carolina,R1,4
+71,Cornell University,New York,R1,4
+71,East Carolina University,North Carolina,R1,4
+71,Grand Valley State University,Michigan,Other,4
+71,Idaho State University,Idaho,R2,4
+71,Illinois State University,Illinois,R2,4
+71,Iowa State University,Iowa,R1,4
+71,Johns Hopkins University,Maryland,R1,4
+71,Kent State University at Kent,Ohio,R1,4
+71,Marquette University,Wisconsin,R2,4
+71,Miami University-Oxford,Ohio,R2,4
+71,New Mexico State University-Main Campus,New Mexico,R1,4
+71,North Carolina State University at Raleigh,North Carolina,R1,4
+71,North Dakota State University-Main Campus,North Dakota,R1,4
+71,Northern Kentucky University,Kentucky,Other,4
+71,Prairie View A & M University,Texas,R2,4
+71,Purdue University Fort Wayne,Indiana,Other,4
+71,Sam Houston State University,Texas,R2,4
+71,San Jose State University,California,R2,4
+71,Tennessee Technological University,Tennessee,R2,4
+71,The University of Texas at San Antonio,Texas,R1,4
+71,University of Georgia,Georgia,R1,4
+71,University of Maryland-Baltimore County,Maryland,R1,4
+71,University of Maryland-College Park,Maryland,R1,4
+71,University of Memphis,Tennessee,R1,4
+71,University of Missouri-Kansas City,Missouri,R1,4
+71,University of Nevada-Las Vegas,Nevada,R1,4
+71,University of South Alabama,Alabama,R2,4
+71,University of Toledo,Ohio,R1,4
+71,University of Vermont,Vermont,R1,4
+71,Virginia Commonwealth University,Virginia,R1,4
+71,Weber State University,Utah,Other,4
+71,Wichita State University,Kansas,R2,4
 109,Augustana College,Illinois,Other,3
 109,Baylor College of Medicine,Texas,R1,3
 109,Boise State University,Idaho,R2,3

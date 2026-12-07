@@ -1,6 +1,6 @@
 # Bangladeshi-Origin Humanities Professors in the US and Canada
 
-**27 faculty of Bangladeshi origin** in humanities at US and Canadian universities (25 in the US, 2 in Canada), part of the [list of 1,420 Bangladeshi-origin professors](../README.md). Most represented: University of Southern Mississippi (2), Virginia Polytechnic Institute and State University (2), Toronto Metropolitan University (1).
+**27 faculty of Bangladeshi origin** in humanities at US and Canadian universities (25 in the US, 2 in Canada), part of the [list of 1,421 Bangladeshi-origin professors](../README.md). Most represented: University of Southern Mississippi (2), Virginia Polytechnic Institute and State University (2), Toronto Metropolitan University (1).
 
 Each name links to the person's official profile page where one is known. [All departments](README.md) · [Download the full CSV](../data/faculty.csv) · [Request a correction or removal](../CORRECTIONS.md)
 
@@ -16,7 +16,7 @@ Each name links to the person's official profile page where one is known. [All d
 | [Md Mijanur Rahman](https://www.calstatela.edu/faculty/dr-md-mijanur-rahman) | California State University-Los Angeles | Department of English | Associate Professor of Writing Studies | University of Rajshahi |
 | [Farhad Idris](https://www.frostburg.edu/academics/colleges-and-departments/english/faculty--staff.php) | Frostburg State University | English | Professor | University of Dhaka |
 | [Nadeem Zaman](https://inside.smcm.edu/directory/nadeem-zaman) | St. Mary's College of Maryland | English | Lecturer of English |  |
-| [Raza Ali Hasan](https://experts.colorado.edu/display/fisid_146167) | University of Colorado Boulder | English | Associate Teaching Professor | University of Texas at Austin |
+| [Raza Ali Hasan](https://www.colorado.edu/english/raza-ali-hasan) | University of Colorado Boulder | English | Associate Teaching Professor | University of Texas at Austin |
 | [Jainab Banu](https://www.uh.edu/class/english/people/faculty/banu/index.php) | University of Houston | English | Professor of Practice | University of Liberal Arts Bangladesh |
 | [Shakil Rabbi](https://liberalarts.vt.edu/departments-and-schools/department-of-english/faculty/shakil-rabbi.html) | Virginia Polytechnic Institute and State University | Department of English | Assistant Professor |  |
 

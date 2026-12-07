@@ -1,6 +1,6 @@
 # Bangladeshi-Origin Engineering Professors in the US and Canada
 
-**406 faculty of Bangladeshi origin** in engineering at US and Canadian universities (373 in the US, 33 in Canada), part of the [list of 1,420 Bangladeshi-origin professors](../README.md). Most represented: The University of Texas at Arlington (8), University of North Carolina at Charlotte (8), The University of Texas at El Paso (7).
+**407 faculty of Bangladeshi origin** in engineering at US and Canadian universities (374 in the US, 33 in Canada), part of the [list of 1,421 Bangladeshi-origin professors](../README.md). Most represented: The University of Texas at Arlington (8), University of North Carolina at Charlotte (8), The University of Texas at El Paso (7).
 
 Each name links to the person's official profile page where one is known. [All departments](README.md) · [Download the full CSV](../data/faculty.csv) · [Request a correction or removal](../CORRECTIONS.md)
 
@@ -31,7 +31,7 @@ Each name links to the person's official profile page where one is known. [All d
 - [Hal Marcus College of Science and Engineering](#hal-marcus-college-of-science-and-engineering) (3)
 - [Mechanical and Civil Engineering](#mechanical-and-civil-engineering) (3)
 - [Science and Engineering](#science-and-engineering) (3)
-- [Other departments](#other-departments) (167)
+- [Other departments](#other-departments) (168)
 
 ## Electrical and Computer Engineering
 
@@ -429,6 +429,7 @@ Each name links to the person's official profile page where one is known. [All d
 | [Hassan Mahfuz](https://www.fau.edu/engineering/about/directory/mahfuz/) | Florida Atlantic University | Ocean and Mechanical Engineering (OME) | Professor | Bangladesh University of Engineering and Technology |
 | [Monzure-Khoda Kazi](http://kazi0001.com/) | Florida Institute of Technology | Department of Chemistry and Chemical Engineering | Assistant Professor | Bangladesh University of Engineering and Technology |
 | [Toufiq Reza](https://www.fit.edu/faculty-profiles/r/reza-toufiq/) | Florida Institute of Technology | Department of Chemistry and Chemical Engineering | Professor | Bangladesh University of Engineering and Technology |
+| [Fariba Siddiq](https://cosspp.fsu.edu/durp/faculty/fariba-siddiq/) | Florida State University | Department of Urban & Regional Planning | Assistant Professor | Bangladesh University of Engineering and Technology |
 | [Hafiz Ahmad](https://eng.famu.fsu.edu/cee/people/ahmad) | Florida State University | CEE - Civil & Environmental Engineering | Teaching Professor | Bangladesh University of Engineering and Technology |
 | [Omar Faruque](https://eng.famu.fsu.edu/ece/people/faruque) | Florida State University | ECE - Electrical & Computer Engineering | Associate Professor, Department Graduate Director (ECE) | Chittagong University of Engineering and Technology |
 | [Ferdous Alam](https://www.me.gatech.edu/user/1170) | Georgia Institute of Technology-Main Campus | George W. Woodruff School of Mechanical Engineering | Assistant Professor | Bangladesh University of Engineering and Technology |
