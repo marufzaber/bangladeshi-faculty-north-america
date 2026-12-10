@@ -1,6 +1,6 @@
 # Bangladeshi-Origin Natural Sciences (Physics, Chemistry, Biology, Mathematics, ...) Professors in the US and Canada
 
-**176 faculty of Bangladeshi origin** in natural sciences at US and Canadian universities (166 in the US, 10 in Canada), part of the [list of 1,421 Bangladeshi-origin professors](../README.md). Most represented: Kennesaw State University (4), Tennessee State University (4), Texas Tech University (4).
+**177 faculty of Bangladeshi origin** in natural sciences at US and Canadian universities (167 in the US, 10 in Canada), part of the [list of 1,426 Bangladeshi-origin professors](../README.md). Most represented: Kennesaw State University (4), Tennessee State University (4), Texas Tech University (4).
 
 Each name links to the person's official profile page where one is known. [All departments](README.md) · [Download the full CSV](../data/faculty.csv) · [Request a correction or removal](../CORRECTIONS.md)
 
@@ -20,7 +20,7 @@ Each name links to the person's official profile page where one is known. [All d
 - [AGRICULTURE, FISHERIES and HUMAN SCIENCES](#agriculture-fisheries-and-human-sciences) (3)
 - [Geosciences](#geosciences) (3)
 - [Plant Sciences](#plant-sciences) (3)
-- [Other departments](#other-departments) (96)
+- [Other departments](#other-departments) (97)
 
 ## Chemistry
 
@@ -203,6 +203,7 @@ Each name links to the person's official profile page where one is known. [All d
 | [Abu Shufian Ishtiaq Ahmed](https://www.wikidata.org/wiki/Q91113963) | Loma Linda University | Center for Perinatal Biology | Assistant Professor | Bangladesh Agricultural University |
 | [Joynal Abedin](https://orcid.org/0000-0001-6203-0959) | Louisiana State University and Agricultural & Mechanical College | Environmental Sciences | Assistant Professor | University of Dhaka |
 | [Fokhrul Hossain](https://www.medschool.lsuhsc.edu/mgi/faculty/hossain.aspx) | Louisiana State University Health Sciences Center-New Orleans | Microbiology, Genetics & Immunology | Assistant Professor-Research | University of Dhaka |
+| [Asif Ishtiaque](https://geosciences.missouristate.edu/profile.asp?p=AsifIshtiaque) | Missouri State University-Springfield | School of Earth, Environment and Sustainability | Assistant Professor | University of Dhaka |
 | [Muhammad Sharif Uddin](https://www.morgan.edu/teacher-education-and-professional-development/faculty-staff/muhammad-sharif-uddin) | Morgan State University | Teacher Education and Professional Development | Director of Master of Arts in Teaching Program and Associate Professor | National University, Bangladesh |
 | [Mohammad Abdullah Al Bari](https://pes.nmsu.edu/faculty-staff/genetics/mohammad-bari.html) | New Mexico State University-Main Campus | Plant and Environmental Sciences | Assistant Professor | Bangladesh Agricultural University |
 | [Shah Mohammad Bahauddin](https://astro.nmsu.edu/directory/shah-bahauddin.html) | New Mexico State University-Main Campus | Department of Astronomy | Assistant Professor | University of Dhaka |

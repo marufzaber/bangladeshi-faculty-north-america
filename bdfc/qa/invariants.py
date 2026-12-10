@@ -247,7 +247,9 @@ def _ownership(r: dict, text: str, spans: list[tuple[int, int]], url: str) -> It
     toks = set(name_tokens(r.get("name")))
     if not toks:
         return
-    if not any(re.search(rf"\b{re.escape(t)}\b", fold(text)) for t in toks):
+    # the name as words, or run together as in the profile's own e-mail/handle ("AsifIshtiaque@MissouriState.edu")
+    if not any(re.search(rf"\b{re.escape(t)}\b", fold(text)) for t in toks) \
+            and not (len(toks) >= 2 and re.search("".join(map(re.escape, name_tokens(r.get("name")))), fold(text).replace(" ", ""))):
         yield V("F3_name_not_on_page", ERROR, _who(r), url)
         return
     blocks = roster_headings(text)

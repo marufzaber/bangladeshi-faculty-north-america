@@ -1,6 +1,6 @@
 # Bangladeshi-Origin Business, Economics and Finance Professors in the US and Canada
 
-**124 faculty of Bangladeshi origin** in business, economics and finance at US and Canadian universities (102 in the US, 22 in Canada), part of the [list of 1,421 Bangladeshi-origin professors](../README.md). Most represented: Cape Breton University (4), Alabama A & M University (4), Morgan State University (4).
+**125 faculty of Bangladeshi origin** in business, economics and finance at US and Canadian universities (103 in the US, 22 in Canada), part of the [list of 1,426 Bangladeshi-origin professors](../README.md). Most represented: Cape Breton University (4), Alabama A & M University (4), Morgan State University (4).
 
 Each name links to the person's official profile page where one is known. [All departments](README.md) · [Download the full CSV](../data/faculty.csv) · [Request a correction or removal](../CORRECTIONS.md)
 
@@ -15,7 +15,7 @@ Each name links to the person's official profile page where one is known. [All d
 - [Dhillon School of Business](#dhillon-school-of-business) (3)
 - [Finance and Economics](#finance-and-economics) (3)
 - [Marketing](#marketing) (3)
-- [Other departments](#other-departments) (80)
+- [Other departments](#other-departments) (81)
 
 ## Accounting and Finance
 
@@ -129,6 +129,7 @@ Each name links to the person's official profile page where one is known. [All d
 | [Mohammad Ekramul Kabir](https://www.ucanwest.ca/directory/dr-ekram-kabir) | Concordia University | Faculty of Management and Business | Assistant Professor - Continuing Track | University of Dhaka |
 | [Mohammad Tafiqur Rahman](https://dsu.edu/directory/rahman-tafiqur.html) | Dakota State University | College Business Information Systems | Assistant Professor | North South University |
 | [Shamsud D. Chowdhury](https://www.dal.ca/faculty/management/faculty-staff/our-faculty/shamsud-chowdhury.html) | Dalhousie University | Faculty of Management (Rowe School of Business) | Professor | Dhaka |
+| [Sam Islam](https://www.elon.edu/u/directory/profile/sislam/) | Elon University | Martha & Spencer Love School of Business | Assistant Professor of Accounting | University of Dhaka |
 | [Farhana Islam](https://www.farmingdale.edu/faculty/?fid=93235) | Farmingdale State College | Business Management | Lecturer (10 Month) | Independent University, Bangladesh |
 | [Md Imranul Islam](https://orcid.org/0000-0003-2042-7362) | Fashion Institute of Technology | Textile Development and Marketing | Associate Professor | University of Dhaka Faculty of Business Studies |
 | [Mazhar Islam](https://www.famu.edu/info/faculty-staff/profiles/sbi/mazhar-islam.php) | Florida Agricultural and Mechanical University | School of Business & Industry | Professor | University of Dhaka |

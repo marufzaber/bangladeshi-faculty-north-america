@@ -1,6 +1,6 @@
 # Bangladeshi-Origin Engineering Professors in the US and Canada
 
-**407 faculty of Bangladeshi origin** in engineering at US and Canadian universities (374 in the US, 33 in Canada), part of the [list of 1,421 Bangladeshi-origin professors](../README.md). Most represented: The University of Texas at Arlington (8), University of North Carolina at Charlotte (8), The University of Texas at El Paso (7).
+**408 faculty of Bangladeshi origin** in engineering at US and Canadian universities (375 in the US, 33 in Canada), part of the [list of 1,426 Bangladeshi-origin professors](../README.md). Most represented: The University of Texas at Arlington (8), University of North Carolina at Charlotte (8), The University of Texas at El Paso (7).
 
 Each name links to the person's official profile page where one is known. [All departments](README.md) · [Download the full CSV](../data/faculty.csv) · [Request a correction or removal](../CORRECTIONS.md)
 
@@ -31,7 +31,7 @@ Each name links to the person's official profile page where one is known. [All d
 - [Hal Marcus College of Science and Engineering](#hal-marcus-college-of-science-and-engineering) (3)
 - [Mechanical and Civil Engineering](#mechanical-and-civil-engineering) (3)
 - [Science and Engineering](#science-and-engineering) (3)
-- [Other departments](#other-departments) (168)
+- [Other departments](#other-departments) (169)
 
 ## Electrical and Computer Engineering
 
@@ -320,7 +320,7 @@ Each name links to the person's official profile page where one is known. [All d
 | Name | University | Department | Title | Bangladeshi undergraduate |
 |---|---|---|---|---|
 | [Kazi Tahsin Mahmood](http://kshifat97.github.io) | Bowling Green State University-Main Campus | Mechanical and Manufacturing Engineering | Assistant Teaching Professor | Bangladesh University of Engineering and Technology |
-| [Muhammad Pervej Jahan](https://miamioh.edu/profiles/cec/muhammad-jahan.html) | Miami University-Oxford | Mechanical and Manufacturing Engineering | Associate Professor | Bangladesh University of Engineering and Technology |
+| [Muhammad Jahan](https://miamioh.edu/profiles/cec/muhammad-jahan.html) | Miami University-Oxford | Mechanical and Manufacturing Engineering | Associate Professor | Bangladesh University of Engineering and Technology |
 | [Sk Khairul Hasan](https://miamioh.edu/profiles/cec/sk-khairul-hasan.html) | Miami University-Oxford | Mechanical and Manufacturing Engineering | Assistant Professor | Khulna University of Engineering and Technology |
 | [Md Mashum Billal](https://engineering.ontariotechu.ca/people/mme/dr-md-mashum-billal.php) | Ontario Tech University | Department of Mechanical and Manufacturing Engineering | Assistant Professor | Rajshahi University of Engineering and Technology |
 
@@ -450,6 +450,7 @@ Each name links to the person's official profile page where one is known. [All d
 | [Salim Ahmed](https://www.mun.ca/engineering/about/our-people/salim-ahmed/) | Memorial University of Newfoundland and Labrador | Faculty of Engineering and Applied Science | Assistant Professor | Bangladesh University of Engineering and Technology |
 | [Syed Imtiaz](https://www.mun.ca/engineering/about/our-people/syed-imtiaz/) | Memorial University of Newfoundland and Labrador | Process Engineering | Professor |  |
 | [Alim Dewan](https://miamioh.edu/profiles/cec/alim-dewan.html) | Miami University-Oxford | Chemical, Paper, and Biomedical Engineering | Associate Teaching Professor | Bangladesh University of Engineering and Technology |
+| [Labib Hossain](https://miamioh.edu/profiles/cca/labib-hossain.html) | Miami University-Oxford | Architecture and Interior Design | Assistant Professor | Bangladesh University of Engineering and Technology |
 | [Mohammad Mohiuddin](https://www.canr.msu.edu/people/mohammad-mohiuddin-phd) | Michigan State University | School of Packaging | Assistant Professor | Bangladesh University of Engineering and Technology |
 | [Shaheen Ahmed](https://cset.mnsu.edu/departments/automotive-and-manufacturing-engineering/faculty-and-staff/shaheen-ahmed/) | Minnesota State University-Mankato | Department of Automotive and Manufacturing Engineering | Auto and Manufacturing Engineering Tech \| Professor | Bangladesh University of Engineering and Technology |
 | [Nazimuddin M. Wasiuddin](https://www.cee.msstate.edu/people/faculty/nazimuddin-wasiuddin/) | Mississippi State University | Richard A. Rula School of Civil & Environmental Engineering | Professor and Materials & Construction Industries (MCI) Endowed Professorship | Bangladesh University of Engineering and Technology |

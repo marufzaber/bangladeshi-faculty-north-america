@@ -1,6 +1,6 @@
 # Bangladeshi-Origin Medicine and Health Sciences Professors in the US and Canada
 
-**193 faculty of Bangladeshi origin** in medicine and health sciences at US and Canadian universities (180 in the US, 13 in Canada), part of the [list of 1,421 Bangladeshi-origin professors](../README.md). Most represented: Brown University (6), University of Arizona (5), University of Pittsburgh-Pittsburgh Campus (4).
+**193 faculty of Bangladeshi origin** in medicine and health sciences at US and Canadian universities (180 in the US, 13 in Canada), part of the [list of 1,426 Bangladeshi-origin professors](../README.md). Most represented: Brown University (6), University of Arizona (5), University of Pittsburgh-Pittsburgh Campus (4).
 
 Each name links to the person's official profile page where one is known. [All departments](README.md) · [Download the full CSV](../data/faculty.csv) · [Request a correction or removal](../CORRECTIONS.md)
 
@@ -213,7 +213,7 @@ Each name links to the person's official profile page where one is known. [All d
 | [Shofiqul Islam](https://healthsci.mcmaster.ca/brighter-world-template-demo/content-types/bio/islam-shofiqul) | McMaster University | Health Research Methods, Evidence & Impact | Assistant Professor |  |
 | [Waliul Islam Khan](https://experts.mcmaster.ca/people/khanwal) | McMaster University | Pathology & Molecular Medicine | Professor | Dhaka Medical College |
 | [Azizul Haque](https://researchers.hcc.musc.edu/ProfilePage?id=haque) | Medical University of South Carolina | Pharmacology & Immunology | Associate Professor | University of Dhaka |
-| [Fauzia Erfan Ahmed](https://miamioh.edu/profiles/cas/fauzia-ahmed.html) | Miami University-Oxford | Sociology and Gerontology | Associate Professor | Harvard University |
+| [Fauzia Ahmed](https://miamioh.edu/profiles/cas/fauzia-ahmed.html) | Miami University-Oxford | Sociology and Gerontology | Associate Professor | Harvard University |
 | [Md Ezazul Haque](https://www.thenicc.edu/directory/Ezaz-Haque.php) | Nebraska Indian Community College | Math & Science | Assistant Professor/Public Health Faculty | University of Development Alternative |
 | [Humayun K. Islam](https://www.nymc.edu/som/faculty/islam-humayun-k.php) | New York Medical College | Pathology, Microbiology and Immunology | Professor | Dhaka Medical College |
 | [Muhammad S. Choudhury](https://www.nymc.edu/som/faculty/choudhury-muhammad-s.php) | New York Medical College | Urology | Professor, Urology | Sylhet MAG Osmani Medical College |

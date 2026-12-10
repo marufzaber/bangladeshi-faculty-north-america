@@ -1,6 +1,6 @@
 # Bangladeshi-Origin Social Sciences Professors in the US and Canada
 
-**95 faculty of Bangladeshi origin** in social sciences at US and Canadian universities (85 in the US, 10 in Canada), part of the [list of 1,421 Bangladeshi-origin professors](../README.md). Most represented: Texas A & M International University (3), University of New Mexico-Main Campus (3), The University of British Columbia (2).
+**96 faculty of Bangladeshi origin** in social sciences at US and Canadian universities (86 in the US, 10 in Canada), part of the [list of 1,426 Bangladeshi-origin professors](../README.md). Most represented: Texas A & M International University (3), University of New Mexico-Main Campus (3), The University of British Columbia (2).
 
 Each name links to the person's official profile page where one is known. [All departments](README.md) · [Download the full CSV](../data/faculty.csv) · [Request a correction or removal](../CORRECTIONS.md)
 
@@ -13,7 +13,7 @@ Each name links to the person's official profile page where one is known. [All d
 - [Humanities and Social Sciences](#humanities-and-social-sciences) (3)
 - [Social Sciences](#social-sciences) (3)
 - [Social Work](#social-work) (3)
-- [Other departments](#other-departments) (49)
+- [Other departments](#other-departments) (50)
 
 ## Economics
 
@@ -120,6 +120,7 @@ Each name links to the person's official profile page where one is known. [All d
 | [David Batchelder](https://www.plymouth.edu/person/david-batchelder) | Plymouth State University | Criminal Justice | Assistant Professor of Practice, Criminal Justice | University of Dhaka |
 | [Mufti Ahmed](https://www.rsu.edu/staff/mufti-ahmed/) | Rogers State University | Psychology & Sociology | Assistant Professor | Shahjalal University of Science and Technology |
 | [Mahbubur Meenar](https://earth.rowan.edu/_docs/geography/cv_meenar_2026.pdf) | Rowan University | Geography, Planning, and Sustainability | Professor | Bangladesh University of Engineering and Technology |
+| [Mir Angkur](https://www.suu.edu/business/directory.html) | Southern Utah University | Business | Assistant Professor, Economics |  |
 | [Asif Dowla](https://inside.smcm.edu/directory/asif-dowla) | St. Mary's College of Maryland | Economics & Business Administration and Management | Professor of Economics and Landers Endowed Chair in the Liberal Arts | University of Chittagong |
 | [Syeda T. Hadi](https://academic.catalog.stockton.edu/colleges/sobl) | Stockton University | School of Social and Behavioral Sciences | Assistant Professor of Criminal Justice | Independent University, Bangladesh |
 | [Farhana Sultana](https://www.farhanasultana.com/) | Syracuse University | Geography and the Environment | Professor | Princeton University |

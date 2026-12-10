@@ -1,6 +1,6 @@
 # Bangladeshi-Origin Computer Science Professors in the US and Canada
 
-**326 faculty of Bangladeshi origin** in computer science at US and Canadian universities (301 in the US, 25 in Canada), part of the [list of 1,421 Bangladeshi-origin professors](../README.md). Most represented: Pennsylvania State University-Main Campus (8), University of South Florida (7), Kennesaw State University (6).
+**327 faculty of Bangladeshi origin** in computer science at US and Canadian universities (302 in the US, 25 in Canada), part of the [list of 1,426 Bangladeshi-origin professors](../README.md). Most represented: Pennsylvania State University-Main Campus (8), University of South Florida (7), Kennesaw State University (6).
 
 Each name links to the person's official profile page where one is known. [All departments](README.md) · [Download the full CSV](../data/faculty.csv) · [Request a correction or removal](../CORRECTIONS.md)
 
@@ -22,7 +22,7 @@ Each name links to the person's official profile page where one is known. [All d
 - [Computer Science and Software Engineering](#computer-science-and-software-engineering) (3)
 - [Cybersecurity](#cybersecurity) (3)
 - [Information Technology](#information-technology) (3)
-- [Other departments](#other-departments) (113)
+- [Other departments](#other-departments) (114)
 
 ## Computer Science
 
@@ -374,8 +374,9 @@ Each name links to the person's official profile page where one is known. [All d
 | [Proyash Podder](https://www.muhlenberg.edu/directory/proyash-podder/) | Muhlenberg College | Mathematics, Computer Science & Statistics | Assistant Professor, Computer Science | Bangladesh University of Engineering and Technology |
 | [Mohammad Reza Ali](https://www.navajotech.edu/academics/bachelor-of-applied-science/information-technology/) | Navajo Technical University | School of Engineering, Math & Technology | Assistant Professor of Information Technology | Chittagong University of Engineering and Technology |
 | [Khondker Fariha Hossain](https://farihahossain.github.io/) | Northern Arizona University | School of Informatics, Computing & Cyber Systems | Assistant Professor | BRAC University |
-| [Abir Mohammad Hadi](https://orcid.org/0000-0002-1483-0297) | Northern Kentucky University | School of Computing and Analytics | Assistant Professor of CS&SE | American International University-Bangladesh |
-| [Mohammad Nazmus Sadat](https://orcid.org/0000-0002-4482-8462) | Northern Kentucky University | School of Computing and Analytics | Assistant Professor | Khulna University of Engineering and Technology |
+| [Abir Mohammad Hadi](https://www.nku.edu/our-people/profiles/informatics/sca/abir-hadi.html) | Northern Kentucky University | School of Computing and Analytics | Assistant Professor, Computer Science & Software Engineering | American International University-Bangladesh |
+| [Mohammad Nazmus Sadat](https://www.nku.edu/our-people/profiles/informatics/sca/nazmus-sadat-ph-d.html) | Northern Kentucky University | School of Computing and Analytics | Assistant Professor, Cybersecurity & Information Technology | Khulna University of Engineering and Technology |
+| [Rasib Hassan Khan](https://www.nku.edu/our-people/profiles/informatics/sca/rasib-khan-ph.d.html) | Northern Kentucky University |  | Associate Professor and Program Head, Computer Science & Software Engineering | Islamic University of Technology |
 | [Maimuna Begum Kali](https://steamfactory.osu.edu/people/kali.5) | Ohio State University-Main Campus | STEAM Factory | Lecturer | Bangladesh University of Engineering and Technology |
 | [Rifat Sabbir Mansur](https://sites.google.com/site/rifatsabbirmansur/) | Pennsylvania State University-Main Campus | Information Science and Technology | Assistant Teaching Professor | Bangladesh University of Engineering and Technology |
 | [Syed Masum Billah](https://orcid.org/0000-0001-5063-3808) | Pennsylvania State University-Main Campus | College of Information Science and Technology | Assistant Professor | Bangladesh University of Engineering and Technology |
@@ -425,8 +426,8 @@ Each name links to the person's official profile page where one is known. [All d
 | [Anna Fariha](http://afariha.github.io) | University of Utah | Kahlert School of Computing | Assistant Professor | University of Dhaka |
 | [Anwar Hasan](https://uwaterloo.ca/electrical-computer-engineering/contacts/anwar-hasan) | University of Waterloo | Electrical and Computer Engineering | Professor and SVC Ripple Labs Chair | Bangladesh University of Engineering and Technology |
 | [Hossain Shahriar](https://uwf.edu/hmcse/departments/cybersecurity-information-technology/faculty/dr-hossain-shahriar.html) | University of West Florida | Hal Marcus College of Science and Engineering | Professor and Associate Director \| Cybersecurity and Information Technology; Center for Cybersecurity and AI | Bangladesh University of Engineering and Technology |
-| [Md. Shirajum Munir](https://orcid.org/0000-0002-7255-1085) | University of West Georgia | School of Computing, Analytics, and Modeling | Assistant Professor | Khulna University |
-| [Mostafizur Rahman](https://www.westga.edu/profile.php?emp_id=93857) | University of West Georgia | School of Computing, Analytics, and Modeling | Assistant Professor | Bangladesh University of Engineering and Technology |
+| [Md Shirajum Munir](https://www.westga.edu/profile.php?emp_id=94547) | University of West Georgia | School of Computing, Analytics, and Modeling | Assistant Professor of Computer Science | Khulna University |
+| [Mostafizur Rahman](https://www.westga.edu/profile.php?emp_id=93857) | University of West Georgia | School of Computing, Analytics, and Modeling | Assistant Professor of Computer Science and Graduate Program Coordinator | Bangladesh University of Engineering and Technology |
 | [Amitava Karmaker](https://www.uwstout.edu/directory/karmakera) | University of Wisconsin-Stout | Mathematics, Statistics & Computer Science Department | Professor | Bangladesh University of Engineering and Technology |
 | [Tanmoy Sen](https://www.uwstout.edu/directory/sent) | University of Wisconsin-Stout | Mathematics, Statistics and Computer Science Department | Assistant Professor of Computer Science | Bangladesh University of Engineering and Technology |
 | [Arup Dey](http://catalog.valdosta.edu/faculty/) | Valdosta State University | Computer Science and Engineering Studies | Assistant Professor of Computer Science and Engineering Studies B | Shahjalal University of Science and Technology |
