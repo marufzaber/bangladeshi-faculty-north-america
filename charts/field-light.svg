@@ -1,30 +1,30 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="760" height="336" viewBox="0 0 760 336" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" role="img" aria-label="Field">
 <rect width="760" height="336" rx="8" fill="#fcfcfb"/>
 <text x="24" y="34" font-size="17" font-weight="600" fill="#0b0b0b">Field</text>
-<text x="24" y="54" font-size="12.5" fill="#52514e">1,426 Bangladeshi-origin faculty in the US and Canada</text>
+<text x="24" y="54" font-size="12.5" fill="#52514e">1,434 Bangladeshi-origin faculty in the US and Canada</text>
 <line x1="366" y1="72" x2="366" y2="312" stroke="#d6d5d0" stroke-width="1"/>
-<path d="M366,78 h320.0 a4,4 0 0 1 4,4 v10 a4,4 0 0 1 -4,4 h-320.0 z" fill="#2a78d6"><title>Engineering: 408</title></path>
+<path d="M366,78 h320.0 a4,4 0 0 1 4,4 v10 a4,4 0 0 1 -4,4 h-320.0 z" fill="#2a78d6"><title>Engineering: 410</title></path>
 <text x="356" y="91.5" font-size="13" text-anchor="end" fill="#0b0b0b">Engineering</text>
-<text x="698.0" y="91.5" font-size="13" fill="#52514e">408</text>
-<path d="M366,108 h255.7 a4,4 0 0 1 4,4 v10 a4,4 0 0 1 -4,4 h-255.7 z" fill="#2a78d6"><title>Computer Science: 327</title></path>
+<text x="698.0" y="91.5" font-size="13" fill="#52514e">410</text>
+<path d="M366,108 h256.8 a4,4 0 0 1 4,4 v10 a4,4 0 0 1 -4,4 h-256.8 z" fill="#2a78d6"><title>Computer Science: 330</title></path>
 <text x="356" y="121.5" font-size="13" text-anchor="end" fill="#0b0b0b">Computer Science</text>
-<text x="633.7" y="121.5" font-size="13" fill="#52514e">327</text>
-<path d="M366,138 h149.3 a4,4 0 0 1 4,4 v10 a4,4 0 0 1 -4,4 h-149.3 z" fill="#2a78d6"><title>Medicine &amp; Health: 193</title></path>
+<text x="634.8" y="121.5" font-size="13" fill="#52514e">330</text>
+<path d="M366,138 h149.3 a4,4 0 0 1 4,4 v10 a4,4 0 0 1 -4,4 h-149.3 z" fill="#2a78d6"><title>Medicine &amp; Health: 194</title></path>
 <text x="356" y="151.5" font-size="13" text-anchor="end" fill="#0b0b0b">Medicine &amp; Health</text>
-<text x="527.3" y="151.5" font-size="13" fill="#52514e">193</text>
-<path d="M366,168 h136.6 a4,4 0 0 1 4,4 v10 a4,4 0 0 1 -4,4 h-136.6 z" fill="#2a78d6"><title>Natural Sciences: 177</title></path>
+<text x="527.3" y="151.5" font-size="13" fill="#52514e">194</text>
+<path d="M366,168 h136.7 a4,4 0 0 1 4,4 v10 a4,4 0 0 1 -4,4 h-136.7 z" fill="#2a78d6"><title>Natural Sciences: 178</title></path>
 <text x="356" y="181.5" font-size="13" text-anchor="end" fill="#0b0b0b">Natural Sciences</text>
-<text x="514.6" y="181.5" font-size="13" fill="#52514e">177</text>
-<path d="M366,198 h95.3 a4,4 0 0 1 4,4 v10 a4,4 0 0 1 -4,4 h-95.3 z" fill="#2a78d6"><title>Business: 125</title></path>
+<text x="514.7" y="181.5" font-size="13" fill="#52514e">178</text>
+<path d="M366,198 h95.6 a4,4 0 0 1 4,4 v10 a4,4 0 0 1 -4,4 h-95.6 z" fill="#2a78d6"><title>Business: 126</title></path>
 <text x="356" y="211.5" font-size="13" text-anchor="end" fill="#0b0b0b">Business</text>
-<text x="473.3" y="211.5" font-size="13" fill="#52514e">125</text>
-<path d="M366,228 h72.2 a4,4 0 0 1 4,4 v10 a4,4 0 0 1 -4,4 h-72.2 z" fill="#2a78d6"><title>Social Sciences: 96</title></path>
+<text x="473.6" y="211.5" font-size="13" fill="#52514e">126</text>
+<path d="M366,228 h72.7 a4,4 0 0 1 4,4 v10 a4,4 0 0 1 -4,4 h-72.7 z" fill="#2a78d6"><title>Social Sciences: 97</title></path>
 <text x="356" y="241.5" font-size="13" text-anchor="end" fill="#0b0b0b">Social Sciences</text>
-<text x="450.2" y="241.5" font-size="13" fill="#52514e">96</text>
-<path d="M366,258 h17.4 a4,4 0 0 1 4,4 v10 a4,4 0 0 1 -4,4 h-17.4 z" fill="#2a78d6"><title>Humanities: 27</title></path>
+<text x="450.7" y="241.5" font-size="13" fill="#52514e">97</text>
+<path d="M366,258 h17.3 a4,4 0 0 1 4,4 v10 a4,4 0 0 1 -4,4 h-17.3 z" fill="#2a78d6"><title>Humanities: 27</title></path>
 <text x="356" y="271.5" font-size="13" text-anchor="end" fill="#0b0b0b">Humanities</text>
-<text x="395.4" y="271.5" font-size="13" fill="#52514e">27</text>
-<path d="M366,288 h54.0 a4,4 0 0 1 4,4 v10 a4,4 0 0 1 -4,4 h-54.0 z" fill="#2a78d6"><title>Other (incl. education, law): 73</title></path>
+<text x="395.3" y="271.5" font-size="13" fill="#52514e">27</text>
+<path d="M366,288 h52.9 a4,4 0 0 1 4,4 v10 a4,4 0 0 1 -4,4 h-52.9 z" fill="#2a78d6"><title>Other (incl. education, law): 72</title></path>
 <text x="356" y="301.5" font-size="13" text-anchor="end" fill="#0b0b0b">Other (incl. education, law)</text>
-<text x="432.0" y="301.5" font-size="13" fill="#52514e">73</text>
+<text x="430.9" y="301.5" font-size="13" fill="#52514e">72</text>
 </svg>

@@ -1,6 +1,6 @@
 # Bangladeshi-Origin Natural Sciences (Physics, Chemistry, Biology, Mathematics, ...) Professors in the US and Canada
 
-**177 faculty of Bangladeshi origin** in natural sciences at US and Canadian universities (167 in the US, 10 in Canada), part of the [list of 1,426 Bangladeshi-origin professors](../README.md). Most represented: Kennesaw State University (4), Tennessee State University (4), Texas Tech University (4).
+**178 faculty of Bangladeshi origin** in natural sciences at US and Canadian universities (168 in the US, 10 in Canada), part of the [list of 1,434 Bangladeshi-origin professors](../README.md). Most represented: Kennesaw State University (4), Tennessee State University (4), Texas Tech University (4).
 
 Each name links to the person's official profile page where one is known. [All departments](README.md) · [Download the full CSV](../data/faculty.csv) · [Request a correction or removal](../CORRECTIONS.md)
 
@@ -13,14 +13,15 @@ Each name links to the person's official profile page where one is known. [All d
 - [Chemistry and Biochemistry](#chemistry-and-biochemistry) (6)
 - [Natural Sciences](#natural-sciences) (6)
 - [Mathematics and Statistics](#mathematics-and-statistics) (5)
-- [Biochemistry and Molecular Biology](#biochemistry-and-molecular-biology) (4)
 - [Mathematical Sciences](#mathematical-sciences) (4)
 - [Agricultural Sciences](#agricultural-sciences) (3)
 - [Agriculture](#agriculture) (3)
 - [AGRICULTURE, FISHERIES and HUMAN SCIENCES](#agriculture-fisheries-and-human-sciences) (3)
+- [Biochemistry and Molecular Biology](#biochemistry-and-molecular-biology) (3)
+- [Biological Sciences](#biological-sciences) (3)
 - [Geosciences](#geosciences) (3)
 - [Plant Sciences](#plant-sciences) (3)
-- [Other departments](#other-departments) (97)
+- [Other departments](#other-departments) (96)
 
 ## Chemistry
 
@@ -42,7 +43,7 @@ Each name links to the person's official profile page where one is known. [All d
 
 | Name | University | Department | Title | Bangladeshi undergraduate |
 |---|---|---|---|---|
-| [Sankar Sikder](https://orcid.org/0000-0001-9737-2940) | Augusta University | Mathematics | Assistant Professor | University of Dhaka |
+| [Sankar Sikder](https://www.augusta.edu/faculty/directory/view.php?id=SSIKDER) | Augusta University | Mathematics | Assistant Professor | University of Dhaka |
 | [Jenita Jahangir](https://www.apsu.edu/academic-affairs/faculty/faculty_directory/current_full_time_faculty/index.php) | Austin Peay State University | Mathematics | Assistant Professor of Mathematics |  |
 | [Neerob Basak](https://orcid.org/0009-0004-6177-5798) | East Carolina University | Mathematics | Teaching Assistant Professor |  |
 | [Farzana Hussain](https://htu.edu/staff/dr-farzanahussain/) | Huston-Tillotson University | Mathematics | Professor and Chair | Shahjalal University of Science and Technology |
@@ -114,15 +115,6 @@ Each name links to the person's official profile page where one is known. [All d
 | [Md Mahadi Hasan](https://www.murraystate.edu/about/administration/Provost/UniversityFaculty.aspx) | Murray State University | Mathematics and Statistics | Assistant ProfessorMathematics and Statistics | University of Dhaka |
 | [Mian Arif Shams Adnan](https://orcid.org/0000-0001-6522-2307) | University at Albany | Mathematics and Statistics | V. Assistant Professor | Jahangirnagar University |
 
-## Biochemistry and Molecular Biology
-
-| Name | University | Department | Title | Bangladeshi undergraduate |
-|---|---|---|---|---|
-| [Ali S. Arbab](https://orcid.org/0000-0003-2902-3671) | Augusta University | Biochemistry & Molecular Biology | Professor | Bangladesh Medical University |
-| [Md. Motiar Rahman](https://science.psu.edu/bmb/people/mkr6279) | Pennsylvania State University-Main Campus | Department of Biochemistry and Molecular Biology | Assistant Research Professor - Babitzke Lab | University of Rajshahi |
-| [Mohammad A. Rahman](https://medicine.uams.edu/biochemistry/faculty/primary/mohammad-a-rahman-ph-d/) | University of Arkansas for Medical Sciences | Biochemistry and Molecular Biology | Assistant Professor | University of Dhaka |
-| [Sayem Miah](https://medicine.uams.edu/biochemistry/faculty/primary/sayem-miah/) | University of Arkansas for Medical Sciences | Biochemistry and Molecular Biology | Assistant Professor | University of Rajshahi |
-
 ## Mathematical Sciences
 
 | Name | University | Department | Title | Bangladeshi undergraduate |
@@ -156,6 +148,22 @@ Each name links to the person's official profile page where one is known. [All d
 | [Shahidul Islam](https://foodscientists.org/shgahidul-islam-agricultural-and-biological-sciences-best-researcher-award-1046/) | University of Arkansas at Pine Bluff | SCHOOL OF AGRICULTURE, FISHERIES & HUMAN SCIENCES | Professor / Director, Regulatory Science Center | Bangladesh Agricultural University |
 | [Uttam Deb](https://orcid.org/0000-0003-2978-9992) | University of Arkansas at Pine Bluff | SCHOOL OF AGRICULTURE, FISHERIES & HUMAN SCIENCES | Associate Professor - Aquaculture and Fisheries Economics | Bangladesh Agricultural University |
 
+## Biochemistry and Molecular Biology
+
+| Name | University | Department | Title | Bangladeshi undergraduate |
+|---|---|---|---|---|
+| [Md. Motiar Rahman](https://science.psu.edu/bmb/people/mkr6279) | Pennsylvania State University-Main Campus | Department of Biochemistry and Molecular Biology | Assistant Research Professor - Babitzke Lab | University of Rajshahi |
+| [Mohammad A. Rahman](https://medicine.uams.edu/biochemistry/faculty/primary/mohammad-a-rahman-ph-d/) | University of Arkansas for Medical Sciences | Biochemistry and Molecular Biology | Assistant Professor | University of Dhaka |
+| [Sayem Miah](https://medicine.uams.edu/biochemistry/faculty/primary/sayem-miah/) | University of Arkansas for Medical Sciences | Biochemistry and Molecular Biology | Assistant Professor | University of Rajshahi |
+
+## Biological Sciences
+
+| Name | University | Department | Title | Bangladeshi undergraduate |
+|---|---|---|---|---|
+| [Mohammad Atikur Rahman](https://orcid.org/0000-0002-6065-3738) | Alabama State University | Department of Biological Sciences | Assistant Professor of Biology | Bangladesh Agricultural University |
+| [Nilanjana Chatterjee](https://www.augusta.edu/faculty/directory/view.php?id=NCHATTERJEE) | Augusta University | Biological Sciences | Assistant Professor | University of Dhaka |
+| [Ahmed Mustafa](https://users.pfw.edu/mustafaa) | Purdue University Fort Wayne | Department of Biological Sciences | Professor | University of Dhaka |
+
 ## Geosciences
 
 | Name | University | Department | Title | Bangladeshi undergraduate |
@@ -177,7 +185,6 @@ Each name links to the person's official profile page where one is known. [All d
 | Name | University | Department | Title | Bangladeshi undergraduate |
 |---|---|---|---|---|
 | [Shaik M. Hossain](https://www.aamu.edu/academics/colleges/agricultural-life-natural-sciences/departments/natural-resources-environmental-sciences/shaik-hossain.html) | Alabama A & M University | Natural Resources and Environmental Sciences | Assistant Professor | Khulna University |
-| [Mohammad Atikur Rahman](https://orcid.org/0000-0002-6065-3738) | Alabama State University | Department of Biological Sciences | Assistant Professor of Biology | Bangladesh Agricultural University |
 | [G M Fahad Bin Mostafa](https://orcid.org/0000-0003-0672-2955) | Arizona State University Campus Immersion | Statistics | Assistant Professor | University of Dhaka |
 | [Masmudur M. Rahman](https://search.asu.edu/profile/3083860) | Arizona State University Campus Immersion | Biodesign Center for Personalized Diagnostics; School of Life Sciences | Assistant Professor | University of Dhaka |
 | [Saiada Farjana](https://agriculture.auburn.edu/directory/profile.php?id=szf0021) | Auburn University | Department of Poultry Science | Assistant Research Professor | University of Dhaka |
@@ -195,7 +202,7 @@ Each name links to the person's official profile page where one is known. [All d
 | [Md Mamun Al-Amin](https://medicine.iu.edu/faculty/47460/al-amin-md-mamun) | Indiana University-Indianapolis | Medical and Molecular Genetics | Assistant Research Professor of Medical & Molecular Genetics | Jahangirnagar University |
 | [Kazi A. Rahman](https://www.jsu.edu/mcis/people/kazi-rahman.html) | Jacksonville State University | Mathematical, Computing, & Information Sciences | Associate Professor of Mathematics | University of Dhaka |
 | [Farzana Nazneen](https://orcid.org/0000-0002-8142-7342) | Johnson C Smith University | Department of Natural and Behavioral Sciences | Assistant Professor of Biology | Dhaka Medical College |
-| [Suman Kundu](https://www.kwu.edu/about/faculty-staff-directory/suman-kundu/) | Kansas Wesleyan University | Department of Physics, Computational Sciences, and Sustainability | Assistant Professor of Mathematics and Physics | Bangladesh University of Engineering and Technology |
+| [Suman Kumar Kundu](https://www.kwu.edu/about/faculty-staff-directory/suman-kundu/) | Kansas Wesleyan University | Department of Physics, Computational Sciences, and Sustainability | Assistant Professor of Mathematics and Physics | Bangladesh University of Engineering and Technology |
 | [Kamal Gosh](https://langston.edu/wp-content/uploads/2026/05/Course-Catalog-2024-2025-Revised-07-23-2025-Final-1-1.pdf) | Langston University | School of Agriculture and Applied Sciences | Assistant Professor | Bangladesh Agricultural University |
 | [Didarul Alam](https://undergraduatecatalog.lmunet.edu/personnel/didarul-alam) | Lincoln Memorial University | College of Mathematics, Sciences, and Health Professions | Assistant Professor of Physics | University of Dhaka |
 | [Safiullah Pathan](https://orcid.org/0009-0006-5922-3569) | Lincoln University (MO) | Agriculture and Environmental Science | Assistant Professor |  |
@@ -209,7 +216,6 @@ Each name links to the person's official profile page where one is known. [All d
 | [Shah Mohammad Bahauddin](https://astro.nmsu.edu/directory/shah-bahauddin.html) | New Mexico State University-Main Campus | Department of Astronomy | Assistant Professor | University of Dhaka |
 | [Md Rumi Shammin](https://www.oberlin.edu/md-rumi-shammin) | Oberlin College | Environmental Studies | David Orr Professor of Environmental Studies | Bangladesh Institute of Technology |
 | [Atikur Rahman](https://orcid.org/0000-0001-9966-762X) | Prairie View A & M University | Cooperative Agricultural Research Center | Research Associate Professor | Bangladesh Agricultural University |
-| [Ahmed Mustafa](https://users.pfw.edu/mustafaa) | Purdue University Fort Wayne | Department of Biological Sciences | Professor | University of Dhaka |
 | [Md Shamim Sarker](https://www.radford.edu/directory/profiles/mathematics-and-statistics-department/md-sarker.html) | Radford University | Mathematics/Statistics, Dept of | Associate Professor | Jahangirnagar University |
 | [Shuvomoy Das Gupta](https://ga.rice.edu/administration-faculty/faculty/) | Rice University | General Announcements | Assistant Professor of Computational Applied Mathematics and Operations Research | Bangladesh University of Engineering and Technology |
 | [Mohammad Pabel Kabir](https://orcid.org/0000-0003-2789-4836) | Savannah State University | Chemistry and Forensic Science | Assistant Professor | University of Dhaka |
@@ -248,6 +254,7 @@ Each name links to the person's official profile page where one is known. [All d
 | [Bazlur Rashid](https://www.uhcl.edu/science-engineering/faculty/rashid-bazlur.aspx) | University of Houston-Clear Lake | Biological Sciences Program | Associate Professor of Biology and Biotechnology |  |
 | [C. Emdad Haque](https://orcid.org/0000-0001-8008-2496) | University of Manitoba | Natural Resources Institute | Professor | Jahangirnagar University |
 | [Salina Parveen](https://www.umes.edu/agriculture/salina-parveen-ph-d/) | University of Maryland Eastern Shore | Department of Agriculture, Food and Resource Sciences | Professor | University of Dhaka |
+| [Muhammad Shah Jahan](https://www.memphis.edu/physics/people/profiles/m-jahan.php) | University of Memphis | Department of Physics and Materials Science | Professor | University of Rajshahi |
 | [M M Mahabubur Rahman](https://orcid.org/0009-0008-4846-0248) | University of Minnesota-Crookston | Math, Science and Technology | Assistant Professor | Noakhali Science and Technology University |
 | [Md Saidur Rahman](https://medicine.missouri.edu/faculty/md-saidur-rahman-dvm-phd) | University of Missouri-Columbia | Obstetrics, Gynecology and Women's Health | Assistant Research Professor | Bangladesh Agricultural University |
 | [Muhammad Rasel Parvej](https://cafnr.missouri.edu/directory/rasel-parvej/) | University of Missouri-Columbia | Division of Plant Science & Technology // School of Natural Resources | Assistant Professor & State Extension Specialist in Soil Testing and Interpretation Division of Plant Science & Technology // School of Natural Resources | Bangladesh Agricultural University |

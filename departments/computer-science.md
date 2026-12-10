@@ -1,12 +1,12 @@
 # Bangladeshi-Origin Computer Science Professors in the US and Canada
 
-**327 faculty of Bangladeshi origin** in computer science at US and Canadian universities (302 in the US, 25 in Canada), part of the [list of 1,426 Bangladeshi-origin professors](../README.md). Most represented: Pennsylvania State University-Main Campus (8), University of South Florida (7), Kennesaw State University (6).
+**330 faculty of Bangladeshi origin** in computer science at US and Canadian universities (305 in the US, 25 in Canada), part of the [list of 1,434 Bangladeshi-origin professors](../README.md). Most represented: Pennsylvania State University-Main Campus (8), University of South Florida (7), Kennesaw State University (6).
 
 Each name links to the person's official profile page where one is known. [All departments](README.md) · [Download the full CSV](../data/faculty.csv) · [Request a correction or removal](../CORRECTIONS.md)
 
 ## Departments
 
-- [Computer Science](#computer-science) (123)
+- [Computer Science](#computer-science) (124)
 - [Computer Science and Engineering](#computer-science-and-engineering) (23)
 - [Computing](#computing) (10)
 - [College of Engineering and Computing](#college-of-engineering-and-computing) (6)
@@ -15,14 +15,14 @@ Each name links to the person's official profile page where one is known. [All d
 - [Mathematics and Computer Science](#mathematics-and-computer-science) (6)
 - [Bellini College of Artificial Intelligence, Cybersecurity and Computing](#bellini-college-of-artificial-intelligence-cybersecurity-and-computing) (5)
 - [Electrical Engineering and Computer Science](#electrical-engineering-and-computer-science) (5)
+- [Cybersecurity](#cybersecurity) (4)
 - [Information Systems](#information-systems) (4)
 - [Khoury College of Computer Sciences](#khoury-college-of-computer-sciences) (4)
 - [Computer and Information Science](#computer-and-information-science) (3)
 - [Computer Science and Mathematics](#computer-science-and-mathematics) (3)
 - [Computer Science and Software Engineering](#computer-science-and-software-engineering) (3)
-- [Cybersecurity](#cybersecurity) (3)
 - [Information Technology](#information-technology) (3)
-- [Other departments](#other-departments) (114)
+- [Other departments](#other-departments) (115)
 
 ## Computer Science
 
@@ -33,6 +33,7 @@ Each name links to the person's official profile page where one is known. [All d
 | [Ashfaq Ali Shafin](https://www.augustana.edu/academics/faculty-directory/ashfaq-ali-shafin) | Augustana College | Computer Science | Professional Faculty, Assistant Professor of Computer Science | Ahsanullah University of Science and Technology |
 | [Avijoy Chakma](https://bowiestate.edu/directories/faculty-and-staff-directory/achakma.php) | Bowie State University | Computer Science | ASSISTANT PROFESSOR | Bangladesh University of Engineering and Technology |
 | [Md Kamruzzaman Sarker](https://md-k-sarker.github.io/) | Bowie State University | Computer Science | Assistant Professor | Khulna University of Engineering and Technology |
+| [Md Main Uddin Rony](https://therony.me/) | Bowling Green State University-Main Campus | Computer Science | Assistant Professor | Bangladesh University of Engineering and Technology |
 | [RAHNUMA ISLAM NISHAT](http://cosc.brocku.ca/~rnishat/) | Brock University | Computer Science | Assistant Professor (tenure-track) | Bangladesh University of Engineering and Technology |
 | [Md Haque](https://orcid.org/0000-0002-8735-9432) | Butler University | Computer Science | Associate Professor | Bangladesh University of Engineering and Technology |
 | [Bikash Singh](https://csm.fresnostate.edu/about/directory/csci/singh-bikash.html) | California State University-Fresno | Computer Science | Assistant Professor | Islamic University, Kushtia |
@@ -259,6 +260,15 @@ Each name links to the person's official profile page where one is known. [All d
 | [Mohammad Al Faruque](https://engineering.uci.edu/directory/al_faruque_mohammad.php) | University of California-Irvine | Electrical Engineering and Computer Science | Professor | Bangladesh University of Engineering and Technology |
 | [Hasan Iqbal](https://www.uwyo.edu/eecs/faculty-staff/faculty/hasan-iqbal/index.html) | University of Wyoming | Electrical Engineering and Computer Science | Assistant Professor | University of Dhaka |
 
+## Cybersecurity
+
+| Name | University | Department | Title | Bangladeshi undergraduate |
+|---|---|---|---|---|
+| [Saydul Akbar Murad](https://murad-fawn.vercel.app/) | Emporia State University | Cybersecurity | Assistant Professor | Noakhali Science and Technology University |
+| [Mahmood Jasim](https://lsu.edu/eng/cse/people/faculty/jasim.php) | Louisiana State University and Agricultural & Mechanical College | Cybersecurity | Assistant Professor | University of Dhaka |
+| [Md Zulfikar Alom](https://mdzulfikaralom.github.io/) | Old Dominion University | School of Cybersecurity | Research Assistant Professor | Islamic University, Kushtia |
+| [Sheikh Rabiul Islam](https://www.alphaxiv.org/@sheikh-rabiul-islam) | University at Albany | Cybersecurity | Assistant Professor | Islamic University of Technology |
+
 ## Information Systems
 
 | Name | University | Department | Title | Bangladeshi undergraduate |
@@ -300,14 +310,6 @@ Each name links to the person's official profile page where one is known. [All d
 | [Akond Rahman](http://eng.auburn.edu/directory/azr0154) | Auburn University | Computer Science and Software Engineering | Assistant Professor | Bangladesh University of Engineering and Technology |
 | [Effat Farhana](http://eng.auburn.edu/directory/ezf0057) | Auburn University | Computer Science and Software Engineering | Assistant Professor | Bangladesh University of Engineering and Technology |
 | [Fahim Khan](http://www.fahimhasankhan.com/) | California Polytechnic State University-San Luis Obispo | Computer Science and Software Engineering | Assistant Professor | Rajshahi University of Engineering and Technology |
-
-## Cybersecurity
-
-| Name | University | Department | Title | Bangladeshi undergraduate |
-|---|---|---|---|---|
-| [Saydul Akbar Murad](https://murad-fawn.vercel.app/) | Emporia State University | Cybersecurity | Assistant Professor | Noakhali Science and Technology University |
-| [Mahmood Jasim](https://lsu.edu/eng/cse/people/faculty/jasim.php) | Louisiana State University and Agricultural & Mechanical College | Cybersecurity | Assistant Professor | University of Dhaka |
-| [Md Zulfikar Alom](https://mdzulfikaralom.github.io/) | Old Dominion University | School of Cybersecurity | Research Assistant Professor | Islamic University, Kushtia |
 
 ## Information Technology
 
@@ -364,6 +366,7 @@ Each name links to the person's official profile page where one is known. [All d
 | [M. Gaus Alam](https://www.jsu.edu/mcis/people/alam.html) | Jacksonville State University | Mathematical, Computing, & Information Sciences | Associate Professor of Computer Information Systems | Indiana University of Pennsylvania |
 | [MD Shazibul Islam Shamim](https://shazibulislam.github.io) | Kennesaw State University | Software Engineering and Game Development | Assistant Professor of Software Engineering | Bangladesh University of Engineering and Technology |
 | [Bahar Uddin Mahmud](https://orcid.org/0000-0002-9275-4170) | Lander University | AppliedComputing | Assistant Professor | Maulana Azad National Institute of Technology (Bhopal) |
+| [Nafi Us Sabbir Sabith](https://www.uwgb.edu/directory/people/nafi-us-sabbir-sabith/) | Marquette University | Resch School of Engineering (Computer Science) | Assistant Professor | Bangladesh University of Engineering and Technology |
 | [Lubna Pinky](https://orcid.org/0000-0001-6826-3753) | Meharry Medical College | Biomedical Data Science | Assistant Professor | Khulna University of Engineering and Technology |
 | [Md Kamruzzaman](https://orcid.org/0000-0002-8680-7061) | Meharry Medical College | Computer Science and Data Science | Assistant professor | Bangladesh University of Engineering and Technology |
 | [Naw Safrin Sattar](https://meharry.edu/faculty_staff/sattar-naw-safrin/) | Meharry Medical College | Computer Science and Data Science, School of Applied Computational Sciences | Assistant Professor |  |

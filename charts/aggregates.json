@@ -2,11 +2,11 @@
  "undergrad-top10": [
   [
    "Bangladesh University of Engineering and Technology",
-   398
+   402
   ],
   [
    "University of Dhaka",
-   318
+   320
   ],
   [
    "Khulna University of Engineering and Technology",
@@ -26,7 +26,7 @@
   ],
   [
    "University of Rajshahi",
-   30
+   31
   ],
   [
    "Chittagong University of Engineering and Technology",
@@ -44,15 +44,15 @@
  "university-type": [
   [
    "US R1 (very high research)",
-   585
+   587
   ],
   [
    "US R2 (high research)",
-   272
+   274
   ],
   [
    "Other US universities",
-   447
+   451
   ],
   [
    "Canada U15 (research-intensive)",
@@ -66,15 +66,15 @@
  "rank": [
   [
    "Assistant Professor",
-   696
+   700
   ],
   [
    "Associate Professor",
-   229
+   231
   ],
   [
    "Full Professor (incl. chairs, distinguished)",
-   307
+   309
   ],
   [
    "Research / clinical / teaching professor",
@@ -84,27 +84,27 @@
  "field": [
   [
    "Engineering",
-   408
+   410
   ],
   [
    "Computer Science",
-   327
+   330
   ],
   [
    "Medicine & Health",
-   193
+   194
   ],
   [
    "Natural Sciences",
-   177
+   178
   ],
   [
    "Business",
-   125
+   126
   ],
   [
    "Social Sciences",
-   96
+   97
   ],
   [
    "Humanities",
@@ -112,7 +112,7 @@
   ],
   [
    "Other (incl. education, law)",
-   73
+   72
   ]
  ],
  "states-top10": [
@@ -122,7 +122,7 @@
   ],
   [
    "New York",
-   65
+   66
   ],
   [
    "California",
@@ -146,25 +146,25 @@
   ],
   [
    "Pennsylvania",
-   43
-  ],
-  [
-   "Ontario",
-   42
+   45
   ],
   [
    "Tennessee",
-   42
+   43
+  ],
+  [
+   "Ohio",
+   43
   ]
  ],
  "undergrad-public-top10": [
   [
    "Bangladesh University of Engineering and Technology",
-   398
+   402
   ],
   [
    "University of Dhaka",
-   318
+   320
   ],
   [
    "Khulna University of Engineering and Technology",
@@ -184,7 +184,7 @@
   ],
   [
    "University of Rajshahi",
-   30
+   31
   ],
   [
    "Chittagong University of Engineering and Technology",

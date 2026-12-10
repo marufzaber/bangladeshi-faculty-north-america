@@ -51,12 +51,14 @@ rank,institution,state,type,faculty
 38,Western Michigan University,Michigan,R2,6
 38,Yale University,Connecticut,R1,6
 52,Alabama A & M University,Alabama,Other,5
+52,Bowling Green State University-Main Campus,Ohio,R2,5
 52,Bradley University,Illinois,Other,5
 52,Farmingdale State College,New York,Other,5
 52,Florida State University,Florida,R1,5
 52,Fordham University,New York,R2,5
 52,Georgia Southern University,Georgia,R2,5
 52,James Madison University,Virginia,R2,5
+52,Marquette University,Wisconsin,R2,5
 52,Miami University-Oxford,Ohio,R2,5
 52,Northeastern University,Massachusetts,R1,5
 52,Northern Kentucky University,Kentucky,Other,5
@@ -65,108 +67,106 @@ rank,institution,state,type,faculty
 52,The University of Texas Rio Grande Valley,Texas,R2,5
 52,Towson University,Maryland,Other,5
 52,University of Arkansas for Medical Sciences,Arkansas,R2,5
+52,University of Maryland-Baltimore County,Maryland,R1,5
+52,University of Memphis,Tennessee,R1,5
 52,University of Mississippi,Mississippi,R1,5
 52,University of New Hampshire-Main Campus,New Hampshire,R1,5
 52,University of Oklahoma-Norman Campus,Oklahoma,R1,5
 52,University of Texas Southwestern Medical Center,Texas,R1,5
 52,University of West Florida,Florida,R2,5
 52,Virginia Polytechnic Institute and State University,Virginia,R1,5
-73,Arizona State University Campus Immersion,Arizona,R1,4
-73,Bowling Green State University-Main Campus,Ohio,R2,4
-73,California Polytechnic State University-San Luis Obispo,California,Other,4
-73,California State University-Northridge,California,Other,4
-73,Central Michigan University,Michigan,R2,4
-73,Clemson University,South Carolina,R1,4
-73,Cornell University,New York,R1,4
-73,East Carolina University,North Carolina,R1,4
-73,Grand Valley State University,Michigan,Other,4
-73,Idaho State University,Idaho,R2,4
-73,Illinois State University,Illinois,R2,4
-73,Iowa State University,Iowa,R1,4
-73,Johns Hopkins University,Maryland,R1,4
-73,Kent State University at Kent,Ohio,R1,4
-73,Marquette University,Wisconsin,R2,4
-73,New Mexico State University-Main Campus,New Mexico,R1,4
-73,North Carolina State University at Raleigh,North Carolina,R1,4
-73,North Dakota State University-Main Campus,North Dakota,R1,4
-73,Prairie View A & M University,Texas,R2,4
-73,Purdue University Fort Wayne,Indiana,Other,4
-73,Sam Houston State University,Texas,R2,4
-73,San Jose State University,California,R2,4
-73,Tennessee Technological University,Tennessee,R2,4
-73,The University of Texas at San Antonio,Texas,R1,4
-73,University of Georgia,Georgia,R1,4
-73,University of Maryland-Baltimore County,Maryland,R1,4
-73,University of Maryland-College Park,Maryland,R1,4
-73,University of Memphis,Tennessee,R1,4
-73,University of Missouri-Kansas City,Missouri,R1,4
-73,University of Nevada-Las Vegas,Nevada,R1,4
-73,University of South Alabama,Alabama,R2,4
-73,University of Toledo,Ohio,R1,4
-73,University of Vermont,Vermont,R1,4
-73,Virginia Commonwealth University,Virginia,R1,4
-73,Weber State University,Utah,Other,4
-73,Wichita State University,Kansas,R2,4
-109,Augustana College,Illinois,Other,3
-109,Baylor College of Medicine,Texas,R1,3
-109,Boise State University,Idaho,R2,3
-109,California State University-Fresno,California,R2,3
-109,California State University-Los Angeles,California,R2,3
-109,Central Connecticut State University,Connecticut,Other,3
-109,Columbia University in the City of New York,New York,R1,3
-109,Dakota State University,South Dakota,Other,3
-109,East Tennessee State University,Tennessee,R2,3
-109,Florida Atlantic University,Florida,R1,3
-109,Florida Institute of Technology,Florida,R2,3
-109,Hesston College,Kansas,Other,3
-109,Jacksonville State University,Alabama,Other,3
-109,Lincoln Memorial University,Tennessee,Other,3
-109,Loma Linda University,California,R2,3
-109,Loyola Marymount University,California,R2,3
-109,Marshall University,West Virginia,R2,3
-109,Meharry Medical College,Tennessee,Other,3
-109,Mercer University,Georgia,R2,3
-109,New Jersey Institute of Technology,New Jersey,R1,3
-109,Old Dominion University,Virginia,R1,3
-109,Rowan University,New Jersey,R2,3
-109,South Carolina State University,South Carolina,R2,3
-109,South Dakota State University,South Dakota,R2,3
-109,Southeast Missouri State University,Missouri,Other,3
-109,Southern Arkansas University Main Campus,Arkansas,Other,3
-109,Stony Brook University,New York,R1,3
-109,SUNY Downstate Health Sciences University,New York,Other,3
-109,Syracuse University,New York,R1,3
-109,Temple University,Pennsylvania,R1,3
-109,Texas A&M University-Texarkana,Texas,Other,3
-109,University at Albany,New York,R1,3
-109,University of Akron Main Campus,Ohio,R2,3
-109,University of Arkansas,Arkansas,R1,3
-109,University of Arkansas at Pine Bluff,Arkansas,Other,3
-109,University of California-Los Angeles,California,R1,3
-109,University of Central Missouri,Missouri,Other,3
-109,University of Cincinnati-Main Campus,Ohio,R1,3
-109,University of Colorado Denver/Anschutz Medical Campus,Colorado,R1,3
-109,University of Idaho,Idaho,R1,3
-109,University of Illinois Chicago,Illinois,R1,3
-109,University of Iowa,Iowa,R1,3
-109,University of Kentucky,Kentucky,R1,3
-109,University of Maryland Eastern Shore,Maryland,Other,3
-109,University of Massachusetts-Lowell,Massachusetts,R1,3
-109,University of New Orleans,Louisiana,R2,3
-109,University of North Dakota,North Dakota,R1,3
-109,University of Northern Iowa,Iowa,Other,3
-109,University of Rochester,New York,R1,3
-109,University of South Carolina Aiken,South Carolina,Other,3
-109,University of Southern Mississippi,Mississippi,R1,3
-109,University of Utah,Utah,R1,3
-109,University of Wisconsin-Milwaukee,Wisconsin,R1,3
-109,University of Wisconsin-Stout,Wisconsin,Other,3
-109,University of Wyoming,Wyoming,R1,3
-109,Wentworth Institute of Technology,Massachusetts,Other,3
-109,West Texas A & M University,Texas,Other,3
-109,West Virginia University,West Virginia,R1,3
-109,Western Kentucky University,Kentucky,Other,3
-109,Western Washington University,Washington,Other,3
+77,Arizona State University Campus Immersion,Arizona,R1,4
+77,California Polytechnic State University-San Luis Obispo,California,Other,4
+77,California State University-Northridge,California,Other,4
+77,Central Michigan University,Michigan,R2,4
+77,Clemson University,South Carolina,R1,4
+77,Cornell University,New York,R1,4
+77,East Carolina University,North Carolina,R1,4
+77,Grand Valley State University,Michigan,Other,4
+77,Idaho State University,Idaho,R2,4
+77,Illinois State University,Illinois,R2,4
+77,Iowa State University,Iowa,R1,4
+77,Johns Hopkins University,Maryland,R1,4
+77,Kent State University at Kent,Ohio,R1,4
+77,New Mexico State University-Main Campus,New Mexico,R1,4
+77,North Carolina State University at Raleigh,North Carolina,R1,4
+77,North Dakota State University-Main Campus,North Dakota,R1,4
+77,Prairie View A & M University,Texas,R2,4
+77,Purdue University Fort Wayne,Indiana,Other,4
+77,Sam Houston State University,Texas,R2,4
+77,San Jose State University,California,R2,4
+77,Tennessee Technological University,Tennessee,R2,4
+77,The University of Texas at San Antonio,Texas,R1,4
+77,University at Albany,New York,R1,4
+77,University of Georgia,Georgia,R1,4
+77,University of Maryland-College Park,Maryland,R1,4
+77,University of Missouri-Kansas City,Missouri,R1,4
+77,University of Nevada-Las Vegas,Nevada,R1,4
+77,University of South Alabama,Alabama,R2,4
+77,University of Toledo,Ohio,R1,4
+77,University of Vermont,Vermont,R1,4
+77,Virginia Commonwealth University,Virginia,R1,4
+77,Weber State University,Utah,Other,4
+77,Wichita State University,Kansas,R2,4
+110,Augustana College,Illinois,Other,3
+110,Baylor College of Medicine,Texas,R1,3
+110,Boise State University,Idaho,R2,3
+110,California State University-Fresno,California,R2,3
+110,California State University-Los Angeles,California,R2,3
+110,Central Connecticut State University,Connecticut,Other,3
+110,Columbia University in the City of New York,New York,R1,3
+110,Dakota State University,South Dakota,Other,3
+110,East Tennessee State University,Tennessee,R2,3
+110,Florida Atlantic University,Florida,R1,3
+110,Florida Institute of Technology,Florida,R2,3
+110,Hesston College,Kansas,Other,3
+110,Jacksonville State University,Alabama,Other,3
+110,Lincoln Memorial University,Tennessee,Other,3
+110,Loma Linda University,California,R2,3
+110,Loyola Marymount University,California,R2,3
+110,Marshall University,West Virginia,R2,3
+110,Meharry Medical College,Tennessee,Other,3
+110,Mercer University,Georgia,R2,3
+110,New Jersey Institute of Technology,New Jersey,R1,3
+110,Old Dominion University,Virginia,R1,3
+110,Rowan University,New Jersey,R2,3
+110,South Carolina State University,South Carolina,R2,3
+110,South Dakota State University,South Dakota,R2,3
+110,Southeast Missouri State University,Missouri,Other,3
+110,Southern Arkansas University Main Campus,Arkansas,Other,3
+110,Stony Brook University,New York,R1,3
+110,SUNY Downstate Health Sciences University,New York,Other,3
+110,Syracuse University,New York,R1,3
+110,Temple University,Pennsylvania,R1,3
+110,Texas A&M University-Texarkana,Texas,Other,3
+110,University of Akron Main Campus,Ohio,R2,3
+110,University of Arkansas,Arkansas,R1,3
+110,University of Arkansas at Pine Bluff,Arkansas,Other,3
+110,University of California-Los Angeles,California,R1,3
+110,University of Central Missouri,Missouri,Other,3
+110,University of Cincinnati-Main Campus,Ohio,R1,3
+110,University of Colorado Denver/Anschutz Medical Campus,Colorado,R1,3
+110,University of Idaho,Idaho,R1,3
+110,University of Illinois Chicago,Illinois,R1,3
+110,University of Iowa,Iowa,R1,3
+110,University of Kentucky,Kentucky,R1,3
+110,University of Maryland Eastern Shore,Maryland,Other,3
+110,University of Massachusetts-Lowell,Massachusetts,R1,3
+110,University of New Orleans,Louisiana,R2,3
+110,University of North Dakota,North Dakota,R1,3
+110,University of Northern Iowa,Iowa,Other,3
+110,University of Rochester,New York,R1,3
+110,University of South Carolina Aiken,South Carolina,Other,3
+110,University of Southern Mississippi,Mississippi,R1,3
+110,University of Utah,Utah,R1,3
+110,University of Wisconsin-Milwaukee,Wisconsin,R1,3
+110,University of Wisconsin-Stout,Wisconsin,Other,3
+110,University of Wyoming,Wyoming,R1,3
+110,Wentworth Institute of Technology,Massachusetts,Other,3
+110,West Texas A & M University,Texas,Other,3
+110,West Virginia University,West Virginia,R1,3
+110,Western Kentucky University,Kentucky,Other,3
+110,Western Washington University,Washington,Other,3
 169,Alcorn State University,Mississippi,Other,2
 169,Angelo State University,Texas,Other,2
 169,Appalachian College of Pharmacy,Virginia,Other,2
@@ -257,7 +257,6 @@ rank,institution,state,type,faculty
 169,University of Indianapolis,Indiana,Other,2
 169,University of Kansas,Kansas,R1,2
 169,University of Louisiana at Lafayette,Louisiana,R1,2
-169,"University of Maryland, Baltimore",Maryland,R1,2
 169,University of Massachusetts-Dartmouth,Massachusetts,R2,2
 169,University of Minnesota-Twin Cities,Minnesota,R1,2
 169,University of Nebraska at Omaha,Nebraska,R2,2
@@ -280,235 +279,240 @@ rank,institution,state,type,faculty
 169,Wilkes University,Pennsylvania,Other,2
 169,Winston-Salem State University,North Carolina,Other,2
 169,Youngstown State University,Ohio,Other,2
-282,Abraham Baldwin Agricultural College,Georgia,Other,1
-282,Alabama State University,Alabama,Other,1
-282,Albany State University,Georgia,Other,1
-282,Appalachian State University,North Carolina,R2,1
-282,Arcadia University,Pennsylvania,Other,1
-282,Arkansas Tech University,Arkansas,Other,1
-282,Augustana University,South Dakota,Other,1
-282,Austin College,Texas,Other,1
-282,Benedict College,South Carolina,Other,1
-282,Berea College,Kentucky,Other,1
-282,Bismarck State College,North Dakota,Other,1
-282,Bowdoin College,Maine,Other,1
-282,Broward College,Florida,Other,1
-282,Butler University,Indiana,Other,1
-282,California State Polytechnic University-Pomona,California,R2,1
-282,California State University-Bakersfield,California,Other,1
-282,California State University-Fullerton,California,R2,1
-282,California State University-Monterey Bay,California,Other,1
-282,California State University-San Marcos,California,Other,1
-282,Cameron University,Oklahoma,Other,1
-282,Campbell University,North Carolina,Other,1
-282,Capitol Technology University,Maryland,Other,1
-282,Carleton College,Minnesota,Other,1
-282,Carnegie Mellon University,Pennsylvania,R1,1
-282,Centenary College of Louisiana,Louisiana,Other,1
-282,Central State University,Ohio,Other,1
-282,Chapman University,California,R2,1
-282,Charles R Drew University of Medicine and Science,California,Other,1
-282,Chatham University,Pennsylvania,Other,1
-282,Christopher Newport University,Virginia,Other,1
-282,Claflin University,South Carolina,Other,1
-282,Clark Atlanta University,Georgia,R2,1
-282,Cleveland State University,Ohio,R2,1
-282,Coe College,Iowa,Other,1
-282,Colby College,Maine,Other,1
-282,Colgate University,New York,Other,1
-282,College of the Holy Cross,Massachusetts,Other,1
-282,Colorado Mesa University,Colorado,Other,1
-282,Colorado State University-Fort Collins,Colorado,R1,1
-282,Connecticut College,Connecticut,Other,1
-282,Converse University,South Carolina,Other,1
-282,Coppin State University,Maryland,Other,1
-282,CUNY John Jay College of Criminal Justice,New York,Other,1
-282,CUNY Medgar Evers College,New York,Other,1
-282,CUNY New York City College of Technology,New York,Other,1
-282,D'Youville  University,New York,Other,1
-282,Dartmouth College,New Hampshire,R1,1
-282,Davidson College,North Carolina,Other,1
-282,Delaware State University,Delaware,R2,1
-282,Dominican University,Illinois,Other,1
-282,Duke University,North Carolina,R1,1
-282,East Texas A&M University,Texas,R2,1
-282,Eastern Connecticut State University,Connecticut,Other,1
-282,Eastern Michigan University,Michigan,R2,1
-282,Eastern Washington University,Washington,Other,1
-282,Elizabeth City State University,North Carolina,Other,1
-282,Elon University,North Carolina,Other,1
-282,Emory University,Georgia,R1,1
-282,Emporia State University,Kansas,Other,1
-282,Fairmont State University,West Virginia,Other,1
-282,Fashion Institute of Technology,New York,Other,1
-282,Ferris State University,Michigan,Other,1
-282,Florida Agricultural and Mechanical University,Florida,R2,1
-282,Fort Valley State University,Georgia,Other,1
-282,Frostburg State University,Maryland,Other,1
-282,Gannon University,Pennsylvania,Other,1
-282,George Washington University,District of Columbia,R1,1
-282,Georgia Gwinnett College,Georgia,Other,1
-282,Governors State University,Illinois,Other,1
-282,Hampton University,Virginia,R2,1
-282,Hawaii Pacific University,Hawaii,Other,1
-282,Hood College,Maryland,Other,1
-282,Icahn School of Medicine at Mount Sinai,New York,R2,1
-282,Illinois College,Illinois,Other,1
-282,Illinois Wesleyan University,Illinois,Other,1
-282,Indiana University-Bloomington,Indiana,R1,1
-282,Iona University,New York,Other,1
-282,Jackson State University,Mississippi,R2,1
-282,Jarvis Christian University,Texas,Other,1
-282,Kalamazoo College,Michigan,Other,1
-282,Kansas Wesleyan University,Kansas,Other,1
-282,Kean University,New Jersey,R2,1
-282,Lakeland University,Wisconsin,Other,1
-282,Lander University,South Carolina,Other,1
-282,Lincoln University (PA),Pennsylvania,Other,1
-282,Louisiana State University Health Sciences Center-Shreveport,Louisiana,Other,1
-282,Loyola University New Orleans,Louisiana,Other,1
-282,Lyon College,Arkansas,Other,1
-282,Manhattan University,New York,Other,1
-282,McKendree University,Illinois,Other,1
-282,McNeese State University,Louisiana,Other,1
-282,Medical University of South Carolina,South Carolina,R1,1
-282,Michigan Technological University,Michigan,R1,1
-282,Middle Georgia State University,Georgia,Other,1
-282,Middle Tennessee State University,Tennessee,R2,1
-282,Minot State University,North Dakota,Other,1
-282,Monmouth University,New Jersey,Other,1
-282,Montclair State University,New Jersey,R2,1
-282,Morehead State University,Kentucky,Other,1
-282,Mount Saint Mary College,New York,Other,1
-282,Muhlenberg College,Pennsylvania,Other,1
-282,Murray State University,Kentucky,Other,1
-282,National University,California,Other,1
-282,Nebraska Indian Community College,Nebraska,Other,1
-282,New College of Florida,Florida,Other,1
-282,New York Institute of Technology,New York,Other,1
-282,Norfolk State University,Virginia,Other,1
-282,North American University,Texas,Other,1
-282,North Central College,Illinois,Other,1
-282,Northeast Ohio Medical University,Ohio,Other,1
-282,Northern Arizona University,Arizona,R1,1
-282,Northern Marianas College,MP,Other,1
-282,Norwich University,Vermont,Other,1
-282,Oakland University,Michigan,R2,1
-282,Oberlin College,Ohio,Other,1
-282,Ohio Dominican University,Ohio,Other,1
-282,Ohio University-Main Campus,Ohio,R1,1
-282,Oklahoma State University-Main Campus,Oklahoma,R1,1
-282,Oregon Institute of Technology,Oregon,Other,1
-282,Oregon State University,Oregon,R1,1
-282,Pennsylvania College of Technology,Pennsylvania,Other,1
-282,Pennsylvania State University-Penn State Harrisburg,Pennsylvania,Other,1
-282,Philander Smith University,Arkansas,Other,1
-282,Point Park University,Pennsylvania,Other,1
-282,Portland State University,Oregon,R2,1
-282,Princeton University,New Jersey,R1,1
-282,Quinnipiac University,Connecticut,Other,1
-282,Radford University,Virginia,Other,1
-282,Ramapo College of New Jersey,New Jersey,Other,1
-282,Rensselaer Polytechnic Institute,New York,R1,1
-282,Rhodes College,Tennessee,Other,1
-282,Rider University,New Jersey,Other,1
-282,Rochester Institute of Technology,New York,R2,1
-282,Rogers State University,Oklahoma,Other,1
-282,Roosevelt University,Illinois,Other,1
-282,Rosalind Franklin University of Medicine and Science,Illinois,Other,1
-282,Roseman University of Health Sciences,Nevada,Other,1
-282,Rutgers University-New Brunswick,New Jersey,R1,1
-282,Saint Cloud State University,Minnesota,Other,1
-282,Saint Edward's University,Texas,Other,1
-282,Saint Johns University,Minnesota,Other,1
-282,Saint Leo University,Florida,Other,1
-282,Saint Mary's College,Indiana,Other,1
-282,Saint Xavier University,Illinois,Other,1
-282,San Francisco State University,California,R2,1
-282,Santa Clara University,California,Other,1
-282,Seattle University,Washington,Other,1
-282,Simmons University,Massachusetts,Other,1
-282,Slippery Rock University of Pennsylvania,Pennsylvania,Other,1
-282,Southeastern Louisiana University,Louisiana,Other,1
-282,Southern Methodist University,Texas,R1,1
-282,Southern New Hampshire University,New Hampshire,Other,1
-282,Southern University and A & M College,Louisiana,R2,1
-282,Southern Utah University,Utah,Other,1
-282,Southwest Minnesota State University,Minnesota,Other,1
-282,Springfield College,Massachusetts,Other,1
-282,St. Mary's University (TX),Texas,Other,1
-282,Stanford University,California,R1,1
-282,Stevens Institute of Technology,New Jersey,R2,1
-282,Stillman College,Alabama,Other,1
-282,Stonehill College,Massachusetts,Other,1
-282,Suffolk University,Massachusetts,Other,1
-282,Sul Ross State University,Texas,Other,1
-282,SUNY Brockport,New York,Other,1
-282,SUNY Old Westbury,New York,Other,1
-282,Sweet Briar College,Virginia,Other,1
-282,Texas A & M University-Corpus Christi,Texas,R2,1
-282,Texas A&M University-San Antonio,Texas,Other,1
-282,Texas College,Texas,Other,1
-282,Texas Tech University Health Sciences Center,Texas,R2,1
-282,The University of Tampa,Florida,Other,1
-282,The University of Texas at Austin,Texas,R1,1
-282,The University of Texas Health Science Center at Houston,Texas,R1,1
-282,The University of Texas MD Anderson Cancer Center,Texas,Other,1
-282,The University of Texas Medical Branch at Galveston,Texas,R2,1
-282,Thomas More University,Kentucky,Other,1
-282,Tougaloo College,Mississippi,Other,1
-282,Trine University,Indiana,Other,1
-282,Truman State University,Missouri,Other,1
-282,Tufts University,Massachusetts,R1,1
-282,University of Alabama in Huntsville,Alabama,R2,1
-282,University of California-San Diego,California,R1,1
-282,University of California-San Francisco,California,R1,1
-282,University of California-Santa Cruz,California,R1,1
-282,University of Dallas,Texas,Other,1
-282,University of Delaware,Delaware,R1,1
-282,University of Guam,Guam,Other,1
-282,University of Hawaii at Hilo,Hawaii,Other,1
-282,University of Houston-Downtown,Texas,Other,1
-282,University of Illinois Springfield,Illinois,Other,1
-282,University of Louisiana at Monroe,Louisiana,Other,1
-282,University of Maine at Presque Isle,Maine,Other,1
-282,University of Massachusetts Chan Medical School,Massachusetts,R2,1
-282,University of Massachusetts-Amherst,Massachusetts,R1,1
-282,University of Massachusetts-Boston,Massachusetts,R1,1
-282,University of Michigan-Ann Arbor,Michigan,R1,1
-282,University of Michigan-Dearborn,Michigan,R2,1
-282,University of Minnesota-Crookston,Minnesota,Other,1
-282,University of Minnesota-Duluth,Minnesota,Other,1
-282,University of Nebraska at Kearney,Nebraska,Other,1
-282,University of North Carolina at Chapel Hill,North Carolina,R1,1
-282,University of North Carolina at Greensboro,North Carolina,R2,1
-282,University of North Carolina Wilmington,North Carolina,R2,1
-282,University of North Texas Health Science Center,Texas,Other,1
-282,University of Oklahoma-Health Sciences Center,Oklahoma,R2,1
-282,University of Oregon,Oregon,R1,1
-282,University of Pikeville,Kentucky,Other,1
-282,University of San Diego,California,R2,1
-282,University of Southern Maine,Maine,Other,1
-282,University of the District of Columbia,District of Columbia,Other,1
-282,University of Washington-Tacoma Campus,Washington,Other,1
-282,University of Wisconsin-Eau Claire,Wisconsin,Other,1
-282,University of Wisconsin-Parkside,Wisconsin,Other,1
-282,University of Wisconsin-Platteville,Wisconsin,Other,1
-282,University of Wisconsin-Superior,Wisconsin,Other,1
-282,University of Wisconsin-Whitewater,Wisconsin,Other,1
-282,Upstate Medical University,New York,R2,1
-282,Ursinus College,Pennsylvania,Other,1
-282,Vanderbilt University,Tennessee,R1,1
-282,Vincennes University,Indiana,Other,1
-282,Virginia Military Institute,Virginia,Other,1
-282,Virginia State University,Virginia,R2,1
-282,Weill Medical College of Cornell University,New York,R1,1
-282,Wellesley College,Massachusetts,Other,1
-282,West Virginia State University,West Virginia,Other,1
-282,Western Carolina University,North Carolina,Other,1
-282,Western Illinois University,Illinois,Other,1
-282,Whitman College,Washington,Other,1
-282,William & Mary,Virginia,R1,1
-282,Worcester State University,Massachusetts,Other,1
-282,Xavier University,Ohio,Other,1
-282,York College of Pennsylvania,Pennsylvania,Other,1
+281,Abraham Baldwin Agricultural College,Georgia,Other,1
+281,Alabama State University,Alabama,Other,1
+281,Albany State University,Georgia,Other,1
+281,Appalachian State University,North Carolina,R2,1
+281,Arcadia University,Pennsylvania,Other,1
+281,Arkansas Tech University,Arkansas,Other,1
+281,Augustana University,South Dakota,Other,1
+281,Austin College,Texas,Other,1
+281,Benedict College,South Carolina,Other,1
+281,Berea College,Kentucky,Other,1
+281,Bismarck State College,North Dakota,Other,1
+281,Bowdoin College,Maine,Other,1
+281,Broward College,Florida,Other,1
+281,Butler University,Indiana,Other,1
+281,California State Polytechnic University-Pomona,California,R2,1
+281,California State University-Bakersfield,California,Other,1
+281,California State University-Fullerton,California,R2,1
+281,California State University-Monterey Bay,California,Other,1
+281,California State University-San Marcos,California,Other,1
+281,Cameron University,Oklahoma,Other,1
+281,Campbell University,North Carolina,Other,1
+281,Capitol Technology University,Maryland,Other,1
+281,Carleton College,Minnesota,Other,1
+281,Carnegie Mellon University,Pennsylvania,R1,1
+281,Centenary College of Louisiana,Louisiana,Other,1
+281,Central State University,Ohio,Other,1
+281,Chapman University,California,R2,1
+281,Charles R Drew University of Medicine and Science,California,Other,1
+281,Chatham University,Pennsylvania,Other,1
+281,Christopher Newport University,Virginia,Other,1
+281,Claflin University,South Carolina,Other,1
+281,Clark Atlanta University,Georgia,R2,1
+281,Cleveland State University,Ohio,R2,1
+281,Coe College,Iowa,Other,1
+281,Colby College,Maine,Other,1
+281,Colgate University,New York,Other,1
+281,College of the Holy Cross,Massachusetts,Other,1
+281,Colorado Mesa University,Colorado,Other,1
+281,Colorado State University-Fort Collins,Colorado,R1,1
+281,Connecticut College,Connecticut,Other,1
+281,Converse University,South Carolina,Other,1
+281,Coppin State University,Maryland,Other,1
+281,CUNY John Jay College of Criminal Justice,New York,Other,1
+281,CUNY Medgar Evers College,New York,Other,1
+281,CUNY New York City College of Technology,New York,Other,1
+281,D'Youville  University,New York,Other,1
+281,Dartmouth College,New Hampshire,R1,1
+281,Davidson College,North Carolina,Other,1
+281,Delaware State University,Delaware,R2,1
+281,Dominican University,Illinois,Other,1
+281,Duke University,North Carolina,R1,1
+281,East Texas A&M University,Texas,R2,1
+281,Eastern Connecticut State University,Connecticut,Other,1
+281,Eastern Michigan University,Michigan,R2,1
+281,Eastern University,Pennsylvania,Other,1
+281,Eastern Washington University,Washington,Other,1
+281,Elizabeth City State University,North Carolina,Other,1
+281,Elon University,North Carolina,Other,1
+281,Emory University,Georgia,R1,1
+281,Emporia State University,Kansas,Other,1
+281,Fairmont State University,West Virginia,Other,1
+281,Fashion Institute of Technology,New York,Other,1
+281,Ferris State University,Michigan,Other,1
+281,Florida Agricultural and Mechanical University,Florida,R2,1
+281,Fort Valley State University,Georgia,Other,1
+281,Frostburg State University,Maryland,Other,1
+281,Gannon University,Pennsylvania,Other,1
+281,George Washington University,District of Columbia,R1,1
+281,Georgia Gwinnett College,Georgia,Other,1
+281,Governors State University,Illinois,Other,1
+281,Hampton University,Virginia,R2,1
+281,Hawaii Pacific University,Hawaii,Other,1
+281,Hood College,Maryland,Other,1
+281,Icahn School of Medicine at Mount Sinai,New York,R2,1
+281,Illinois College,Illinois,Other,1
+281,Illinois Wesleyan University,Illinois,Other,1
+281,Indiana State University,Indiana,Other,1
+281,Indiana University-Bloomington,Indiana,R1,1
+281,Iona University,New York,Other,1
+281,Jackson State University,Mississippi,R2,1
+281,Jarvis Christian University,Texas,Other,1
+281,Kalamazoo College,Michigan,Other,1
+281,Kansas Wesleyan University,Kansas,Other,1
+281,Kean University,New Jersey,R2,1
+281,Lakeland University,Wisconsin,Other,1
+281,Lander University,South Carolina,Other,1
+281,Lincoln University (PA),Pennsylvania,Other,1
+281,Louisiana State University Health Sciences Center-Shreveport,Louisiana,Other,1
+281,Loyola University New Orleans,Louisiana,Other,1
+281,Lyon College,Arkansas,Other,1
+281,Manhattan University,New York,Other,1
+281,McKendree University,Illinois,Other,1
+281,McNeese State University,Louisiana,Other,1
+281,Medical University of South Carolina,South Carolina,R1,1
+281,Michigan Technological University,Michigan,R1,1
+281,Middle Georgia State University,Georgia,Other,1
+281,Middle Tennessee State University,Tennessee,R2,1
+281,Minot State University,North Dakota,Other,1
+281,Monmouth University,New Jersey,Other,1
+281,Montclair State University,New Jersey,R2,1
+281,Morehead State University,Kentucky,Other,1
+281,Mount Saint Mary College,New York,Other,1
+281,Muhlenberg College,Pennsylvania,Other,1
+281,Murray State University,Kentucky,Other,1
+281,National University,California,Other,1
+281,Nebraska Indian Community College,Nebraska,Other,1
+281,New College of Florida,Florida,Other,1
+281,New York Institute of Technology,New York,Other,1
+281,Norfolk State University,Virginia,Other,1
+281,North American University,Texas,Other,1
+281,North Central College,Illinois,Other,1
+281,Northeast Ohio Medical University,Ohio,Other,1
+281,Northern Arizona University,Arizona,R1,1
+281,Northern Marianas College,MP,Other,1
+281,Norwich University,Vermont,Other,1
+281,Oakland University,Michigan,R2,1
+281,Oberlin College,Ohio,Other,1
+281,Ohio Dominican University,Ohio,Other,1
+281,Ohio University-Main Campus,Ohio,R1,1
+281,Oklahoma State University-Main Campus,Oklahoma,R1,1
+281,Oregon Institute of Technology,Oregon,Other,1
+281,Oregon State University,Oregon,R1,1
+281,Pennsylvania College of Technology,Pennsylvania,Other,1
+281,Pennsylvania State University-Penn State Harrisburg,Pennsylvania,Other,1
+281,Philander Smith University,Arkansas,Other,1
+281,Point Park University,Pennsylvania,Other,1
+281,Portland State University,Oregon,R2,1
+281,Princeton University,New Jersey,R1,1
+281,Quinnipiac University,Connecticut,Other,1
+281,Radford University,Virginia,Other,1
+281,Ramapo College of New Jersey,New Jersey,Other,1
+281,Rensselaer Polytechnic Institute,New York,R1,1
+281,Rhodes College,Tennessee,Other,1
+281,Rider University,New Jersey,Other,1
+281,Rochester Institute of Technology,New York,R2,1
+281,Rogers State University,Oklahoma,Other,1
+281,Roosevelt University,Illinois,Other,1
+281,Rosalind Franklin University of Medicine and Science,Illinois,Other,1
+281,Roseman University of Health Sciences,Nevada,Other,1
+281,Rutgers University-New Brunswick,New Jersey,R1,1
+281,Saint Cloud State University,Minnesota,Other,1
+281,Saint Edward's University,Texas,Other,1
+281,Saint Johns University,Minnesota,Other,1
+281,Saint Leo University,Florida,Other,1
+281,Saint Mary's College,Indiana,Other,1
+281,Saint Xavier University,Illinois,Other,1
+281,San Francisco State University,California,R2,1
+281,Santa Clara University,California,Other,1
+281,Seattle University,Washington,Other,1
+281,Simmons University,Massachusetts,Other,1
+281,Slippery Rock University of Pennsylvania,Pennsylvania,Other,1
+281,Southeastern Louisiana University,Louisiana,Other,1
+281,Southern Methodist University,Texas,R1,1
+281,Southern New Hampshire University,New Hampshire,Other,1
+281,Southern University and A & M College,Louisiana,R2,1
+281,Southern Utah University,Utah,Other,1
+281,Southwest Minnesota State University,Minnesota,Other,1
+281,Springfield College,Massachusetts,Other,1
+281,St. Mary's University (TX),Texas,Other,1
+281,Stanford University,California,R1,1
+281,Stevens Institute of Technology,New Jersey,R2,1
+281,Stillman College,Alabama,Other,1
+281,Stonehill College,Massachusetts,Other,1
+281,Suffolk University,Massachusetts,Other,1
+281,Sul Ross State University,Texas,Other,1
+281,SUNY Brockport,New York,Other,1
+281,SUNY Old Westbury,New York,Other,1
+281,Swarthmore College,Pennsylvania,Other,1
+281,Sweet Briar College,Virginia,Other,1
+281,Texas A & M University-Corpus Christi,Texas,R2,1
+281,Texas A&M University-San Antonio,Texas,Other,1
+281,Texas College,Texas,Other,1
+281,Texas Tech University Health Sciences Center,Texas,R2,1
+281,The University of Tampa,Florida,Other,1
+281,The University of Texas at Austin,Texas,R1,1
+281,The University of Texas Health Science Center at Houston,Texas,R1,1
+281,The University of Texas MD Anderson Cancer Center,Texas,Other,1
+281,The University of Texas Medical Branch at Galveston,Texas,R2,1
+281,Thomas More University,Kentucky,Other,1
+281,Tougaloo College,Mississippi,Other,1
+281,Trine University,Indiana,Other,1
+281,Truman State University,Missouri,Other,1
+281,Tufts University,Massachusetts,R1,1
+281,University of Alabama in Huntsville,Alabama,R2,1
+281,University of California-San Diego,California,R1,1
+281,University of California-San Francisco,California,R1,1
+281,University of California-Santa Cruz,California,R1,1
+281,University of Dallas,Texas,Other,1
+281,University of Delaware,Delaware,R1,1
+281,University of Guam,Guam,Other,1
+281,University of Hawaii at Hilo,Hawaii,Other,1
+281,University of Houston-Downtown,Texas,Other,1
+281,University of Illinois Springfield,Illinois,Other,1
+281,University of Louisiana at Monroe,Louisiana,Other,1
+281,University of Maine at Presque Isle,Maine,Other,1
+281,"University of Maryland, Baltimore",Maryland,R1,1
+281,University of Massachusetts Chan Medical School,Massachusetts,R2,1
+281,University of Massachusetts-Amherst,Massachusetts,R1,1
+281,University of Massachusetts-Boston,Massachusetts,R1,1
+281,University of Michigan-Ann Arbor,Michigan,R1,1
+281,University of Michigan-Dearborn,Michigan,R2,1
+281,University of Minnesota-Crookston,Minnesota,Other,1
+281,University of Minnesota-Duluth,Minnesota,Other,1
+281,University of Nebraska at Kearney,Nebraska,Other,1
+281,University of North Carolina at Chapel Hill,North Carolina,R1,1
+281,University of North Carolina at Greensboro,North Carolina,R2,1
+281,University of North Carolina Wilmington,North Carolina,R2,1
+281,University of North Texas Health Science Center,Texas,Other,1
+281,University of Oklahoma-Health Sciences Center,Oklahoma,R2,1
+281,University of Oregon,Oregon,R1,1
+281,University of Pikeville,Kentucky,Other,1
+281,University of San Diego,California,R2,1
+281,University of Southern Maine,Maine,Other,1
+281,University of the District of Columbia,District of Columbia,Other,1
+281,University of Washington-Tacoma Campus,Washington,Other,1
+281,University of Wisconsin-Eau Claire,Wisconsin,Other,1
+281,University of Wisconsin-Parkside,Wisconsin,Other,1
+281,University of Wisconsin-Platteville,Wisconsin,Other,1
+281,University of Wisconsin-Superior,Wisconsin,Other,1
+281,University of Wisconsin-Whitewater,Wisconsin,Other,1
+281,Upstate Medical University,New York,R2,1
+281,Ursinus College,Pennsylvania,Other,1
+281,Vanderbilt University,Tennessee,R1,1
+281,Vincennes University,Indiana,Other,1
+281,Virginia Military Institute,Virginia,Other,1
+281,Virginia State University,Virginia,R2,1
+281,Weill Medical College of Cornell University,New York,R1,1
+281,Wellesley College,Massachusetts,Other,1
+281,West Virginia State University,West Virginia,Other,1
+281,Western Carolina University,North Carolina,Other,1
+281,Western Illinois University,Illinois,Other,1
+281,Westminster College (MO),Missouri,Other,1
+281,Whitman College,Washington,Other,1
+281,William & Mary,Virginia,R1,1
+281,Worcester State University,Massachusetts,Other,1
+281,Xavier University,Ohio,Other,1
+281,York College of Pennsylvania,Pennsylvania,Other,1

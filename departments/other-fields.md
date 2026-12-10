@@ -1,19 +1,18 @@
 # Bangladeshi-Origin Other Fields Professors in the US and Canada
 
-**64 faculty of Bangladeshi origin** in other fields at US and Canadian universities (58 in the US, 6 in Canada), part of the [list of 1,426 Bangladeshi-origin professors](../README.md). Most represented: George Mason University (2), Louisiana State University and Agricultural & Mechanical College (2), North Carolina A & T State University (2).
+**63 faculty of Bangladeshi origin** in other fields at US and Canadian universities (57 in the US, 6 in Canada), part of the [list of 1,434 Bangladeshi-origin professors](../README.md). Most represented: George Mason University (2), Louisiana State University and Agricultural & Mechanical College (2), North Carolina A & T State University (2).
 
 Each name links to the person's official profile page where one is known. [All departments](README.md) · [Download the full CSV](../data/faculty.csv) · [Request a correction or removal](../CORRECTIONS.md)
 
 ## Departments
 
-- [All departments](#all-departments) (64)
+- [All departments](#all-departments) (63)
 
 ## All departments
 
 | Name | University | Department | Title | Bangladeshi undergraduate |
 |---|---|---|---|---|
 | [Sazia Mahfuz](https://cs.acadiau.ca/SaziaMahfuz.html) | Acadia University | Grad Guide | Associate Professor | University of Dhaka |
-| [Nilanjana Chatterjee](https://www.augusta.edu/faculty/directory/view.php?id=NCHATTERJEE) | Augusta University |  | Assistant Professor | University of Dhaka |
 | [Md. Khorshed Alam](https://orcid.org/0000-0002-1227-002X) | Boise State University |  | Assistant Professor | University of Rajshahi |
 | [MD Mozadded Hossen](https://hossen-lab.netlify.app/) | California State University-Sacramento | Graduate and Professional Studies | Assistant Professor | The People's University of Bangladesh |
 | [Muhammad Lutfor Rahman](https://cse.buet.ac.bd/nsyss2024/speakers/) | California State University-San Marcos |  | Assistant Professor | Bangladesh University of Engineering and Technology |
@@ -58,7 +57,7 @@ Each name links to the person's official profile page where one is known. [All d
 | [Khirul Basar Mim](https://www.hdcs.uh.edu/faculty/mim-khirul-basar) | University of Houston | Human Development and Consumer Sciences | Assistant Professor | Patuakhali Science and Technology University |
 | [Md Mahbub Hossain](https://orcid.org/0000-0002-7059-7768) | University of Houston |  | Assistant Professor | Khulna Medical College |
 | [Nazmus Sakib](https://honors.uky.edu/people/nazmus-sakib) | University of Kentucky | Lewis Honors College | Lecturer | University of Dhaka |
-| [Riadul Islam](https://www.csee.umbc.edu/people/tenure-track-faculty/riadul-islam-2/) | University of Maryland, Baltimore | CSEE | Assistant Professor | Bangladesh University of Engineering and Technology |
+| [Riadul Islam](https://www.csee.umbc.edu/people/tenure-track-faculty/riadul-islam-2/) | University of Maryland-Baltimore County | CSEE | Assistant Professor | Bangladesh University of Engineering and Technology |
 | [Debabrata Biswas](https://agnr.umd.edu/about/directory/debabrata-biswas) | University of Maryland-College Park | Animal & Avian Sciences | Professor | University of Rajshahi |
 | [Bashima Islam](https://bashimaislam.com) | University of Massachusetts-Amherst | Worcester Polytechnic Institute | Assistant Professor | Bangladesh University of Engineering and Technology |
 | [Ratul Das](https://experts.umn.edu/en/persons/ratul-das/) | University of Minnesota-Twin Cities |  | Assistant Professor |  |

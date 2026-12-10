@@ -1,6 +1,6 @@
 # Bangladeshi-Origin Medicine and Health Sciences Professors in the US and Canada
 
-**193 faculty of Bangladeshi origin** in medicine and health sciences at US and Canadian universities (180 in the US, 13 in Canada), part of the [list of 1,426 Bangladeshi-origin professors](../README.md). Most represented: Brown University (6), University of Arizona (5), University of Pittsburgh-Pittsburgh Campus (4).
+**194 faculty of Bangladeshi origin** in medicine and health sciences at US and Canadian universities (181 in the US, 13 in Canada), part of the [list of 1,434 Bangladeshi-origin professors](../README.md). Most represented: Brown University (6), University of Arizona (5), Augusta University (4).
 
 Each name links to the person's official profile page where one is known. [All departments](README.md) · [Download the full CSV](../data/faculty.csv) · [Request a correction or removal](../CORRECTIONS.md)
 
@@ -20,7 +20,7 @@ Each name links to the person's official profile page where one is known. [All d
 - [Pediatrics](#pediatrics) (3)
 - [Physiology](#physiology) (3)
 - [Psychiatry](#psychiatry) (3)
-- [Other departments](#other-departments) (115)
+- [Other departments](#other-departments) (116)
 
 ## Medicine
 
@@ -174,6 +174,7 @@ Each name links to the person's official profile page where one is known. [All d
 
 | Name | University | Department | Title | Bangladeshi undergraduate |
 |---|---|---|---|---|
+| [Ali S. Arbab](https://orcid.org/0000-0003-2902-3671) | Augusta University | Geaorgia Cancer Center | Professor | Bangladesh Medical University |
 | [Biplab Datta](https://jagwire.augusta.edu/experts/profiles/?username=biplab.dattaphd) | Augusta University | Department of Health Management, Economics, and Policy | Assistant Professor, Department of Health Management, Economics, and Policy | University of Dhaka |
 | [Imran Parvez](https://orcid.org/0009-0007-9802-9942) | Augusta University | Department of Biostatistics, Data Science, and Epidemiology | Assistant Professor | Jahangirnagar University |
 | [K.M. Islam](https://www.augusta.edu/faculty/directory/view.php?id=KISLAM) | Augusta University | Department of Biostatistics, Data Science, & Epidemiology | Professor | University of Dhaka |

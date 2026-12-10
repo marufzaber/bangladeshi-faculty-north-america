@@ -1,6 +1,6 @@
-# Bangladeshi Professors in the USA and Canada: 1,426 Bangladeshi-Origin Faculty
+# Bangladeshi Professors in the USA and Canada: 1,434 Bangladeshi-Origin Faculty
 
-A public, evidence-backed list of **1,426 Bangladeshi-origin professors and faculty** at **556 universities** in the United States and Canada (1,304 in the US, 122 in Canada), compiled from public university web pages in November–December 2026. It covers Bangladeshi-American and Bangladeshi-Canadian academics in engineering, computer science, medicine, the sciences, business and the social sciences, including alumni of BUET, the University of Dhaka and other Bangladeshi universities.
+A public, evidence-backed list of **1,434 Bangladeshi-origin professors and faculty** at **560 universities** in the United States and Canada (1,312 in the US, 122 in Canada), compiled from public university web pages in November–December 2026. It covers Bangladeshi-American and Bangladeshi-Canadian academics in engineering, computer science, medicine, the sciences, business and the social sciences, including alumni of BUET, the University of Dhaka and other Bangladeshi universities.
 
 **→ [Browse by department](departments/README.md) · [Browse the full list](data/browse/) · [Download faculty.csv](data/faculty.csv) · [US universities ranked](data/us_universities.csv) · [How it was built](METHODOLOGY.md) · [Request a correction or removal](CORRECTIONS.md)**
 
@@ -8,23 +8,23 @@ Every row links to the public page (`evidence_url`) that supports it, so anyone 
 
 ## Browse by department
 
-- [Engineering](departments/engineering.md) (408)
-- [Computer Science](departments/computer-science.md) (327)
-- [Medicine and Health Sciences](departments/medicine-and-health.md) (193)
-- [Natural Sciences (Physics, Chemistry, Biology, Mathematics, ...)](departments/natural-sciences.md) (177)
-- [Business, Economics and Finance](departments/business.md) (125)
-- [Social Sciences](departments/social-sciences.md) (96)
+- [Engineering](departments/engineering.md) (410)
+- [Computer Science](departments/computer-science.md) (330)
+- [Medicine and Health Sciences](departments/medicine-and-health.md) (194)
+- [Natural Sciences (Physics, Chemistry, Biology, Mathematics, ...)](departments/natural-sciences.md) (178)
+- [Business, Economics and Finance](departments/business.md) (126)
+- [Social Sciences](departments/social-sciences.md) (97)
 - [Humanities](departments/humanities.md) (27)
 - [Education and Law](departments/education-and-law.md) (9)
-- [Other Fields](departments/other-fields.md) (64)
+- [Other Fields](departments/other-fields.md) (63)
 
 ## At a glance
 
 | | |
 |---|---|
-| Faculty | **1,426** (1,304 in the US, 122 in Canada) |
-| Universities | 556 |
-| Tenure-track / tenured professors | 1,232 |
+| Faculty | **1,434** (1,312 in the US, 122 in Canada) |
+| Universities | 560 |
+| Tenure-track / tenured professors | 1,240 |
 | Research, clinical or teaching professors and full-time lecturers | 194 |
 
 ## US universities with the most Bangladeshi-origin faculty
@@ -59,13 +59,13 @@ Every row links to the public page (`evidence_url`) that supports it, so anyone 
 | 20 | University of Alabama at Birmingham | Alabama | 8 |
 | 20 | University of South Florida | Florida | 8 |
 
-The full ranking of all 513 US universities is in [`data/us_universities.csv`](data/us_universities.csv). Universities with equal counts share a rank. Counts are what public pages show: universities that block automated access are under-counted (see [Limits](#limits)).
+The full ranking of all 517 US universities is in [`data/us_universities.csv`](data/us_universities.csv). Universities with equal counts share a rank. Counts are what public pages show: universities that block automated access are under-counted (see [Limits](#limits)).
 
 ## Charts
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="charts/undergrad-top10-dark.svg">
-  <img src="charts/undergrad-top10-light.svg" alt="Top 10 Bangladeshi universities for the undergraduate degree, led by Bangladesh University of Engineering and Technology (398), University of Dhaka (318), Khulna University of Engineering and Technology (61)" width="760">
+  <img src="charts/undergrad-top10-light.svg" alt="Top 10 Bangladeshi universities for the undergraduate degree, led by Bangladesh University of Engineering and Technology (402), University of Dhaka (320), Khulna University of Engineering and Technology (61)" width="760">
 </picture>
 
 <picture>
@@ -80,17 +80,17 @@ The full ranking of all 513 US universities is in [`data/us_universities.csv`](d
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="charts/field-dark.svg">
-  <img src="charts/field-light.svg" alt="Faculty by field, led by Engineering (408), Computer Science (327)" width="760">
+  <img src="charts/field-light.svg" alt="Faculty by field, led by Engineering (410), Computer Science (330)" width="760">
 </picture>
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="charts/states-top10-dark.svg">
-  <img src="charts/states-top10-light.svg" alt="Top 10 states and provinces, led by Texas (188), New York (65), California (58)" width="760">
+  <img src="charts/states-top10-light.svg" alt="Top 10 states and provinces, led by Texas (188), New York (66), California (58)" width="760">
 </picture>
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="charts/undergrad-public-top10-dark.svg">
-  <img src="charts/undergrad-public-top10-light.svg" alt="Top 10 Bangladeshi public universities for the undergraduate degree, led by Bangladesh University of Engineering and Technology (398), University of Dhaka (318)" width="760">
+  <img src="charts/undergrad-public-top10-light.svg" alt="Top 10 Bangladeshi public universities for the undergraduate degree, led by Bangladesh University of Engineering and Technology (402), University of Dhaka (320)" width="760">
 </picture>
 
 <picture>

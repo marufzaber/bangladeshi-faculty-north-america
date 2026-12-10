@@ -1,6 +1,6 @@
 # Bangladeshi-Origin Engineering Professors in the US and Canada
 
-**408 faculty of Bangladeshi origin** in engineering at US and Canadian universities (375 in the US, 33 in Canada), part of the [list of 1,426 Bangladeshi-origin professors](../README.md). Most represented: The University of Texas at Arlington (8), University of North Carolina at Charlotte (8), The University of Texas at El Paso (7).
+**410 faculty of Bangladeshi origin** in engineering at US and Canadian universities (377 in the US, 33 in Canada), part of the [list of 1,434 Bangladeshi-origin professors](../README.md). Most represented: The University of Texas at Arlington (8), University of North Carolina at Charlotte (8), The University of Texas at El Paso (7).
 
 Each name links to the person's official profile page where one is known. [All departments](README.md) · [Download the full CSV](../data/faculty.csv) · [Request a correction or removal](../CORRECTIONS.md)
 
@@ -8,7 +8,7 @@ Each name links to the person's official profile page where one is known. [All d
 
 - [Electrical and Computer Engineering](#electrical-and-computer-engineering) (63)
 - [Mechanical Engineering](#mechanical-engineering) (35)
-- [Engineering](#engineering) (22)
+- [Engineering](#engineering) (24)
 - [Civil Engineering](#civil-engineering) (12)
 - [Electrical Engineering](#electrical-engineering) (11)
 - [Civil and Environmental Engineering](#civil-and-environmental-engineering) (10)
@@ -151,6 +151,7 @@ Each name links to the person's official profile page where one is known. [All d
 | [Himadri Sen Gupta](http://www.h-gupta.com) | Colorado State University Pueblo | School of Engineering | Assistant Professor | Khulna University of Engineering and Technology |
 | [Arin Dutta](https://hesston.edu/about/leadership-faculty-and-staff/faculty-and-staff-directory/arin-dutta) | Hesston College | Engineering | Engineering Professor | University of Dhaka |
 | [Suvagata Chakraborty](https://hesston.edu/about/leadership-faculty-and-staff/faculty-and-staff-directory/suvagata-chakraborty) | Hesston College | Engineering | Engineering Professor | American International University-Bangladesh |
+| [Sheikh Fahad Ferdous](https://ieomsociety.org/brazil2025/global-engineering-education/) | Indiana State University | Engineering | Assistant Professor | Bangladesh University of Engineering and Technology |
 | [Mahbub R Choudhury](https://manhattan.edu/directory/mahbub.choudhury) | Manhattan University | School of Engineering | Assistant Professor | Bangladesh University of Engineering and Technology |
 | [Mohammed Noor-A-Alam](https://www.marian.edu/directory/mohammed-noor-a-alam.php) | Marian University (IN) | Engineering | Assistant Professor of Chemical Engineering | Shahjalal University of Science and Technology |
 | [Mohammad Nasfikur R Khan](https://directory.msutexas.edu/users/mohammadkhan) | Midwestern State University | Engineering | Associate Professor | Sheffield Hallam University, UK |
@@ -158,6 +159,7 @@ Each name links to the person's official profile page where one is known. [All d
 | [M. Shariful Islam](https://scsu.edu/faculty/m_shariful_islam.php) | South Carolina State University | Engineering | Assistant Professor of Civil Engineering |  |
 | [Md. Mahmud Hasan Mamun, Ph.D.](https://scsu.edu/faculty/m_mamun.php) | South Carolina State University | Engineering | Assistant Professor | Rajshahi University of Engineering and Technology |
 | [MD Jahedul Alam](https://orcid.org/0000-0003-4608-0109) | St. Francis Xavier University | Engineering | Assistant Professor | Bangladesh University of Engineering and Technology |
+| [Faruq Siddiqui](https://www.swarthmore.edu/news-events/swarthmore-bids-farewell-to-10-retiring-faculty-members) | Swarthmore College | Engineering | Professor of Engineering | Bangladesh University of Engineering and Technology |
 | [Fatick Nath](https://facultyprofiles.tamiu.edu/faculty.aspx?email=fatick.nath@tamiu.edu) | Texas A & M International University | School of Engineering | Associate Professor | Bangladesh University of Engineering and Technology |
 | [Muhammad Z. Hasan](https://facultyprofiles.tamiu.edu/faculty.aspx?email=muhammad.hasan@tamiu.edu) | Texas A & M International University | School of Engineering | Associate Professor of Computer Engineering | Bangladesh University of Engineering and Technology |
 | [Dev Shrestha](https://orcid.org/0000-0002-2156-023X) | University of Idaho | Engineering | Chemical and Biological Engineering Department Chair and Professor | Bangladesh Agricultural University |

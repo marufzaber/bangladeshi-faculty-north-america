@@ -1,13 +1,13 @@
 # Bangladeshi-Origin Business, Economics and Finance Professors in the US and Canada
 
-**125 faculty of Bangladeshi origin** in business, economics and finance at US and Canadian universities (103 in the US, 22 in Canada), part of the [list of 1,426 Bangladeshi-origin professors](../README.md). Most represented: Cape Breton University (4), Alabama A & M University (4), Morgan State University (4).
+**126 faculty of Bangladeshi origin** in business, economics and finance at US and Canadian universities (104 in the US, 22 in Canada), part of the [list of 1,434 Bangladeshi-origin professors](../README.md). Most represented: Cape Breton University (4), Alabama A & M University (4), Morgan State University (4).
 
 Each name links to the person's official profile page where one is known. [All departments](README.md) · [Download the full CSV](../data/faculty.csv) · [Request a correction or removal](../CORRECTIONS.md)
 
 ## Departments
 
 - [Accounting and Finance](#accounting-and-finance) (9)
-- [Business Administration](#business-administration) (8)
+- [Business Administration](#business-administration) (9)
 - [Business](#business) (7)
 - [Finance](#finance) (4)
 - [Management](#management) (4)
@@ -36,6 +36,7 @@ Each name links to the person's official profile page where one is known. [All d
 | Name | University | Department | Title | Bangladeshi undergraduate |
 |---|---|---|---|---|
 | [Riaheen Farzana](https://catalog.converse.edu/sites/default/files/pdf/academic_page/associate-professors-assistant-professors-instructors-and-librarians.pdf) | Converse University | Business Administration | Assistant Professor of Business Administration | University of Dhaka |
+| [Farzana Mahbub](https://www.easternuni.edu.bd/profile/farzana-mahbub) | Eastern University | Department of Business Administration | Associate Professor | University of Dhaka |
 | [AKM Shahidullah](https://orcid.org/0000-0002-0045-8543) | Memorial University of Newfoundland and Labrador | Business Administration | Assistant Professor |  |
 | [Samina Saifuddin](https://www.morgan.edu/business-administration/faculty-and-staff/samina-saifuddin) | Morgan State University | Business Administration | Associate Professor | University of Dhaka |
 | [Shimi Naurin Ahmad](https://www.morgan.edu/business-administration/faculty-and-staff/shimi-ahmad) | Morgan State University | Business Administration | Associate Professor | Rajshahi University of Engineering and Technology |
@@ -150,7 +151,7 @@ Each name links to the person's official profile page where one is known. [All d
 | [Towhidul Hoque](https://business.rice.edu/person/towhidul-hoque) | Rice University | Department | Lecturer in Strategy | University of Chittagong |
 | [Mahfuja Malik](https://www.sacredheart.edu/phonebook/mahfuja-malik.php) | Sacred Heart University | Accounting & Information Systems | Professor | University of Dhaka |
 | [Sohel Ahmad](https://www.stcloudstate.edu/management/faculty-staff.aspx) | Saint Cloud State University | Management (Herberger Business School) | Professor | Bangladesh Institute of Technology |
-| [Faisal M. Rahman](https://www.sxu.edu/directory/gsm/faisal-rahman.html) | Saint Xavier University | Graham School of Management | Professor | University of Dhaka |
+| [Faisal M. Rahman](https://news.wttw.com/sites/default/files/Dr.%20Faisal%20Rahman%20Bio.txt) | Saint Xavier University | Graham School of Management | Professor | University of Dhaka |
 | [Mithila Guha](https://www.sjsu.edu/people/mithila.guha/index.html) | San Jose State University | Lucas College and Graduate School of Business | Assistant Professor | University of Dhaka |
 | [md Moniruzzaman](https://orcid.org/0009-0005-6185-3087) | Seattle University | Albers School of Management | Assistant Teaching Professor | Bangladesh University of Engineering and Technology |
 | [Nazmul Rony](https://www.sru.edu/academics/colleges-and-departments/cob/departments/strategic-communication-and-media/faculty) | Slippery Rock University of Pennsylvania | Strategic Communication and Media | Associate Professor | University of Dhaka |

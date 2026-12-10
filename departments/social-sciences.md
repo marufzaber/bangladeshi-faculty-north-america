@@ -1,12 +1,12 @@
 # Bangladeshi-Origin Social Sciences Professors in the US and Canada
 
-**96 faculty of Bangladeshi origin** in social sciences at US and Canadian universities (86 in the US, 10 in Canada), part of the [list of 1,426 Bangladeshi-origin professors](../README.md). Most represented: Texas A & M International University (3), University of New Mexico-Main Campus (3), The University of British Columbia (2).
+**97 faculty of Bangladeshi origin** in social sciences at US and Canadian universities (87 in the US, 10 in Canada), part of the [list of 1,434 Bangladeshi-origin professors](../README.md). Most represented: Texas A & M International University (3), University of New Mexico-Main Campus (3), The University of British Columbia (2).
 
 Each name links to the person's official profile page where one is known. [All departments](README.md) · [Download the full CSV](../data/faculty.csv) · [Request a correction or removal](../CORRECTIONS.md)
 
 ## Departments
 
-- [Economics](#economics) (26)
+- [Economics](#economics) (27)
 - [Communication](#communication) (4)
 - [Sociology](#sociology) (4)
 - [Communication Studies](#communication-studies) (3)
@@ -45,6 +45,7 @@ Each name links to the person's official profile page where one is known. [All d
 | [Fahad Khalil](https://econ.washington.edu/people/fahad-khalil) | University of Washington-Seattle Campus | Economics | Castor Professor of Economics | University of Dhaka |
 | [Israt Jahan](https://www.uwlax.edu/profile/ijahan) | University of Wisconsin-La Crosse | Economics | Assistant Professor | University of Dhaka |
 | [Eskander Alvi](https://wmich.edu/economics/directory/alvi) | Western Michigan University | Department of Economics | Professor of Economics | University of Dhaka |
+| [Sonia Manzoor](https://www.wcmo.edu/fac-staff/sonia-manzoor.html) | Westminster College (MO) | Economics | McClure-Whitmarsh-Endowed Associate Professor in Economics | University of Dhaka |
 
 ## Communication
 
@@ -103,7 +104,7 @@ Each name links to the person's official profile page where one is known. [All d
 | [N H Manzur E Maula](https://www.arcadia.edu/faculty-and-staff/n-h-manzur-e-maula/) | Arcadia University | School of Global Business | Assistant Professor of Economics |  |
 | [Md Mohsan Khudri](https://orcid.org/0000-0003-4960-2259) | Austin College | Economics and Business Administration | Assistant Professor | University of Dhaka |
 | [Mohammed Waheeduzzaman](https://www.apsu.edu/academic-affairs/faculty/faculty_directory/current_full_time_faculty/index.php) | Austin Peay State University | Political Science and Public Management | Professor of Political Science and Public Management | University of Dhaka |
-| [Towhid Mahmood](https://www.apsu.edu/directory/faculty/mahmoodt.php) | Austin Peay State University | Accounting, Finance, & Economics | Assistant Professor | University of Dhaka |
+| [Towhid Mahmood](https://www.apsu.edu/directory/faculty/mahmoodt.php) | Austin Peay State University | Accounting, Finance, & Economics | Assistant Professor of Economics | University of Dhaka |
 | [Nafisa Halim](https://www.bu.edu/sph/profile/nafisa-halim/) | Boston University | Global Health | Associate Professor | University of Dhaka |
 | [Md Abu Naser](https://www.csub.edu/comm/communications-about-us.shtml) | California State University-Bakersfield | Communications | Associate Professor | University of Dhaka |
 | [Shafiq Rahman](https://www.csusb.edu/profile/shafiqur.rahman) | California State University-San Bernardino | Communication & Media | Professor | University of Dhaka |
