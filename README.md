@@ -1,6 +1,6 @@
-# Bangladeshi Professors in the USA and Canada: 1,434 Bangladeshi-Origin Faculty
+# Bangladeshi Professors in the USA and Canada: 1,437 Bangladeshi-Origin Faculty
 
-A public, evidence-backed list of **1,434 Bangladeshi-origin professors and faculty** at **560 universities** in the United States and Canada (1,312 in the US, 122 in Canada), compiled from public university web pages in November–December 2026. It covers Bangladeshi-American and Bangladeshi-Canadian academics in engineering, computer science, medicine, the sciences, business and the social sciences, including alumni of BUET, the University of Dhaka and other Bangladeshi universities.
+A public, evidence-backed list of **1,437 Bangladeshi-origin professors and faculty** at **560 universities** in the United States and Canada (1,315 in the US, 122 in Canada), compiled from public university web pages in November–December 2026. It covers Bangladeshi-American and Bangladeshi-Canadian academics in engineering, computer science, medicine, the sciences, business and the social sciences, including alumni of BUET, the University of Dhaka and other Bangladeshi universities.
 
 **→ [Browse by department](departments/README.md) · [Browse the full list](data/browse/) · [Download faculty.csv](data/faculty.csv) · [US universities ranked](data/us_universities.csv) · [How it was built](METHODOLOGY.md) · [Request a correction or removal](CORRECTIONS.md)**
 
@@ -11,8 +11,8 @@ Every row links to the public page (`evidence_url`) that supports it, so anyone 
 - [Engineering](departments/engineering.md) (410)
 - [Computer Science](departments/computer-science.md) (330)
 - [Medicine and Health Sciences](departments/medicine-and-health.md) (194)
-- [Natural Sciences (Physics, Chemistry, Biology, Mathematics, ...)](departments/natural-sciences.md) (178)
-- [Business, Economics and Finance](departments/business.md) (126)
+- [Natural Sciences (Physics, Chemistry, Biology, Mathematics, ...)](departments/natural-sciences.md) (180)
+- [Business, Economics and Finance](departments/business.md) (127)
 - [Social Sciences](departments/social-sciences.md) (97)
 - [Humanities](departments/humanities.md) (27)
 - [Education and Law](departments/education-and-law.md) (9)
@@ -22,9 +22,9 @@ Every row links to the public page (`evidence_url`) that supports it, so anyone 
 
 | | |
 |---|---|
-| Faculty | **1,434** (1,312 in the US, 122 in Canada) |
+| Faculty | **1,437** (1,315 in the US, 122 in Canada) |
 | Universities | 560 |
-| Tenure-track / tenured professors | 1,240 |
+| Tenure-track / tenured professors | 1,243 |
 | Research, clinical or teaching professors and full-time lecturers | 194 |
 
 ## US universities with the most Bangladeshi-origin faculty
@@ -40,24 +40,17 @@ Every row links to the public page (`evidence_url`) that supports it, so anyone 
 | 5 | Texas State University | Texas | 11 |
 | 5 | The University of Texas at El Paso | Texas | 11 |
 | 5 | University of Missouri-Columbia | Missouri | 11 |
+| 10 | Augusta University | Georgia | 10 |
 | 10 | Florida International University | Florida | 10 |
 | 10 | University of North Carolina at Charlotte | North Carolina | 10 |
-| 12 | Auburn University | Alabama | 9 |
-| 12 | George Mason University | Virginia | 9 |
-| 12 | Lamar University | Texas | 9 |
-| 12 | Louisiana State University and Agricultural & Mechanical College | Louisiana | 9 |
-| 12 | The University of Texas at Dallas | Texas | 9 |
-| 12 | University of Houston | Texas | 9 |
-| 12 | University of Wisconsin-Green Bay | Wisconsin | 9 |
-| 12 | Wayne State University | Michigan | 9 |
-| 20 | North Carolina A & T State University | North Carolina | 8 |
-| 20 | Tennessee State University | Tennessee | 8 |
-| 20 | Texas A & M International University | Texas | 8 |
-| 20 | Texas Tech University | Texas | 8 |
-| 20 | The University of Alabama | Alabama | 8 |
-| 20 | The University of Texas at Tyler | Texas | 8 |
-| 20 | University of Alabama at Birmingham | Alabama | 8 |
-| 20 | University of South Florida | Florida | 8 |
+| 13 | Auburn University | Alabama | 9 |
+| 13 | George Mason University | Virginia | 9 |
+| 13 | Lamar University | Texas | 9 |
+| 13 | Louisiana State University and Agricultural & Mechanical College | Louisiana | 9 |
+| 13 | The University of Texas at Dallas | Texas | 9 |
+| 13 | University of Houston | Texas | 9 |
+| 13 | University of Wisconsin-Green Bay | Wisconsin | 9 |
+| 13 | Wayne State University | Michigan | 9 |
 
 The full ranking of all 517 US universities is in [`data/us_universities.csv`](data/us_universities.csv). Universities with equal counts share a rank. Counts are what public pages show: universities that block automated access are under-counted (see [Limits](#limits)).
 
@@ -65,7 +58,7 @@ The full ranking of all 517 US universities is in [`data/us_universities.csv`](d
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="charts/undergrad-top10-dark.svg">
-  <img src="charts/undergrad-top10-light.svg" alt="Top 10 Bangladeshi universities for the undergraduate degree, led by Bangladesh University of Engineering and Technology (402), University of Dhaka (320), Khulna University of Engineering and Technology (61)" width="760">
+  <img src="charts/undergrad-top10-light.svg" alt="Top 10 Bangladeshi universities for the undergraduate degree, led by Bangladesh University of Engineering and Technology (402), University of Dhaka (322), Khulna University of Engineering and Technology (61)" width="760">
 </picture>
 
 <picture>
@@ -90,7 +83,7 @@ The full ranking of all 517 US universities is in [`data/us_universities.csv`](d
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="charts/undergrad-public-top10-dark.svg">
-  <img src="charts/undergrad-public-top10-light.svg" alt="Top 10 Bangladeshi public universities for the undergraduate degree, led by Bangladesh University of Engineering and Technology (402), University of Dhaka (320)" width="760">
+  <img src="charts/undergrad-public-top10-light.svg" alt="Top 10 Bangladeshi public universities for the undergraduate degree, led by Bangladesh University of Engineering and Technology (402), University of Dhaka (322)" width="760">
 </picture>
 
 <picture>

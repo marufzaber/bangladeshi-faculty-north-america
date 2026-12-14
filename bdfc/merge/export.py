@@ -565,6 +565,25 @@ def inst_labels(con: sqlite3.Connection) -> dict[str, str]:
     return _INST_LABELS
 
 
+def canonical_inst(con: sqlite3.Connection, inst_id: str | None, profile: str | None) -> str | None:
+    """QA 2026-12-10: (a) an IPEDS '<Parent>-Online' unit sharing the parent's domain is the parent; (b) a row whose
+    profile page sits on another institution's domain belongs to that institution (Suman Kundu: his PhD school was
+    the row's home, the profile is kwu.edu)."""
+    if not inst_id:
+        return inst_id
+    m = _inst_matcher(con)
+    name = m.names.get(inst_id, "")
+    if name.endswith(" online"):
+        parent = m.by_name.get(name[: -len(" online")])
+        if parent and parent != inst_id and m.domains.get(parent) and m.domains.get(parent) == m.domains.get(inst_id):
+            inst_id = parent
+    if profile:
+        other = m.match_domain(profile)
+        if other and other != inst_id and not (m.domains.get(inst_id, set()) & m.domains.get(other, set())):
+            inst_id = other
+    return inst_id
+
+
 def person_row(con: sqlite3.Connection, p: dedupe.Person, appts: list[dict]) -> dict:
     prim = p.primary
     inst = con.execute("SELECT name, country FROM institutions WHERE inst_id=?", (prim["inst_id"],)).fetchone()
@@ -638,6 +657,10 @@ def person_row(con: sqlite3.Connection, p: dedupe.Person, appts: list[dict]) -> 
     profile, ejy, ejs = enrich_row(con, p, r, inst_id, ev_url, profile, need_jy=jy is None)
     if jy is None and ejy:
         jy, js = ejy, ejs
+    new_id = canonical_inst(con, inst_id, profile)
+    if new_id != inst_id:
+        inst_id = new_id
+        inst = con.execute("SELECT name, country FROM institutions WHERE inst_id=?", (inst_id,)).fetchone()
     r.update(
         name=person_name(p),
         country=inst["country"] if inst else "",
@@ -708,8 +731,15 @@ def merge_identical_names(faculty: list[dict], out: Path) -> tuple[list[dict], i
     twice, two OpenAlex ids), unless their ORCIDs differ. The row with a university profile page stays; its blanks
     are filled from the other row, and the stronger origin_basis wins."""
     groups: dict[tuple, list[dict]] = {}
+    by_page: dict[tuple, tuple] = {}   # (institution, profile page) -> the group key of its first row
     for r in faculty:
-        groups.setdefault((r["name"], r["institution"]), []).append(r)
+        page = (r["profile_url"] or "").strip().rstrip("/").lower()
+        key = (r["name"], r["institution"])
+        if page:   # same institution + same person page + compatible names: one person under two spellings
+            first = by_page.setdefault((r["institution"], page), key)
+            if first != key and dedupe.compatible_names(first[0], r["name"], page=True):
+                key = first
+        groups.setdefault(key, []).append(r)
     gone, log = set(), []
     for rows in groups.values():
         if len(rows) < 2:

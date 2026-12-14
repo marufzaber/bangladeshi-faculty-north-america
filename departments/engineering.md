@@ -1,6 +1,6 @@
 # Bangladeshi-Origin Engineering Professors in the US and Canada
 
-**410 faculty of Bangladeshi origin** in engineering at US and Canadian universities (377 in the US, 33 in Canada), part of the [list of 1,434 Bangladeshi-origin professors](../README.md). Most represented: The University of Texas at Arlington (8), University of North Carolina at Charlotte (8), The University of Texas at El Paso (7).
+**410 faculty of Bangladeshi origin** in engineering at US and Canadian universities (377 in the US, 33 in Canada), part of the [list of 1,437 Bangladeshi-origin professors](../README.md). Most represented: The University of Texas at Arlington (8), University of North Carolina at Charlotte (8), The University of Texas at El Paso (7).
 
 Each name links to the person's official profile page where one is known. [All departments](README.md) · [Download the full CSV](../data/faculty.csv) · [Request a correction or removal](../CORRECTIONS.md)
 

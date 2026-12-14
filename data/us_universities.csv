@@ -8,34 +8,34 @@ rank,institution,state,type,faculty
 5,Texas State University,Texas,R2,11
 5,The University of Texas at El Paso,Texas,R1,11
 5,University of Missouri-Columbia,Missouri,R1,11
+10,Augusta University,Georgia,R2,10
 10,Florida International University,Florida,R1,10
 10,University of North Carolina at Charlotte,North Carolina,R1,10
-12,Auburn University,Alabama,R1,9
-12,George Mason University,Virginia,R1,9
-12,Lamar University,Texas,R2,9
-12,Louisiana State University and Agricultural & Mechanical College,Louisiana,R1,9
-12,The University of Texas at Dallas,Texas,R1,9
-12,University of Houston,Texas,R1,9
-12,University of Wisconsin-Green Bay,Wisconsin,Other,9
-12,Wayne State University,Michigan,R1,9
-20,North Carolina A & T State University,North Carolina,R2,8
-20,Tennessee State University,Tennessee,R2,8
-20,Texas A & M International University,Texas,Other,8
-20,Texas Tech University,Texas,R1,8
-20,The University of Alabama,Alabama,R1,8
-20,The University of Texas at Tyler,Texas,R2,8
-20,University of Alabama at Birmingham,Alabama,R1,8
-20,University of South Florida,Florida,R1,8
-28,Augusta University,Georgia,R2,7
-28,Austin Peay State University,Tennessee,Other,7
-28,Indiana University-Indianapolis,Indiana,R1,7
-28,Morgan State University,Maryland,R2,7
-28,Tuskegee University,Alabama,Other,7
-28,University of Arizona,Arizona,R1,7
-28,University of Central Florida,Florida,R1,7
-28,University of Florida,Florida,R1,7
-28,University of Houston-Clear Lake,Texas,Other,7
-28,University of Illinois Urbana-Champaign,Illinois,R1,7
+13,Auburn University,Alabama,R1,9
+13,George Mason University,Virginia,R1,9
+13,Lamar University,Texas,R2,9
+13,Louisiana State University and Agricultural & Mechanical College,Louisiana,R1,9
+13,The University of Texas at Dallas,Texas,R1,9
+13,University of Houston,Texas,R1,9
+13,University of Wisconsin-Green Bay,Wisconsin,Other,9
+13,Wayne State University,Michigan,R1,9
+21,North Carolina A & T State University,North Carolina,R2,8
+21,Tennessee State University,Tennessee,R2,8
+21,Texas A & M International University,Texas,Other,8
+21,Texas Tech University,Texas,R1,8
+21,The University of Alabama,Alabama,R1,8
+21,The University of Texas at Tyler,Texas,R2,8
+21,University of Alabama at Birmingham,Alabama,R1,8
+21,University of South Florida,Florida,R1,8
+29,Austin Peay State University,Tennessee,Other,7
+29,Indiana University-Indianapolis,Indiana,R1,7
+29,Morgan State University,Maryland,R2,7
+29,Tuskegee University,Alabama,Other,7
+29,University of Arizona,Arizona,R1,7
+29,University of Central Florida,Florida,R1,7
+29,University of Florida,Florida,R1,7
+29,University of Houston-Clear Lake,Texas,Other,7
+29,University of Illinois Urbana-Champaign,Illinois,R1,7
 38,Brown University,Rhode Island,R1,6
 38,Howard University,District of Columbia,R1,6
 38,Minnesota State University-Mankato,Minnesota,Other,6

@@ -1,16 +1,16 @@
 # Bangladeshi-Origin Natural Sciences (Physics, Chemistry, Biology, Mathematics, ...) Professors in the US and Canada
 
-**178 faculty of Bangladeshi origin** in natural sciences at US and Canadian universities (168 in the US, 10 in Canada), part of the [list of 1,434 Bangladeshi-origin professors](../README.md). Most represented: Kennesaw State University (4), Tennessee State University (4), Texas Tech University (4).
+**180 faculty of Bangladeshi origin** in natural sciences at US and Canadian universities (170 in the US, 10 in Canada), part of the [list of 1,437 Bangladeshi-origin professors](../README.md). Most represented: Augusta University (4), Kennesaw State University (4), Tennessee State University (4).
 
 Each name links to the person's official profile page where one is known. [All departments](README.md) · [Download the full CSV](../data/faculty.csv) · [Request a correction or removal](../CORRECTIONS.md)
 
 ## Departments
 
+- [Mathematics](#mathematics) (12)
 - [Chemistry](#chemistry) (11)
-- [Mathematics](#mathematics) (11)
 - [Biology](#biology) (9)
 - [Physics](#physics) (9)
-- [Chemistry and Biochemistry](#chemistry-and-biochemistry) (6)
+- [Chemistry and Biochemistry](#chemistry-and-biochemistry) (7)
 - [Natural Sciences](#natural-sciences) (6)
 - [Mathematics and Statistics](#mathematics-and-statistics) (5)
 - [Mathematical Sciences](#mathematical-sciences) (4)
@@ -22,6 +22,23 @@ Each name links to the person's official profile page where one is known. [All d
 - [Geosciences](#geosciences) (3)
 - [Plant Sciences](#plant-sciences) (3)
 - [Other departments](#other-departments) (96)
+
+## Mathematics
+
+| Name | University | Department | Title | Bangladeshi undergraduate |
+|---|---|---|---|---|
+| [Md Nahid Hasan](https://www.augusta.edu/faculty/directory/view.php?id=MHASAN1) | Augusta University | Mathematics | Associate Professor | University of Dhaka |
+| [Sankar Sikder](https://www.augusta.edu/faculty/directory/view.php?id=SSIKDER) | Augusta University | Mathematics | Assistant Professor | University of Dhaka |
+| [Jenita Jahangir](https://www.apsu.edu/academic-affairs/faculty/faculty_directory/current_full_time_faculty/index.php) | Austin Peay State University | Mathematics | Assistant Professor of Mathematics |  |
+| [Neerob Basak](https://orcid.org/0009-0004-6177-5798) | East Carolina University | Mathematics | Teaching Assistant Professor |  |
+| [Farzana Hussain](https://htu.edu/staff/dr-farzanahussain/) | Huston-Tillotson University | Mathematics | Professor and Chair | Shahjalal University of Science and Technology |
+| [Md Shah Alam](https://orcid.org/0009-0004-3765-4953) | Huston-Tillotson University | Department of Mathematics | Assistant Professor of Mathematics | University of Dhaka |
+| [Md Masud Rana](https://sites.google.com/view/mrana/home) | Kennesaw State University | Mathematics | Assistant Professor of Mathematics | University of Dhaka |
+| [Anwar Hossain](https://www.nmt.edu/academics/math/faculty/ahossain.php) | New Mexico Institute of Mining and Technology | Mathematics | Professor | Jahangirnagar University |
+| [Saleh Tanveer](https://math.osu.edu/people/tanveer.1) | Ohio State University-Main Campus | Mathematics | Professor | Pomona College |
+| [Mohammad Hassan Murad](https://orcid.org/0000-0002-8293-5242) | The University of Texas at Arlington | Mathematics | Assistant Professor of Instruction | University of Chittagong |
+| [Muhammad Mohebujjaman](https://mohebujjaman.github.io/) | University of Alabama at Birmingham | Department of Mathematics | Assistant Professor | University of Dhaka |
+| [Md Sazib Hasan](https://math.utahtech.edu/faculty/md-sazib-hasan/) | Utah Tech University | Mathematics | Associate Professor | University of Dhaka |
 
 ## Chemistry
 
@@ -38,22 +55,6 @@ Each name links to the person's official profile page where one is known. [All d
 | [Pradip Bhowmik](https://www.unlv.edu/people/pradip-bhowmik) | University of Nevada-Las Vegas | Chemistry | Professor, Organic & Polymer Chemistry | University of Dhaka |
 | [Md Motiur Mazumder](https://chemistry.utahtech.edu/motiur-mazumder/) | Utah Tech University | Chemistry | Assistant Professor of Chemistry | Shahjalal University of Science and Technology |
 | [Dalia Biswas](https://www.whitman.edu/academics/majors-and-programs/chemistry/faculty-and-staff/dalia-biswas) | Whitman College | Chemistry | Associate Professor of Chemistry and Paul Garrett Fellow | Jahangirnagar University |
-
-## Mathematics
-
-| Name | University | Department | Title | Bangladeshi undergraduate |
-|---|---|---|---|---|
-| [Sankar Sikder](https://www.augusta.edu/faculty/directory/view.php?id=SSIKDER) | Augusta University | Mathematics | Assistant Professor | University of Dhaka |
-| [Jenita Jahangir](https://www.apsu.edu/academic-affairs/faculty/faculty_directory/current_full_time_faculty/index.php) | Austin Peay State University | Mathematics | Assistant Professor of Mathematics |  |
-| [Neerob Basak](https://orcid.org/0009-0004-6177-5798) | East Carolina University | Mathematics | Teaching Assistant Professor |  |
-| [Farzana Hussain](https://htu.edu/staff/dr-farzanahussain/) | Huston-Tillotson University | Mathematics | Professor and Chair | Shahjalal University of Science and Technology |
-| [Md Shah Alam](https://orcid.org/0009-0004-3765-4953) | Huston-Tillotson University | Department of Mathematics | Assistant Professor of Mathematics | University of Dhaka |
-| [Md Masud Rana](https://sites.google.com/view/mrana/home) | Kennesaw State University | Mathematics | Assistant Professor of Mathematics | University of Dhaka |
-| [Anwar Hossain](https://www.nmt.edu/academics/math/faculty/ahossain.php) | New Mexico Institute of Mining and Technology | Mathematics | Professor | Jahangirnagar University |
-| [Saleh Tanveer](https://math.osu.edu/people/tanveer.1) | Ohio State University-Main Campus | Mathematics | Professor | Pomona College |
-| [Mohammad Hassan Murad](https://orcid.org/0000-0002-8293-5242) | The University of Texas at Arlington | Mathematics | Assistant Professor of Instruction | University of Chittagong |
-| [Muhammad Mohebujjaman](https://mohebujjaman.github.io/) | University of Alabama at Birmingham | Department of Mathematics | Assistant Professor | University of Dhaka |
-| [Md Sazib Hasan](https://math.utahtech.edu/faculty/md-sazib-hasan/) | Utah Tech University | Mathematics | Associate Professor | University of Dhaka |
 
 ## Biology
 
@@ -87,6 +88,7 @@ Each name links to the person's official profile page where one is known. [All d
 
 | Name | University | Department | Title | Bangladeshi undergraduate |
 |---|---|---|---|---|
+| [Ashish Sarker](https://www.augusta.edu/faculty/directory/view.php?id=ASARKER) | Augusta University | Chemistry and Biochemistry | Assistant Professor | Jahangirnagar University |
 | [Humaira Yeasmin](https://orcid.org/0009-0003-9669-2274) | Kennesaw State University | Chemistry and Biochemistry | Limited Term Assistant Professor of Chemistry | University of Dhaka |
 | [Mohammad Halim](https://facultyweb.kennesaw.edu/mhalim1/index.php) | Kennesaw State University | Chemistry and Biochemistry | Associate Professor of Chemistry and Biochemistry | Jahangirnagar University |
 | [Progyateg Chakma](https://chakmaresearchlab.org/) | Kennesaw State University | Chemistry and Biochemistry | Assistant Professor of Chemistry and Biochemistry | University of Dhaka |

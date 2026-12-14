@@ -1,6 +1,6 @@
 # Bangladeshi-Origin Business, Economics and Finance Professors in the US and Canada
 
-**126 faculty of Bangladeshi origin** in business, economics and finance at US and Canadian universities (104 in the US, 22 in Canada), part of the [list of 1,434 Bangladeshi-origin professors](../README.md). Most represented: Cape Breton University (4), Alabama A & M University (4), Morgan State University (4).
+**127 faculty of Bangladeshi origin** in business, economics and finance at US and Canadian universities (105 in the US, 22 in Canada), part of the [list of 1,437 Bangladeshi-origin professors](../README.md). Most represented: Cape Breton University (4), Alabama A & M University (4), Morgan State University (4).
 
 Each name links to the person's official profile page where one is known. [All departments](README.md) · [Download the full CSV](../data/faculty.csv) · [Request a correction or removal](../CORRECTIONS.md)
 
@@ -15,7 +15,7 @@ Each name links to the person's official profile page where one is known. [All d
 - [Dhillon School of Business](#dhillon-school-of-business) (3)
 - [Finance and Economics](#finance-and-economics) (3)
 - [Marketing](#marketing) (3)
-- [Other departments](#other-departments) (81)
+- [Other departments](#other-departments) (82)
 
 ## Accounting and Finance
 
@@ -114,6 +114,7 @@ Each name links to the person's official profile page where one is known. [All d
 | [Abul K. Sheikh](https://catalog.abac.edu/overview/faculty-and-administration/abraham-baldwin-agricultural-college/faculty) | Abraham Baldwin Agricultural College | Business and Information Technology | Professor of Business and Information Technology | Bangladesh Agricultural University |
 | [MD NAZIM UDDIN](https://orcid.org/0000-0001-8934-6136) | Algoma University | Business and Economics | Lecturer & Researcher | University of Dhaka |
 | [Imran Rahman](https://humsci.auburn.edu/directory/profile.php?id=izr0004) | Auburn University | Hospitality Management | Associate Professor | Louisiana State University Baton Rouge |
+| [Md Masum Ikbal Patwary](https://www.augusta.edu/faculty/directory/view.php?id=MPATWARY) | Augusta University | James M. Hull College of Business | Assistant Professor | University of Dhaka |
 | [Zahidul Karim](https://www.augie.edu/directory/zahidul-karim-phd) | Augustana University | Rydell School of Business | Assistant Professor of Business Administration | University of Dhaka |
 | [Nabila Rahman Biju](https://www.berea.edu/academics/departments-programs/economics-and-business/faculty-staff/nabila-rahman-biju) | Berea College | Economics and Business | Assistant Professor of Economics/Economics and Business | University of Dhaka |
 | [MD Sarder](https://www.bgsu.edu/technology-architecture-and-applied-engineering/about-the-college/faculty-and-staff-directory/md-sarder.html) | Bowling Green State University-Main Campus | Engineering and Innovation | Director/Professor | Bangladesh University of Engineering and Technology |

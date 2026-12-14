@@ -1,6 +1,6 @@
 # Bangladeshi-Origin Social Sciences Professors in the US and Canada
 
-**97 faculty of Bangladeshi origin** in social sciences at US and Canadian universities (87 in the US, 10 in Canada), part of the [list of 1,434 Bangladeshi-origin professors](../README.md). Most represented: Texas A & M International University (3), University of New Mexico-Main Campus (3), The University of British Columbia (2).
+**97 faculty of Bangladeshi origin** in social sciences at US and Canadian universities (87 in the US, 10 in Canada), part of the [list of 1,437 Bangladeshi-origin professors](../README.md). Most represented: Texas A & M International University (3), University of New Mexico-Main Campus (3), The University of British Columbia (2).
 
 Each name links to the person's official profile page where one is known. [All departments](README.md) · [Download the full CSV](../data/faculty.csv) · [Request a correction or removal](../CORRECTIONS.md)
 
