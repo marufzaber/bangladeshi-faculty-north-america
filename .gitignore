@@ -5,4 +5,3 @@ data/census.db*
 data/work/
 data/out/
 *.log
-_site/
